@@ -1,7 +1,9 @@
 package de.sprechzeit.b1.praxis;
 
+import android.Manifest;
 import android.app.Activity;
 import android.content.*;
+import android.content.pm.*;
 import android.content.res.AssetFileDescriptor;
 import android.graphics.Color;
 import android.media.*;
@@ -9,14 +11,18 @@ import android.os.*;
 import android.view.*;
 import android.webkit.*;
 import android.widget.*;
+import java.io.File;
+import org.json.JSONObject;
 
-/** Local reader with recorded German sentences in assets/voice. */
+/** Shows the page, plays recorded German sentences from assets/voice and lets the page use the microphone. */
 public final class BookActivity extends Activity {
     private WebView web;
     private FrameLayout root;
     private SharedPreferences book;
     private boolean dark, gone, retried;
     private MediaPlayer player;
+    private Mic mic;
+    private int[] wish; // a recording that waits for the permission
 
     @Override public void onCreate(Bundle saved){
         super.onCreate(saved);
@@ -31,6 +37,8 @@ public final class BookActivity extends Activity {
         }
         setContentView(root);
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
+        mic=new Mic(this,(token,type,data)->runOnUiThread(()->heard(token,type,data)));
+        if((getApplicationInfo().flags&ApplicationInfo.FLAG_DEBUGGABLE)!=0)WebView.setWebContentsDebuggingEnabled(true);
         paint(book.getBoolean("night",false));
         startReader();
     }
@@ -105,7 +113,8 @@ public final class BookActivity extends Activity {
         quiet();
         if(web!=null)web.evaluateJavascript("spoken("+token+","+ok+")",null);
     }
-    private void play(String clip,boolean slow,int token){
+    private interface Source{void set(MediaPlayer p) throws java.io.IOException;}
+    private void play(Source source,boolean slow,int token){
         quiet();
         if(gone)return;
         MediaPlayer p=player=new MediaPlayer();
@@ -117,17 +126,40 @@ public final class BookActivity extends Activity {
             if(slow)try{x.setPlaybackParams(new PlaybackParams().setSpeed(.72f).setPitch(1f));}catch(RuntimeException keepNormalSpeed){}
             x.start();
         });
-        try(AssetFileDescriptor f=getAssets().openFd("voice/"+clip+".ogg")){
-            p.setDataSource(f.getFileDescriptor(),f.getStartOffset(),f.getLength());
-            p.prepareAsync();
-        }catch(java.io.IOException|RuntimeException missing){report(token,false);}
+        try{source.set(p);p.prepareAsync();}
+        catch(java.io.IOException|RuntimeException missing){report(token,false);}
+    }
+    private void clip(MediaPlayer p,String id) throws java.io.IOException{
+        try(AssetFileDescriptor f=getAssets().openFd("voice/"+id+".ogg")){p.setDataSource(f.getFileDescriptor(),f.getStartOffset(),f.getLength());}
+    }
+    private void heard(int token,String type,String data){
+        if(gone)return;
+        if(type.equals("on"))getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        else if(!type.matches("volume|partial|load"))getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        if(web!=null)web.evaluateJavascript("heard("+token+",'"+type+"',"+JSONObject.quote(data)+")",null);
+    }
+    private void listen(int token,int pause,int seconds){
+        quiet();
+        if(gone)return;
+        if(checkSelfPermission(Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED)mic.start(token,pause,seconds);
+        else{wish=new int[]{token,pause,seconds};requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO},1);}
+    }
+    @Override public void onRequestPermissionsResult(int code,String[] names,int[] results){
+        int[] w=wish;wish=null;
+        if(w==null)return;
+        if(results.length>0&&results[0]==PackageManager.PERMISSION_GRANTED)mic.start(w[0],w[1],w[2]);
+        else heard(w[0],"denied","");
     }
     @Override protected void onPause(){
         super.onPause();
+        if(wish!=null)return; // the question about the microphone is on top
+        mic.forget();
+        getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         if(web!=null)web.evaluateJavascript("hush()",null);
         quiet();
     }
-    @Override protected void onDestroy(){gone=true;quiet();release();super.onDestroy();}
+    @Override public void onTrimMemory(int level){super.onTrimMemory(level);if(level>=TRIM_MEMORY_BACKGROUND)mic.rest();}
+    @Override protected void onDestroy(){gone=true;quiet();mic.close();release();super.onDestroy();}
     public final class Client {
         @JavascriptInterface public String read(){return book.getString("state","{}");}
         @JavascriptInterface public void persist(String value){
@@ -137,8 +169,15 @@ public final class BookActivity extends Activity {
             runOnUiThread(()->{if(!gone&&night!=dark){paint(night);book.edit().putBoolean("night",night).apply();}});
         }
         @JavascriptInterface public void say(String clip,boolean slow,int token){
-            if(clip!=null&&clip.matches("[0-9a-f]{8}"))runOnUiThread(()->play(clip,slow,token));
+            if(clip!=null&&clip.matches("[0-9a-f]{8}"))runOnUiThread(()->play(p->clip(p,clip),slow,token));
         }
         @JavascriptInterface public void hush(){runOnUiThread(()->quiet());}
+        /** Records until enough(), a pause of the given milliseconds (0: never) or the time limit. */
+        @JavascriptInterface public void listen(int token,int pause,int seconds){runOnUiThread(()->BookActivity.this.listen(token,pause,seconds));}
+        @JavascriptInterface public void enough(){runOnUiThread(()->mic.enough());}
+        @JavascriptInterface public void forget(){runOnUiThread(()->{mic.forget();getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);});}
+        @JavascriptInterface public void replay(int token){
+            runOnUiThread(()->{File f=mic.last();if(f==null)report(token,false);else play(p->p.setDataSource(f.getPath()),false,token);});
+        }
     }
 }

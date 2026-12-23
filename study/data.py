@@ -178,7 +178,7 @@ def build():
     for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Manrope font')[-1]+'</template></body>')
-    html=html.replace('/*TEXT*/',Path('study/text.js').read_text())
+    html=html.replace('/*TEXT*/',Path('study/text.js').read_text()).replace('/*TALK*/',Path('study/talk.js').read_text())
     html=html.replace('/*CODE*/',Path('study/app.js').read_text())
     assert 'виктор' not in html.lower()
     Path('final').mkdir(exist_ok=True)

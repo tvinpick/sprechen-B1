@@ -2,6 +2,7 @@ Sprechzeit B1. Unofficial training material. Original exercise texts and prompts
 Vosk Android 0.3.47, small German model 0.15. Copyright 2020 Alpha Cephei Inc. Apache License 2.0. https://alphacephei.com/vosk/models
 Java Native Access 5.13.0. Apache License 2.0. https://github.com/java-native-access/jna
 Audio examples generated with Piper, thorsten medium, German, Thorsten Voice, CC0. https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/medium
+Partner's voice generated with Piper, kerstin low, German, CC0. https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/kerstin/low
 Manrope font, SIL Open Font License (www/OFL.txt).
 Illustrations: Fluent Emoji 3D, Copyright (c) Microsoft Corporation, MIT License (Fluent-Emoji-LICENSE.txt). https://github.com/microsoft/fluentui-emoji
 Photographs by contributors to Pexels. https://www.pexels.com/license/

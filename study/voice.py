@@ -2,14 +2,15 @@
 
   python3 study/voice.py         record what is missing, remove what is no longer used
   python3 study/voice.py check   fail if a recording is missing or looks broken
-Needs: pip install piper-tts, ffmpeg, local/de.onnx with local/de.onnx.json
+Needs: pip install piper-tts, ffmpeg, local/de.onnx (Thorsten) and local/partner.onnx (Kerstin) with their .json files
 """
 from pathlib import Path
 import concurrent.futures as cf,json,subprocess,sys
 texts=json.loads(Path('build/speech.json').read_text())
 out=Path('local/voice')
+her=set(json.loads(Path('build/partner.json').read_text()))
 def warm():
-    global voice,config
+    global voices,config
     import onnxruntime as rt
     from piper import PiperVoice,SynthesisConfig
     real=rt.SessionOptions
@@ -17,16 +18,16 @@ def warm():
         o=real();o.intra_op_num_threads=1;o.inter_op_num_threads=1
         return o
     rt.SessionOptions=single
-    voice=PiperVoice.load('local/de.onnx')
+    voices=[PiperVoice.load('local/'+n+'.onnx') for n in ('de','partner')]
     config=SynthesisConfig(length_scale=1.09,noise_scale=.46,noise_w_scale=.32,volume=.9)
 def make(item):
-    key,text=item
+    key,text=item;voice=voices[key in her];rate=voice.config.sample_rate
     if text[-1] not in '.!?“':text+='.'
-    pcm=bytearray(4400)
+    pcm=bytearray(rate//10*2)
     for part in voice.synthesize(text,config):pcm+=part.audio_int16_bytes
-    pcm+=bytes(8800)
+    pcm+=bytes(rate//5*2)
     target=out/(key+'.ogg');temp=target.with_suffix('.part')
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','s16le','-ar','22050','-ac','1','-i','-','-c:a','libopus','-b:a','32k','-application','voip','-threads','1','-f','ogg',str(temp)],input=bytes(pcm),check=True)
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','s16le','-ar',str(rate),'-ac','1','-i','-','-c:a','libopus','-b:a','32k','-application','voip','-threads','1','-f','ogg',str(temp)],input=bytes(pcm),check=True)
     temp.rename(target)
 def check():
     bad=[t for k,t in texts.items() if not (f:=out/(k+'.ogg')).exists() or f.stat().st_size<1200+25*len(t)]

@@ -1,7 +1,7 @@
 """Every screen of every topic in a phone-sized browser, the voice bridge and the finished APK."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-import json,re,subprocess,zipfile
+import json,re,subprocess,sys,zipfile
 speech=json.loads(Path('build/speech.json').read_text())
 page_file=Path('final/B1-Themen.html')
 apk=Path('final/B1-Themen.apk')
@@ -11,12 +11,16 @@ if apk.exists():
         clips={i.filename[13:-4]:i for i in z.infolist() if i.filename.startswith('assets/voice/')}
         assert set(clips)==set(speech) and all(i.compress_type==0 and i.file_size>1000 for i in clips.values())
     info=subprocess.run(['local/android-15/aapt2','dump','badging',str(apk)],capture_output=True,text=True,check=True).stdout
-    assert 'uses-permission' not in info
-    print('APK',apk.stat().st_size,'recordings',len(clips),'no permissions',flush=True)
+    assert re.findall(r"uses-permission: name='([^']+)'",info)==['android.permission.RECORD_AUDIO']
+    with zipfile.ZipFile(apk) as z:assert {'lib/arm64-v8a/libvosk.so','lib/arm64-v8a/libjnidispatch.so','assets/model.zip'}<=set(z.namelist())
+    assert apk.stat().st_size<98e6,'GitHub does not take files over 100 MB'
+    print('APK',apk.stat().st_size,'recordings',len(clips),'only the microphone, no internet',flush=True)
 else:print('No APK, checking the page only')
 local=Path('local/headless')
+WIDTHS=((320,20),(360,17),(412,17)) if 'quick' not in sys.argv else ()
 # Stands in for the Android side: remembers what was asked and answers like MediaPlayer
-bridge="""window.calls=[];window.box=%s;window.Reader={read:()=>window.box,persist:s=>{window.box=s},theme(){},hush(){calls.push('hush')},say(c,slow,t){calls.push([c,slow,t])}}"""
+bridge="""window.calls=[];window.box=%s;window.Reader={read:()=>window.box,persist:s=>{window.box=s},theme(){},hush(){calls.push('hush')},say(c,slow,t){calls.push([c,slow,t])}%s}"""
+ears=",listen(...a){calls.push(['listen',...a])},enough(){calls.push('enough')},forget(){calls.push('forget')},replay(t){calls.push(['replay',t])}"
 check="""()=>{const h=document.querySelector('#root').textContent,bad=[];
  if(/undefined|NaN|\\[object/.test(h+document.querySelector('#bottom').textContent))bad.push('text');
  if(document.documentElement.scrollWidth>innerWidth+1)bad.push('wide');
@@ -29,20 +33,20 @@ check="""()=>{const h=document.querySelector('#root').textContent,bad=[];
  for(const x of document.querySelectorAll('.say'))if(!x.querySelector('.art'))bad.push('sentence without picture');
  for(const t of document.querySelectorAll('.tab span,.node b,.flow small'))if(t.scrollWidth>t.clientWidth+1&&getComputedStyle(t).display!=='inline')bad.push('cut '+t.textContent);
  for(const t of document.querySelectorAll('.tab')){const r=t.getBoundingClientRect(),q=t.firstElementChild.nextElementSibling.getBoundingClientRect();if(q.width&&(q.left<r.left||q.right>r.right))bad.push('tab text '+t.textContent)}
- for(const s of document.querySelectorAll('.s'))seen.add(clip(s.textContent)+'|'+voiced(s.textContent));
+ for(const s of document.querySelectorAll('.s'))seen.add(clip(s.textContent,s.closest('[data-voice]')?.dataset.voice)+'|'+voiced(s.textContent));
  return bad}"""
 with sync_playwright() as pw:
     b=pw.chromium.launch(executable_path=str(local) if local.exists() else None,args=['--no-sandbox'])
-    def start(state={},w=393):
+    def start(state={},w=393,mic=False):
         p=b.new_page(viewport={'width':w,'height':800},is_mobile=True,has_touch=True)
         p.on('pageerror',lambda e:errors.append(str(e)));p.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
-        p.add_init_script(bridge%json.dumps(json.dumps(state)));p.goto(page_file.absolute().as_uri());p.evaluate('window.seen=new Set()');return p
+        p.add_init_script(bridge%(json.dumps(json.dumps(state)),ears if mic else ''));p.goto(page_file.absolute().as_uri());p.evaluate('window.seen=new Set()');return p
     errors=[]
     # 1. All screens
     views=0
-    for w,size in ((320,20),(360,17),(412,17)):
-        p=start({'scale':size},w)
-        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('reports')","open_('settings')","open_('about')","startExam()"]
+    for w,size in WIDTHS:
+        p=start({'scale':size},w,w!=412)
+        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
         shots+=["open_('guide',{k:'%s',i:%d})"%(k,i) for k,n in p.evaluate("themes.filter(t=>t.type==='guide').map(t=>[t.id,t.c.length])") for i in range(n)]
@@ -53,10 +57,17 @@ with sync_playwright() as pw:
           for(const t of ranked){home();openTheme(t.id);see(t.id);
            for(const [s] of steps(t)){home();openTheme(t.id);openStep(s);
             if(s==='speech')for(let i=0;i<5;i++){swap({i});see(t.id)}
-            else if(s==='pair')for(let i=0;i<=10;i++){swap({i});for(const b of document.querySelectorAll('.tabs>.tabbar>.tab')){b.click();see(t.id)}}
+            else if(s==='pair'){
+             see(t.id);
+             if(!examiner(t)){home();open_('pair',{k:t.id,i:0});for(let i=0;i<=10;i++){swap({i});for(const b of document.querySelectorAll('.tabs>.tabbar>.tab')){b.click();see(t.id)}}}
+             home();solo(t.id);const n=dialog(t).length,answer=i=>({text:clean(dialog(t)[i].v[1]),sec:5});
+             for(let i=0;i<n;i++){
+              swap({i,said:null,reply:'',lost:0,more:0});see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}
+              for(const h of [answer(i),{text:'',sec:0},{text:'ja',sec:1},{text:null,sec:3}]){swap({said:null,lost:0,more:0});dialog(t)[i].ask?soloAsked(h):soloSaid(h);see(t.id)}}
+             swap({i:n});see(t.id)}
             else if(s==='build')for(let i=0;i<tasks(t).length;i++){swap({i,won:false,put:[],no:[]});see(t.id);swap({won:true});see(t.id)}
             else for(let i=0;i<lines(t).length;i++){swap({i,show:s==='try'});see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}if(s==='try'){swap({show:false});see(t.id)}}}}
-          for(const f of ['goethe','telc','dtz'])for(let j=0;j<12;j++){home();startExam();drawTicket(f);while(ex.i<ex.steps.length){see(f);examNext()}see(f)}
+          for(const f of ['goethe','telc','dtz'])for(let j=0;j<12;j++){home();startExam();drawTicket(f);while(ex.i<ex.steps.length){see(f);if(ex.i>=0&&j%2)keep(ex.i,[{text:'heute spreche ich über mein thema weil es interessant ist',sec:20}]);examNext()}see(f);markPoint(1,0);for(const b of document.querySelectorAll('.tab')){b.click();see(f)}}
           return [n,bad]}""")
         assert not n[1],(w,n[1][:5]);views+=n[0]
         said=dict(x.split('|',1) for x in p.evaluate('[...seen]'))
@@ -147,5 +158,41 @@ with sync_playwright() as pw:
     assert p.evaluate("st.tr&&!st.auto&&st.slow&&document.documentElement.classList.contains('night')")
     p.evaluate("home();openTheme('kita');openStep('learn')");assert p.locator('.talk.me .p-ru').is_visible()
     p.click('.talk.me .t-ru');p.click('.talk.me .t-ru');assert p.locator('.talk.me .p-ru').is_visible()
+    # 6. Microphone: repeating a sample, a free answer, a talk with the phone, the exam with a review
+    p=start({'auto':False},mic=True);call="calls.filter(c=>c[0]==='listen').at(-1)"
+    def speak(text,sec=4,kind='text'):
+        no=p.evaluate(call+'[1]');p.evaluate(f"heard({no},'on','');heard({no},'volume','40');heard({no},'partial','ich')")
+        assert p.locator('[data-state=on]').count()==1 and p.inner_text('.live')=='ich'
+        p.evaluate(f"heard({no},'work','{sec*1000}')");p.evaluate("([n,k,t])=>heard(n,k,t)",[no,kind,text])
+    p.evaluate("openTheme('kita');openStep('learn')");p.locator('[aria-label="Повторить вслух"]').click()
+    speak('ja ich finde den kindergarten für die kinder gut');assert '9 из 10' in p.inner_text('.result') and p.locator('.same .no').inner_text()=='meisten'
+    p.get_by_text('Послушать себя').click();t=p.evaluate("calls.at(-1)");assert t[0]=='replay' and p.locator('.pill.on').count()==1;p.evaluate(f'spoken({t[1]},true)');assert not p.locator('.pill.on').count()
+    p.get_by_text('Ещё раз').click();p.evaluate('back()');assert p.evaluate("calls.at(-1)==='forget'||calls.at(-2)==='forget'") and p.evaluate('mic===null')
+    p.evaluate("heard(micNo,'text','zu spät')") # an answer that comes after leaving must change nothing
+    p.evaluate("openStep('try')");p.click('.talkbtn');speak('ich finde das gut weil kinder dort freunde finden')
+    assert 'Связки: weil' in p.inner_text('.chips') and p.locator('.talk.me').is_visible();p.click(big);assert p.locator('.talkbtn').is_visible() and not p.locator('.chips').count()
+    p.click('.talkbtn');speak('','0' and 0,'denied');assert 'Разреши микрофон' in p.inner_text('#toast') and p.locator('.talkbtn').is_visible()
+    p.evaluate("home();solo('kita')");her=set(json.loads(Path('build/partner.json').read_text()))
+    p.locator('.talk .ear').first.click();assert p.evaluate('calls.at(-1)[0]') in her
+    p.click('.talkbtn');speak('');assert 'nicht verstanden' in p.inner_text('#root')
+    p.click('.talkbtn');speak('ja');assert 'genauer' in p.inner_text('#root') or 'mehr' in p.inner_text('#root')
+    p.click('.talkbtn');speak('ich finde den kindergarten gut weil die kinder dort freunde finden');assert 'Grund' in p.inner_text('#root') or 'Punkt' in p.inner_text('#root')
+    p.click(big);p.click('.talkbtn');speak('können sie das bitte wiederholen');assert 'natürlich' in p.inner_text('#root');p.click('.talkbtn');speak('dort lernen kinder zu spielen und zu teilen');p.click(big)
+    assert 'Теперь спрашиваешь ты' in p.inner_text('#root');p.click('.talkbtn');speak('waren sie selbst im kindergarten');assert 'mit vier Jahren' in p.inner_text('#root')
+    n=p.evaluate("dialog(by.kita).length")
+    for i in range(2,n):p.evaluate('soloNext()')
+    assert 'Поговорили' in p.inner_text('#root') and 'слов' in p.inner_text('#root') and p.evaluate("st.steps.kita.pair===1")
+    p.evaluate("home();startExam();drawTicket('goethe');examNext();examNext()");p.click('.timer .talkbtn');assert p.evaluate(call)[2:]==[0,240] and p.evaluate('!!clock')
+    speak('ich schlage vor dass wir am samstag fahren und ich kaufe das essen',30);assert 'Записано 13 слов' in p.inner_text('.micnote');p.evaluate('if(clock)toggleClock()')
+    p.click(big);p.click('.timer .talkbtn');no=p.evaluate(call+'[1]');p.evaluate(f"heard({no},'on','')");p.click(big);assert p.evaluate("calls.includes('enough')")
+    p.evaluate(f"heard({no},'work','90000');heard({no},'text','heute spreche ich über den kindergarten vielen dank')");p.click(big)
+    assert p.evaluate('points(1)')==[True,False,False,True,False] and p.evaluate('points(2)')==[True,False,False,False,True]
+    p.locator('.point').nth(1).click();assert p.evaluate('points(1)[1]') and '5 из 13' in p.inner_text('.score')
+    # 7. Plan: a finished topic comes back the next day, then after three days
+    p=start({});p.evaluate("for(const s of ['learn','build','try','speech'])finishStep(by.kita,s)");assert p.evaluate("st.due.kita[0]-today()")==1 and p.evaluate('st.day[1]')==1
+    p.evaluate("st.due.kita[0]=today();home()");p.click('.again');assert p.evaluate("view.s==='try'&&view.k==='kita'")
+    p.evaluate("finishStep(by.kita,'try')");assert p.evaluate("st.due.kita[0]-today()")==3
+    p.evaluate("home();open_('plan')");day=p.evaluate("new Date((today()+13)*864e5).toISOString().slice(0,10)");p.fill('input[type=date]',day);p.locator('input[type=date]').dispatch_event('change')
+    assert '13 дней' in p.inner_text('.days').replace('\n',' ') and p.evaluate('dayPlan().need')==5
     assert not errors,errors
     print('Screens',views,'way through a topic, voice, exam, saved data: passed')

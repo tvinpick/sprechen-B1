@@ -26,7 +26,7 @@ jobs:
           mkdir -p local
           if [ -n "$KEY_P12" ]; then printf %s "$KEY_P12" | base64 -d > local/testkey.p12; fi
       - name: Page and list of sentences
-        run: python3 study/data.py && node study/speech.js
+        run: python3 study/data.py && node study/speech.js && node tests/talk.js
       # Recordings live in the voice branch, so only new sentences are recorded.
       - name: Restore recordings
         run: |
@@ -38,10 +38,12 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q piper-tts vosk
-          base=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx
-          curl -fsSL --retry 3 -o local/de.onnx "$base"
-          curl -fsSL --retry 3 -o local/de.onnx.json "$base.json"
-          sha256sum local/de.onnx
+          for x in de:thorsten/medium/de_DE-thorsten-medium partner:kerstin/low/de_DE-kerstin-low; do
+            base=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/de/de_DE/${x#*:}.onnx
+            curl -fsSL --retry 3 -o "local/${x%%:*}.onnx" "$base"
+            curl -fsSL --retry 3 -o "local/${x%%:*}.onnx.json" "$base.json"
+          done
+          sha256sum local/*.onnx
           python3 study/voice.py
           python3 tests/listen.py
           cp -r local/voice "$RUNNER_TEMP/voice" && cd "$RUNNER_TEMP/voice"
@@ -49,6 +51,8 @@ jobs:
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Записи фраз"
           git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" voice
       - run: bash prepare.sh
+        env:
+          EMULATOR: 1
       - run: pip install -q playwright && playwright install --with-deps chromium
       - run: python3 tests/app.py
       # The builds branch always holds one commit with the latest tested files.
@@ -57,4 +61,26 @@ jobs:
           mkdir "$RUNNER_TEMP/out" && cp final/B1-Themen.apk final/B1-Themen.html "$RUNNER_TEMP/out/" && cd "$RUNNER_TEMP/out"
           git init -q -b builds && git add -A
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Сборка ${{ github.sha }}"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" builds
+      # The same code on a real Android: a virtual microphone hears a recording.
+      - name: Prepare the emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          sudo apt-get update -qq && sudo apt-get install -y -qq pulseaudio pulseaudio-utils libpulse0 ffmpeg
+          pulseaudio --start --exit-idle-time=-1 && pactl load-module module-null-sink sink_name=virtual && pactl set-default-source virtual.monitor
+          pip install -q websocket-client
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          disk-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none -allow-host-audio
+          script: python3 tests/device.py
+      - name: Add the screens to the builds branch
+        if: always()
+        run: |
+          [ -d build/screens ] && cd "$RUNNER_TEMP/out" && cp -r "$GITHUB_WORKSPACE/build/screens" . && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Экраны с эмулятора ${{ github.sha }}"
           git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" builds

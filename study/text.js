@@ -23,12 +23,12 @@ const moves={
   ['Подведи итог','День, время, место, кто что делает.',['Also, wir treffen uns am … um …','Du …, und ich …'],'memo'],
   ['Подтверди и попрощайся','Проверь, всё ли обсудили.',['Haben wir alles?','Super, dann bis …!'],'waving-hand']]};
 const checks={
- plan:[['Предложи','Ich schlage vor, dass …'],['Оцени идею партнёра','Gute Idee! Das passt mir gut.'],['Возрази и дай замену','Das ist schwierig. Wie wäre es mit …?'],['Раздели задачи','Ich kümmere mich um … Und du?'],['Подведи итог','Also, wir treffen uns am …']],
- talk:[['Назови тему','Heute spreche ich über …'],['Расскажи случай из жизни','Letzte Woche habe ich …'],['Расскажи о своей стране','In meinem Heimatland …'],['Назови плюс и минус','Ein Vorteil ist, dass …'],['Поблагодари','Vielen Dank fürs Zuhören!']],
- fb:[['Похвали деталь','Mir hat gefallen, dass …'],['Задай вопрос','Eine Frage habe ich noch: …'],['Ответь на вопрос о своём докладе','Ja, denn …']],
- self:[['Имя и город','Ich heiße … und wohne in …'],['Работа','Von Beruf bin ich …'],['Вопрос партнёру','Und wie ist das bei Ihnen?']],
- photo:[['Где это и кто там','Auf dem Bild sehe ich …'],['Предположение','Ich vermute, dass …'],['Свой опыт','Das kenne ich auch.'],['Как в твоей стране','In meinem Heimatland …']],
- discuss:[['Перескажи свой текст','In meinem Text geht es um …'],['Скажи своё мнение','Ich sehe das anders, weil …'],['Приведи пример','Zum Beispiel …'],['Спроси партнёра','Wie sehen Sie das?']]};
+ plan:[['Предложи','Ich schlage vor, dass …',/schlage|vorschlag|wie wäre|wollen wir|können wir|könnten wir|lass uns|sollen wir|möchtest du|was hältst du|wir könnten|ich bin für|am besten/],['Оцени идею партнёра','Gute Idee! Das passt mir gut.',/gute idee|schöne idee|passt|klingt gut|einverstanden|finde ich (gut|super|toll)|super|gern|in ordnung|du hast recht/],['Возрази и дай замену','Das ist schwierig. Wie wäre es mit …?',/schwierig|leider|lieber|nicht so gut|geht nicht|kann ich nicht|zu (teuer|spät|früh|weit|viel)|\baber\b|stattdessen/],['Раздели задачи','Ich kümmere mich um … Und du?',/kümmer|ich (bringe|kaufe|mache|backe|reserviere|besorge|frage|koche|schreibe|organisiere|rufe)|könntest du|kannst du|besorg/],['Подведи итог','Also, wir treffen uns am …',/\balso\b|zusammenfass|wir treffen uns|so machen wir|haben wir alles|dann (bis|machen|treffen)|abgemacht|alles klar/]],
+ talk:[['Назови тему','Heute spreche ich über …',/spreche|vortrag|präsentation|thema|geht es um/],['Расскажи случай из жизни','Letzte Woche habe ich …',/letzte|früher|als ich|\bvor\b.{2,20}(jahr|woche|monat|tag)|\b(war|hatte|musste|konnte|wollte)\b|erfahrung|einmal|\b(habe|bin)\b.*\bge[a-z]+(t|en)\b/],['Расскажи о своей стране','In meinem Heimatland …',/heimat|bei uns|in meinem land|kasachstan|russland|ukraine/],['Назови плюс и минус','Ein Vorteil ist, dass …',/vorteil|nachteil|einerseits|andererseits|positiv|negativ|gut daran|schlecht daran/],['Поблагодари','Vielen Dank fürs Zuhören!',/dank|zuhören|aufmerksamkeit/]],
+ fb:[['Похвали деталь','Mir hat gefallen, dass …',/gefallen|gefällt|interessant|spannend|gut gemacht|danke für|beispiel|geschichte|vorschlag|vergleich|idee|sie haben (über|von)|(finde|fand) ich/],['Задай вопрос','Eine Frage habe ich noch: …',/frage|haben sie|sind sie|würden sie|können sie|finden sie|machen sie|glauben sie|\b(hat|haben|ist|sind|gefällt) (ihr|ihnen|das|die)|\b(was|wie|warum|wann|wo|welche[rs]?)\b/],['Ответь на вопрос о своём докладе','Ja, denn …',/\b(denn|weil|nein|ja)\b/]],
+ self:[['Имя и город','Ich heiße … und wohne in …',/heisse|mein name|wohne|komme aus|ich bin/],['Работа','Von Beruf bin ich …',/beruf|arbeit|lerne|studier|ausbildung|haushalt/],['Вопрос партнёру','Und wie ist das bei Ihnen?',/und (sie|ihnen|du|dir)\b|bei ihnen|woher|was machen sie|haben sie/]],
+ photo:[['Где это и кто там','Auf dem Bild sehe ich …',/bild|foto|ich sehe|vordergrund|hintergrund|links|rechts|vorne/],['Предположение','Ich vermute, dass …',/vermute|vielleicht|wahrscheinlich|glaube|denke|könnte|sieht .*aus/],['Свой опыт','Das kenne ich auch.',/kenne|ich auch|bei mir|letzte|früher|als ich|\bmir\b|erfahrung|\b(war|hatte|musste)\b/],['Как в твоей стране','In meinem Heimatland …',/heimat|bei uns|in meinem land|kasachstan|russland|ukraine/]],
+ discuss:[['Перескажи свой текст','In meinem Text geht es um …',/text|geht es um|meint|sagt|findet|erzählt/],['Скажи своё мнение','Ich sehe das anders, weil …',/finde|meinung|denke|glaube|sehe (ich )?das|ich würde|würde ich|lieber|gefällt mir|mir gefällt|gebe .*recht/],['Приведи пример','Zum Beispiel …',/beispiel|letzte|bei mir|einmal|früher|als ich|\b(war|hatte|musste)\b/],['Спроси партнёра','Wie sehen Sie das?',/und (sie|ihnen|du|dir)\b|wie sehen sie|was (meinen|denken|sagen) sie|bei ihnen|finden sie|sind wir uns einig|wäre das/]]};
 // What to do in a task, shown as pictures
 const flows={
  prep:[['memo','Пиши слова'],['light-bulb','Одна мысль'],['person-standing','Один пример']],
@@ -45,7 +45,8 @@ function sentences(s){
 }
 // What the voice says: no dots for missing words, no list signs
 function voiced(s){return s.replace(/ · /g,', ').replace(/[«»]/g,'').replace(/\s*…\s*([?!.:])/g,'$1').replace(/^[\s…,]+/,'').replace(/[\s…,:–]+$/,'').replace(/\s*…,?\s*/g,', ').trim()}
-function clip(s){let h=2166136261;for(const c of new TextEncoder().encode(voiced(s))){h^=c;h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
+// Recordings of the second voice have their own ids
+function clip(s,who=''){let h=2166136261;for(const c of new TextEncoder().encode((who&&who+':')+voiced(s))){h^=c;h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
 // «Title · Anna — «text»» in discussions
 function twoTexts(t){const m=/^(.*?) · (.*?) — «(.*)»$/s.exec(t.de);return m?{title:m[1],name:m[2],text:m[3]}:null}
 function allGerman(){
@@ -62,6 +63,7 @@ function allGerman(){
  for(const b of better)out.push(b[1]);
  for(const m of Object.values(moves).flat())out.push(...m[2]);
  for(const c of Object.values(checks).flat())out.push(c[1]);
+ out.push(...Object.values(replies.sie).flat().map(x=>x[0]));
  return out.filter(Boolean)
 }
 
