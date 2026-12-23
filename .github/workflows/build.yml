@@ -76,6 +76,7 @@ jobs:
           target: google_apis
           arch: x86_64
           disk-size: 4096M
+          profile: pixel_5
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none -allow-host-audio
           script: python3 tests/device.py
       - name: Add the screens to the builds branch

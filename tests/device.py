@@ -1,7 +1,7 @@
 """Runs the APK on an Android emulator: starts it, plays a recording, speaks into the microphone and reads the result.
 Needs adb with a running emulator, build/emulator.apk and pip install websocket-client."""
 from pathlib import Path
-import json,subprocess,sys,time,urllib.request
+import json,re,subprocess,sys,time,urllib.request
 import websocket
 app='de.sprechzeit.b1.praxis';out=Path('build/screens');out.mkdir(parents=True,exist_ok=True)
 def sh(*a,check=True):return subprocess.run(['adb',*a],capture_output=True,text=True,check=check).stdout
@@ -34,14 +34,14 @@ for who in ('',"p"):
     text,ms=js("""new Promise(done=>{const t=Object.values(replies.sie).flat()[1][0],at=Date.now(),old=window.spoken;
       window.spoken=(n,ok)=>{window.spoken=old;done([ok?t:'failed',Date.now()-at])};token+=1;Reader.say(clip(sentences(t)[0],'%s'),false,token)})"""%who)
     print('Plays',who or 'main',text,ms);assert text!='failed' and ms>800
-js("window.spoken=spoken;st.auto=false;home();openTheme('kita');openStep('learn')");time.sleep(1);shot('2-lesson')
+js("window.spoken=spoken;st.auto=false;home();openTheme('kita');openStep('learn')");time.sleep(4);shot('2-lesson')
 # The question about the microphone appears; the answer comes from the shell
 js("window.said=null;hush();repeatTap(document.querySelector('.me .sounds .ear:last-child'))");time.sleep(3);shot('3-permission')
 focus=sh('shell','dumpsys','window');assert 'permissioncontroller' in focus.lower(),'No question about the microphone'
-for _ in range(3):
-    ui=sh('shell','uiautomator','dump','/dev/tty',check=False)
-    import re
-    m=re.search(r'permission_allow_foreground_only_button"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',ui)
+for _ in range(5):
+    print(sh('shell','uiautomator','dump','/data/local/tmp/ui.xml',check=False).strip())
+    ui=sh('shell','cat','/data/local/tmp/ui.xml',check=False)
+    m=re.search(r'permission_allow_foreground_only_button"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',ui)
     if m:x1,y1,x2,y2=map(int,m.groups());sh('shell','input','tap',str((x1+x2)//2),str((y1+y2)//2));break
     time.sleep(2)
 def state():return js("document.querySelector('.mic')?.dataset.state||''"),js("document.querySelector('.micnote')?.textContent||document.querySelector('.repeat')?.textContent||''")

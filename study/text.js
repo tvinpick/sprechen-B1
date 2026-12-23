@@ -74,7 +74,7 @@ function picturesOf(text,spare){
  for(const [k,r,p] of pictureRules){const m=r.exec(text);if(m&&!hits.some(x=>x.k===k))hits.push({k,p,at:m.index})}
  const good=hits.filter(x=>x.p<3);
  const use=(good.length?good:hits).sort((a,b)=>a.p-b.p||a.at-b.at).slice(0,3).sort((a,b)=>a.at-b.at).map(x=>x.k);
- return use.length||!spare?use:[spare]
+ return use.length||!spare?use:[/\?$/.test(text)?'red-question-mark':spare]
 }
 // Russian translation of the same sentence, or of the whole text if the sentences do not match
 function russian(de,ru){

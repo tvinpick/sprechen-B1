@@ -1,3 +1,37 @@
+Airplane|fliegen|Fliegen|geflogen|Flugzeug|1
+Bed|geschlafen|schlafe\b|1
+Face with thermometer|den Kopf|1
+Candy|süß\b|1
+Banana|Banane|1
+Handbag|Tasche\b|Handtasche|2
+Man swimming|baden\b|Baden|1
+Shopping bags|Läden|Laden\b|2
+Water wave|Fluss\b|1
+Shower|duschen|Bad\b|1
+Ear|zugehört|hören\b|hört\b|Musikhören|2
+Memo|Zettel|Liste\b|Notizen|2
+Desktop computer|USB-Stick|1
+Bed|Decken und Kissen|1
+Credit card|Mit Karte|1
+French fries|Fett und Salz|1
+Speech balloon|Wort\b|Wörter\b|Artikel|Ausdrücke|Kontakt|Vornamen|3
+World map|Almaty|Geografie|die Welt\b|1
+Health worker|Pflegedienst|Ärztin|Patient|Rücken\b|1
+Party popper|mitfeiern|Besuch\b|2
+T-shirt|Bügeln|bügeln|1
+Fork and knife with plate|Hunger|satt\b|2
+Clapping hands|klatschen|1
+Cooking|Frühstück|frühstück|gefrühstückt|1
+people|Erwachsene|Sportler|2
+parents|Väter|Mütter|2
+Ticket|reserviere|reservieren|buchst|gebucht|2
+Sun|frei habe|habe ich frei|freie Tage|frei\b|3
+Backpack|Ausrüstung|1
+Recycling symbol|Sozialkaufhaus|1
+Automobile|hole dich|Holst du|1
+Handshake|Einverstanden|duzen|Ich bin dafür|3
+Thumbs up|Auf jeden Fall|Ja, natürlich|nützlich|finde ich auch|Ja, immer|3
+Cross mark|Nicht immer|Überhaupt nicht|Lieber nicht|Noch nicht|Eigentlich nicht|Nicht viele|3
 Elephant|Elefant|große Tiere|1
 Monkey|Affen?\b|1
 Tent|Zelt|zelten|gezeltet|Camping|1
@@ -150,7 +184,7 @@ Honey pot|Honig|1
 Teacup without handle|Tee\b|1
 Hot beverage|Kaffee|Café|Pause\b|Pausen\b|1
 Droplet|Wasser|1
-Cup with straw|Getränke|trinken|trinkt|1
+Cup with straw|Getränke|(?!.*(?:Tee|Kaffee|Wasser))trinken|(?!.*(?:Tee|Kaffee|Wasser))trinkt|1
 Cigarette|Zigarette|Rauch\b|rauch|Rauchen|Raucher|1
 No smoking|Rauchverbot|nicht rauchen|Nichtraucher|nicht geraucht|1
 Leaf fluttering in wind|Luft\b|Umwelt|Natur|1
