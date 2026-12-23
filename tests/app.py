@@ -1,7 +1,7 @@
 """Every screen of every topic in a phone-sized browser, the voice bridge and the finished APK."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-import json,subprocess,zipfile
+import json,re,subprocess,zipfile
 speech=json.loads(Path('build/speech.json').read_text())
 page_file=Path('final/B1-Themen.html')
 apk=Path('final/B1-Themen.apk')
@@ -21,6 +21,7 @@ check="""()=>{const h=document.querySelector('#root').textContent,bad=[];
  if(/undefined|NaN|\\[object/.test(h+document.querySelector('#bottom').textContent))bad.push('text');
  if(document.documentElement.scrollWidth>innerWidth+1)bad.push('wide');
  for(const b of document.querySelectorAll('button')){const r=b.getBoundingClientRect();if(r.width&&(r.height<44||r.right>innerWidth+1))bad.push('button '+b.textContent.slice(0,20)+' '+r.height)}
+ for(const d of document.querySelectorAll('.de')){const n=d.nextElementSibling,r=n&&(n.matches('.ru')?n:n.matches('details')&&n.querySelector('.ru'));if(!r||r.textContent.trim().length<3)bad.push('no translation: '+d.textContent.slice(0,40))}
  for(const s of document.querySelectorAll('.s'))seen.add(clip(s.textContent)+'|'+voiced(s.textContent));
  return bad}"""
 with sync_playwright() as pw:
@@ -84,6 +85,12 @@ with sync_playwright() as pw:
     p.locator('.ear').first.click();old=p.evaluate('calls.at(-1)[2]');p.evaluate('back()')
     assert p.evaluate("calls.at(-1)==='hush'");k=p.evaluate('calls.length');p.evaluate(f'spoken({old},true)');assert p.evaluate('calls.length')==k
     p.locator('.ear').first.click();p.evaluate('spoken(calls.at(-1)[2],false)');assert 'Звук не включился' in p.inner_text('#toast')
+    # The translation of a task is the task itself in Russian, not a hint (reported by the user on the birthday task)
+    p.evaluate("home();startExam();drawTicket('goethe');ex.plan='party';render()");p.locator('.card.plain summary').click()
+    assert p.inner_text('.card.plain .ru')=='Коллега отмечает день рождения, и вы организуете небольшой праздник. Обсудите место, время, еду и подарок.'
+    pairs=p.evaluate("themes.filter(t=>t.type!=='guide'&&t.type!=='life').flatMap(t=>{const x=twoTexts(t);return (x?[x.title,x.text]:[t.de]).map(d=>[d,translations[d]])})")
+    for d,r in pairs:
+        assert r and (len(d)<45 or .6<len(r)/len(d)<1.5) and abs(p.evaluate('t=>sentences(t).length',d)-len(re.findall(r'[.?!](?= |$)',r) or [1]))==0,(d,r)
     # 4. Exam clock and draw
     p.evaluate("home();startExam();drawTicket('goethe')");p.click('#tick');p.wait_for_timeout(1300);assert 890<p.evaluate('ex.left')<900
     p.click('#tick');v=p.evaluate('ex.left');p.wait_for_timeout(700);assert p.evaluate('ex.left')==v

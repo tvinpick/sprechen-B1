@@ -14,7 +14,9 @@ tips=['Объяви тему и подскажи слушателям, в как
 'Можно ограничиться своим городом, семьёй или кругом знакомых. Приведи один наблюдаемый пример.',
 'Назови плюс и сложность, затем скажи, что важнее для тебя. Связки aber, allerdings и deshalb показывают ход мысли.',
 'Закончить можно одним выводом и благодарностью. Новые аргументы здесь не нужны.']
-def firsttext(de,ru):
+translations=dict(l.split('|') for l in Path('study/translations.txt').read_text().strip().splitlines())
+def firsttext(de):
+    ru=translations[de].rstrip('?')
     return ('Guten Tag. Heute spreche ich über das Thema „'+de+'“. Zuerst erzähle ich von meinen Erfahrungen. Dann beschreibe ich die Situation in meinem Heimatland. Danach nenne ich einige Vor- und Nachteile und sage, was ich selbst darüber denke.',
         'Добрый день. Сегодня я расскажу на тему «'+ru+'». Сначала я поделюсь своим опытом. Затем опишу ситуацию в моей стране. После этого назову несколько плюсов и минусов и скажу, что сам об этом думаю.')
 for section in Path('study/topics.txt').read_text().strip().split('@')[1:]:
@@ -33,7 +35,7 @@ for section in Path('study/topics.txt').read_text().strip().split('@')[1:]:
     for n,(question,ru,eg,translation,why) in enumerate(rows[8:]):a['a'].append(['Продолжение '+str(n+1),eg,translation,why,question,ru])
     if main:
         rt,pros,pror,finish,finishr,fb,fbr=slides[k]
-        first,firstr=firsttext(de,rt)
+        first,firstr=firsttext(de)
         exp=[1,2,3]
         content=[(first,firstr),(' '.join(rows[j][0] for j in exp),' '.join(rows[j][1] for j in exp)),rows[7][:2],(pros,pror),(finish+' Damit bin ich am Ende meiner Präsentation. Vielen Dank fürs Zuhören!',finishr+' На этом моя презентация окончена. Большое спасибо за внимание!')]
         a['slides']=[[p[i],g,u,tips[i]] for i,(g,u) in enumerate(content)]
@@ -71,7 +73,7 @@ def six(row):
 for rows in sections('short'):
     (k,t,de,q,r,art),exp,home_country,view,finish,*asked=rows
     assert len(asked)==3 and len(finish)==2,k
-    first=firsttext(de,t)
+    first=firsttext(de)
     c=[[title]+row for title,row in zip(('Расскажи о себе','Как у нас в стране','Плюс, минус и мнение'),(exp,home_country,view))]
     end=(finish[0]+' Damit bin ich am Ende meiner Präsentation. Vielen Dank fürs Zuhören!',finish[1]+' На этом моя презентация окончена. Большое спасибо за внимание!')
     all_topics.append(dict(id=k,t=t,de=de,art=art,type='talk',q=q,r=r,short=1,c=c,
@@ -79,9 +81,9 @@ for rows in sections('short'):
         slides=[[p[i],g,u,tips[i]] for i,(g,u) in enumerate([first,exp[:2],home_country[:2],view[:2],end])],
         path=[['c.0',q,r],['a.0'],['a.1'],['a.2']]))
 for rows in sections('plans'):
-    (k,t,de,goal),*body=rows
+    (k,t,de),*body=rows
     assert len(body)==7,k
-    all_topics.append(dict(id=k,t=t,de=de,goal=goal,art='train',type='plan',c=[six(x) for x in body[:4]],a=[six(x) for x in body[4:]],slides=[]))
+    all_topics.append(dict(id=k,t=t,de=de,art='train',type='plan',c=[six(x) for x in body[:4]],a=[six(x) for x in body[4:]],slides=[]))
 for rows in sections('scenes'):
     (k,t,scene,goal),look,own,*asked=rows
     assert len(asked)==3,k
@@ -164,7 +166,7 @@ for row,parts in zip(phrases,puzzles):
 for a,b,c in d['sos']:phrases.append(['Если растерялся',b,a,c,'Используй, когда нужно выиграть время или уточнить смысл.',''])
 def build():
     html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf')))
-    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better)]:
+    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Manrope font')[-1]+'</template></body>')
     html=html.replace('/*TEXT*/',Path('study/text.js').read_text())

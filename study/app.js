@@ -61,6 +61,7 @@ document.addEventListener('click',e=>{const s=e.target.closest?.('.s');if(!s)ret
 const de=(t,big='')=>`<p lang="de" class="de ${big}">${sentences(t).map(s=>`<span class="s" role="button" tabindex="0">${esc(s)}</span>`).join(' ')}</p>`;
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList?.contains('s'))e.target.click();if(e.key==='Escape')back()});
 const ru=t=>!t?'':st.ru?`<p class="ru">${esc(t)}</p>`:`<details class="fold"><summary>Перевод</summary><p class="ru">${esc(t)}</p></details>`;
+const told=t=>ru(translations[t]);
 const ear=`<button class="ear" aria-label="Прослушать" onclick="playBox(this)">${ic('sound',22)}</button>`;
 const listen=(label='Слушать')=>`<div class="sounds"><button class="listen" onclick="playBox(this)">${ic('sound',20)}<span>${label}</span></button><button class="listen quiet" onclick="playBox(this,1)">${ic('slow',20)}<span>Медленно</span></button></div>`;
 const fold=(title,html,open)=>html?`<details class="fold" ${open?'open':''}><summary>${title}</summary>${html}</details>`:'';
@@ -143,7 +144,7 @@ group(){
 },
 topic(){
  const t=by[view.k],list=steps(t),x=twoTexts(t),now=list.find(([s])=>s!=='pair'&&!stepDone(t,s)),after=nextTheme(t.id);
- const task=t.type==='talk'||t.type==='life'?de(t.q,'big')+ru(t.r):x?`<small>Твой текст. Его автор ${esc(x.name)}</small>${de(x.text)}`:de(t.de)+(t.goal?`<p class="ru">${esc(t.goal)}</p>`:'');
+ const task=t.type==='talk'||t.type==='life'?de(t.q,'big')+ru(t.r):x?`<small>Твой текст. Его автор ${esc(x.name)}</small>${de(x.text)}${told(x.text)}`:de(t.de)+told(t.de)+(t.goal&&t.type!=='photo'?`<p class="note"><b>Подсказка.</b> ${esc(t.goal)}</p>`:'');
  return [t.t,`<h1>${esc(t.t)}</h1>${picture(t)}<section class="card plain" data-say><div class="line"><div class="grow">${task}</div>${ear}</div></section>
  ${list.map(([s,a,b],i)=>`<button class="row step ${stepDone(t,s)?'ok':now&&now[0]===s?'now':''}" onclick="openStep('${s}')"><span class="num">${stepDone(t,s)?ic('yes',20):i+1}</span><span class="grow"><b>${a}</b><small>${b}</small></span><span class="end go">${ic('go',20)}</span></button>`).join('')}
  ${fold(st.draft[t.id]?'Мой текст':'Записать свой вариант',`<textarea aria-label="Мой текст" rows="6" placeholder="Напиши здесь свои предложения. Они сохранятся в телефоне." oninput="st.draft['${t.id}']=this.value;save()">${esc(st.draft[t.id]||'')}</textarea>`,!!st.draft[t.id])}`,
@@ -157,7 +158,7 @@ lesson(){
   :`<section class="card wait">${ic('mic',34)}<b>Ответь вслух</b><p>Хватит одного-двух предложений</p></section>`;
  const text=twoTexts(t);
  return [t.t,`<div class="count"><span>${own?'Ответь сам':'Послушай ответы'}</span><b>${view.i+1} из ${all.length}</b></div>${bar(view.i+1,all.length)}${shown&&!own?hint():''}
- ${t.type==='photo'?picture(t):''}${text&&first?`<section class="card plain" data-say><small>Твой текст</small><div class="line"><div class="grow">${de(text.text)}</div>${ear}</div></section>`:''}${q}${a}`,
+ ${t.type==='photo'?picture(t):''}${text&&first?`<section class="card plain" data-say><small>Твой текст</small><div class="line"><div class="grow">${de(text.text)}${told(text.text)}</div>${ear}</div></section>`:''}${q}${a}`,
  (first?'':side('Предыдущий','swap({i:view.i-1,show:false})','back'))+(shown?main(view.i+1===all.length?'Готово':'Дальше','lessonNext()',view.i+1===all.length?'yes':'next'):main('Показать ответ','swap({show:true})',''))]
 },
 speech(){
@@ -174,8 +175,8 @@ pair(){
  if(view.i>=list.length)return ['Говорить вдвоём',`<section class="card wait good">${ic('yes',38)}<b>Разговор закончен</b><p>Теперь поменяйтесь ролями или возьмите другую тему.</p></section>${second('Другая тема',`pairNew('${plan?'plan':'talk'}',1)`)}`,main('Поменяться ролями','swap({i:0,turned:!view.turned})','loop')];
  const [name,task,starts]=list[view.i],a=(view.i%2===0)!==!!view.turned;
  return [t.t,`<div class="count"><span>Ход</span><b>${view.i+1} из ${list.length}</b></div>${bar(view.i+1,list.length)}
- <section class="card plain" data-say><div class="line"><div class="grow">${de(plan?t.de:x?x.title:t.q)}${ru(plan?t.goal:x?'':t.r)}</div>${ear}</div></section>
- <section class="card turn ${a?'a':'b'}" data-say><small>Говорит ${a?'первый':'второй'}</small><h2>${name}</h2><p>${task}</p><p class="start">Можно начать так</p>${starts.map(s=>de(s)).join('')}</section>
+ <section class="card plain" data-say><div class="line"><div class="grow">${plan?de(t.de)+told(t.de):x?de(x.title)+told(x.title):de(t.q)+ru(t.r)}</div>${ear}</div></section>
+ <section class="card turn ${a?'a':'b'}" data-say><small>Говорит ${a?'первый':'второй'}</small><h2>${name}</h2><p>${task}</p><p class="start">Можно начать так</p>${starts.map(s=>de(s)+told(s)).join('')}</section>
  ${fold('Подсказать готовый ответ',t.c.slice(0,4).concat(t.a.slice(0,1)).map(v=>`<div class="sample" data-say><div class="line"><div class="grow">${de(v[1])}${ru(v[2])}</div>${ear}</div></div>`).join(''))}`,
  (view.i?side('Предыдущий ход','swap({i:view.i-1})','back'):'')+main(view.i+1===list.length?'Закончить':'Передать ход','pairNext()')]
 },
@@ -210,14 +211,14 @@ exam(){
   return ['Пробный экзамен',`<section class="card wait good">${ic('yes',38)}<b>Экзамен пройден</b><p>Повтори темы, в которых было трудно.</p></section>${ids.map(k=>row(by[k].t,'','book',`openTheme('${k}')`)).join('')}`,main('Новый билет',`drawTicket('${ex.f}')`,'loop')]
  }
  const [kind,,title,key]=ex.steps[ex.i],t=by[kind==='talk'||kind==='fb'?ex.pick:key],plan=by[ex.plan],x=t&&twoTexts(t);
- const box=(label,d,r)=>`<section class="card plain" data-say><small>${label}</small><div class="line"><div class="grow">${de(d)}${r?fold('Перевод',`<p class="ru">${esc(r)}</p>`):''}</div>${ear}</div></section>`;
+ const box=(label,d,r=translations[d])=>`<section class="card plain" data-say><small>${label}</small><div class="line"><div class="grow">${de(d)}${fold('Перевод',`<p class="ru">${esc(r)}</p>`)}</div>${ear}</div></section>`;
  let task;
- if(kind==='prep')task=`<p class="sub">Запиши короткие слова, а не целые предложения.</p>${box('Планирование',plan.de,plan.goal)}`+(ex.pair?`<h2>Выбери тему доклада</h2>${ex.pair.map(k=>`<button class="row pick ${ex.pick===k?'now':''}" aria-pressed="${ex.pick===k}" onclick="ex.pick='${k}';view.y=scrollY;render()"><span class="grow"><b lang="de">${esc(by[k].de)}</b><small>${esc(by[k].t)}</small></span>${ex.pick===k?ic('yes',22):''}</button>`).join('')}`:box('Твой текст',twoTexts(by[ex.other]).text));
+ if(kind==='prep')task=`<p class="sub">Запиши короткие слова, а не целые предложения.</p>${box('Планирование',plan.de)}`+(ex.pair?`<h2>Выбери тему доклада</h2>${ex.pair.map(k=>`<button class="row pick ${ex.pick===k?'now':''}" aria-pressed="${ex.pick===k}" onclick="ex.pick='${k}';view.y=scrollY;render()"><span class="grow"><b lang="de">${esc(by[k].de)}</b><small>${esc(translations[by[k].de])}</small></span>${ex.pick===k?ic('yes',22):''}</button>`).join('')}`:box('Твой текст',twoTexts(by[ex.other]).text));
  else if(kind==='fb')task=`<p class="sub">Партнёр закончил доклад. Похвали одну деталь и задай вопрос. Потом ответь на вопрос о своём докладе.</p>${box('Вопрос о твоём докладе',t.a[0][4],t.a[0][5])}`;
- else task=(kind==='photo'?picture(t):'')+(kind==='talk'?box('Тема доклада',t.de,t.t):x?box('Твой текст',x.text):box('Задание',t.de,t.goal));
+ else task=(kind==='photo'?picture(t):'')+(kind==='talk'?box('Тема доклада',t.de):x?box('Твой текст',x.text):box('Задание',t.de));
  return [formats[ex.f][0],`<div class="count"><span>${title}</span><b>${ex.i+1} из ${ex.steps.length}</b></div>${bar(ex.i+1,ex.steps.length)}${task}
  <section class="card timer"><span id="clock" role="timer">${showTime()}</span><button id="tick" class="listen" onclick="toggleClock()">${ic(clock?'stop':'play',20)}<span>${clock?'Пауза':'Старт'}</span></button></section>
- ${kind==='prep'?'':fold('Что нужно сказать',checks[kind].map(([a,b])=>`<div class="sample"><small>${a}</small>${de(b)}</div>`).join(''))+fold('Пример ответа',sampleRows(kind,t).map(([a,b])=>`<div class="sample" data-say><div class="line"><div class="grow">${de(a)}${ru(b)}</div>${ear}</div></div>`).join(''))}`,
+ ${kind==='prep'?'':fold('Что нужно сказать',checks[kind].map(([a,b])=>`<div class="sample"><small>${a}</small>${de(b)}${told(b)}</div>`).join(''))+fold('Пример ответа',sampleRows(kind,t).map(([a,b])=>`<div class="sample" data-say><div class="line"><div class="grow">${de(a)}${ru(b)}</div>${ear}</div></div>`).join(''))}`,
  main(ex.i+1===ex.steps.length?'Закончить':'Дальше','examNext()')]
 }};
 function lessonNext(){
