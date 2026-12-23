@@ -4,7 +4,7 @@ on:
   push:
     paths: ['study/**', 'src/**', 'prepare.sh', '.github/workflows/build.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,3 +30,13 @@ jobs:
           path: |
             final/*.apk
             final/*.html
+      # The builds branch always holds one commit with the latest tested files.
+      - name: Publish to the builds branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out && cp final/*.apk final/*.html out/ && cd out
+          git init -q -b builds
+          git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Сборка ${{ github.sha }}"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" builds
