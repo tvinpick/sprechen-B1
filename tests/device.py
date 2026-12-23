@@ -55,6 +55,7 @@ shot('4-recording')
 sample=js("[...document.querySelectorAll('.me .lines .s')].map(x=>x.textContent).join(' ')");clip=js("clip(document.querySelector('.me .lines .s').textContent)")
 print('Sample:',sample)
 subprocess.run(['ffmpeg','-loglevel','error','-y','-i',f'local/voice/{clip}.ogg','build/say.wav'],check=True)
+print(subprocess.run(['pactl','list','short','source-outputs'],capture_output=True,text=True).stdout or 'The emulator does not listen')
 subprocess.run(['paplay','--device=virtual','build/say.wav'],check=False)
 for i in range(40):
     text=js("document.querySelector('.repeat .result')?.textContent||''")
