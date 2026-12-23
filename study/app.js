@@ -248,7 +248,7 @@ const cheer=(title,text)=>big(`<span class="cover wide">${art('trophy')}${art('p
 
 const pages={
 home(){
- const cur=by[st.last]&&by[st.last].type!=='guide'?by[st.last]:null,t=cur&&!isDone(cur)?cur:cur?nextTheme(cur.id):ranked.find(t=>!isDone(t))||ranked[0];
+ const cur=by[st.last]&&by[st.last].type!=='guide'?by[st.last]:null,t=cur&&!isDone(cur)?cur:cur?nextTheme(cur.id):[by.kita,...ranked].find(t=>!isDone(t))||by.kita;
  const all=ranked.length,done=ranked.filter(isDone).length,due=dueNow(),p=dayPlan();
  return ['',`<section class="hero" onclick="openTheme('${t.id}')">${cover(t.id)}<h1>${esc(t.t)}</h1><button class="main light">${cur&&!isDone(cur)?'Продолжить':'Начать'}${ic('next',22)}</button></section>
  <div class="tiles">${tile('Темы',art('books'),"open_('themes')",0)}${tile('Разговор',art('friends'),"open_('pairStart')",2)}${tile('Экзамен',art('stopwatch'),"startExam()",1)}${tile('Фразы',art('ring-buoy'),"open_('phrases')",3)}</div>
