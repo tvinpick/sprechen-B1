@@ -29,6 +29,9 @@ if __name__=='__main__':
     warm()
     with cf.ProcessPoolExecutor(initializer=warm) as pool:rows=list(pool.map(hear,texts.items(),chunksize=20))
     mean=sum(x[0] for x in rows)/len(rows)
+    her=set(json.loads(Path('build/partner.json').read_text()))
+    for name,mine in (('main',False),('partner',True)):
+        part=[x for x,k in zip(rows,texts) if (k in her)==mine];print(name,len(part),f'letter error {sum(x[0] for x in part)/len(part):.3f}')
     print(f'{len(rows)} recordings, {sum(x[1] for x in rows)/60:.0f} minutes, letter error {mean:.3f}, silent {sum(not x[3] for x in rows)}')
     for x in sorted(rows,reverse=True)[:40]:print(f'{x[0]:.2f} {x[1]:.1f}s | {x[2]} | {x[3]}')
     if mean>.15:sys.exit('Recordings do not match the texts')

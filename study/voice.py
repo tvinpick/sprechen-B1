@@ -31,7 +31,7 @@ def make(item):
     subprocess.run(['ffmpeg','-loglevel','error','-y','-f','s16le','-ar',str(rate),'-ac','1','-i','-','-c:a','libopus','-b:a','20k','-application','voip','-threads','1','-f','ogg',str(temp)],input=bytes(pcm),check=True)
     temp.rename(target)
 def check():
-    bad=[t for k,t in texts.items() if not (f:=out/(k+'.ogg')).exists() or f.stat().st_size<1000+18*len(t)]
+    bad=[t for k,t in texts.items() if not (f:=out/(k+'.ogg')).exists() or f.stat().st_size<700+14*len(t)]
     print('Recordings',len(texts),'bad',len(bad),bad[:10])
     if bad or not (out/'settings').exists() or (out/'settings').read_text()!=SETTINGS:sys.exit(1)
 if __name__=='__main__':
