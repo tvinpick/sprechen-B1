@@ -1,0 +1,46 @@
+"""Records every sentence of build/speech.json as local/voice/<id>.ogg.
+
+  python3 study/voice.py         record what is missing, remove what is no longer used
+  python3 study/voice.py check   fail if a recording is missing or looks broken
+Needs: pip install piper-tts, ffmpeg, local/de.onnx with local/de.onnx.json
+"""
+from pathlib import Path
+import concurrent.futures as cf,json,subprocess,sys
+texts=json.loads(Path('build/speech.json').read_text())
+out=Path('local/voice')
+def warm():
+    global voice,config
+    import onnxruntime as rt
+    from piper import PiperVoice,SynthesisConfig
+    real=rt.SessionOptions
+    def single():
+        o=real();o.intra_op_num_threads=1;o.inter_op_num_threads=1
+        return o
+    rt.SessionOptions=single
+    voice=PiperVoice.load('local/de.onnx')
+    config=SynthesisConfig(length_scale=1.09,noise_scale=.46,noise_w_scale=.32,volume=.9)
+def make(item):
+    key,text=item
+    if text[-1] not in '.!?“':text+='.'
+    pcm=bytearray(4400)
+    for part in voice.synthesize(text,config):pcm+=part.audio_int16_bytes
+    pcm+=bytes(8800)
+    target=out/(key+'.ogg');temp=target.with_suffix('.part')
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','s16le','-ar','22050','-ac','1','-i','-','-c:a','libopus','-b:a','32k','-application','voip','-threads','1','-f','ogg',str(temp)],input=bytes(pcm),check=True)
+    temp.rename(target)
+def check():
+    bad=[t for k,t in texts.items() if not (f:=out/(k+'.ogg')).exists() or f.stat().st_size<1200+25*len(t)]
+    print('Recordings',len(texts),'bad',len(bad),bad[:10])
+    if bad:sys.exit(1)
+if __name__=='__main__':
+    if 'check' not in sys.argv:
+        out.mkdir(parents=True,exist_ok=True)
+        for f in out.glob('*'):
+            if f.suffix!='.ogg' or f.stem not in texts:f.unlink()
+        todo=[x for x in texts.items() if not (out/(x[0]+'.ogg')).exists()]
+        print('To record',len(todo),flush=True)
+        if todo:
+            with cf.ProcessPoolExecutor(initializer=warm) as pool:
+                for i,_ in enumerate(pool.map(make,todo,chunksize=4)):
+                    if i%200==0:print(i,flush=True)
+    check()

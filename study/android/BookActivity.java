@@ -2,18 +2,21 @@ package de.sprechzeit.b1.praxis;
 
 import android.app.Activity;
 import android.content.*;
+import android.content.res.AssetFileDescriptor;
 import android.graphics.Color;
+import android.media.*;
 import android.os.*;
 import android.view.*;
 import android.webkit.*;
 import android.widget.*;
 
-/** Local reader. Only the edition with audio can open the separate conversation activity. */
+/** Local reader with recorded German sentences in assets/voice. */
 public final class BookActivity extends Activity {
     private WebView web;
     private FrameLayout root;
     private SharedPreferences book;
     private boolean dark, gone, retried;
+    private MediaPlayer player;
 
     @Override public void onCreate(Bundle saved){
         super.onCreate(saved);
@@ -27,6 +30,7 @@ public final class BookActivity extends Activity {
             });
         }
         setContentView(root);
+        setVolumeControlStream(AudioManager.STREAM_MUSIC);
         paint(book.getBoolean("night",false));
         startReader();
     }
@@ -94,30 +98,47 @@ public final class BookActivity extends Activity {
         if(web==null){finish();return;}
         web.evaluateJavascript("typeof window.readerBack==='function' && window.readerBack()",r->{if(!gone&&!"true".equals(r))finish();});
     }
-    @Override protected void onDestroy(){gone=true;release();super.onDestroy();}
+    private void quiet(){
+        if(player!=null){MediaPlayer p=player;player=null;p.release();}
+    }
+    private void report(int token,boolean ok){
+        quiet();
+        if(web!=null)web.evaluateJavascript("spoken("+token+","+ok+")",null);
+    }
+    private void play(String clip,boolean slow,int token){
+        quiet();
+        if(gone)return;
+        MediaPlayer p=player=new MediaPlayer();
+        p.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build());
+        p.setOnCompletionListener(x->{if(x==player)report(token,true);});
+        p.setOnErrorListener((x,what,extra)->{if(x==player)report(token,false);return true;});
+        p.setOnPreparedListener(x->{
+            if(x!=player)return;
+            if(slow)try{x.setPlaybackParams(new PlaybackParams().setSpeed(.72f).setPitch(1f));}catch(RuntimeException keepNormalSpeed){}
+            x.start();
+        });
+        try(AssetFileDescriptor f=getAssets().openFd("voice/"+clip+".ogg")){
+            p.setDataSource(f.getFileDescriptor(),f.getStartOffset(),f.getLength());
+            p.prepareAsync();
+        }catch(java.io.IOException|RuntimeException missing){report(token,false);}
+    }
+    @Override protected void onPause(){
+        super.onPause();
+        if(web!=null)web.evaluateJavascript("hush()",null);
+        quiet();
+    }
+    @Override protected void onDestroy(){gone=true;quiet();release();super.onDestroy();}
     public final class Client {
-        @JavascriptInterface public boolean full(){return BuildMode.PLUS;}
         @JavascriptInterface public String read(){return book.getString("state","{}");}
         @JavascriptInterface public void persist(String value){
             if(value!=null)book.edit().putString("state",value).apply();
         }
-        @JavascriptInterface public void extras(){
-            if(BuildMode.PLUS)runOnUiThread(()->{
-                if(!gone)startActivity(new Intent().setClassName(BookActivity.this,"de.sprechzeit.b1.duo.TalkActivity"));
-            });
-        }
         @JavascriptInterface public void theme(boolean night){
             runOnUiThread(()->{if(!gone&&night!=dark){paint(night);book.edit().putBoolean("night",night).apply();}});
         }
-        @JavascriptInterface public void copy(String text){
-            if(text==null||text.isEmpty())return;
-            runOnUiThread(()->{
-                if(gone)return;
-                try{
-                    ClipboardManager cb=(ClipboardManager)getSystemService(CLIPBOARD_SERVICE);
-                    cb.setPrimaryClip(ClipData.newPlainText("B1",text));
-                }catch(RuntimeException ex){Toast.makeText(BookActivity.this,"Выдели текст и скопируй вручную",Toast.LENGTH_SHORT).show();}
-            });
+        @JavascriptInterface public void say(String clip,boolean slow,int token){
+            if(clip!=null&&clip.matches("[0-9a-f]{8}"))runOnUiThread(()->play(clip,slow,token));
         }
+        @JavascriptInterface public void hush(){runOnUiThread(()->quiet());}
     }
 }
