@@ -95,3 +95,45 @@ first|Microphone|Memo|Clapping hands
 unknown|Game die|Red question mark|Light bulb
 points|Hundred points|Check mark button|Trophy
 together|People hugging|Speech balloon|Handshake
+open24|Convenience store|Crescent moon|Shopping cart
+schoolsport|Volleyball|Running shoe|School
+uniform|Necktie|School|T-shirt
+zoo|Elephant|Monkey|Giraffe
+breakfast|Cooking|Teapot|Bread
+generations|Old woman|Old man|House with garden
+bikework|Bicycle|Briefcase|Office building
+cookclass|Cook|Spaghetti|Carrot
+homework|Pencil|Books|Alarm clock
+camping|Tent|Guitar|Mountain
+siblings|Boy|Girl|Soccer ball
+fathers|Man feeding baby|Baby bottle|Teddy bear
+phoneschool|No mobile phones|School|Mobile phone
+moneygift|Envelope|Euro banknote|Wrapped gift
+sweets|Candy|Lollipop|Chocolate bar
+stress|Exploding head|Alarm clock|Laptop
+wedding|Ring|Bouquet|Shortcake
+ki|Robot|Laptop|Speech balloon
+fly|Airplane|High-speed train|Globe showing europe-africa
+garden|Tomato|Seedling|Bucket
+farewell|Bouquet|Teacher|Waving hand
+street|Balloon|Pizza|Houses
+bikes|Bicycle|Tent|Compass
+laptop|Laptop|Label|Computer mouse
+kidsday|Crayon|Teddy bear|Two hearts
+grandma|Old woman|Luggage|High-speed train
+vienna|Castle|Hot beverage|Luggage
+classroom|Paintbrush|Cactus|World map
+market|Tomato|Carrot|Shopping bags
+doctor|Stethoscope|Health worker|Pill
+playground|Playground slide|Soccer ball|Child
+restaurant|Fork and knife with plate|Wine glass|Spaghetti
+busstop|Bus|Bus stop|Watch
+meeting|Chart increasing|Office worker|Memo
+lesson|Teacher|Books|Raising hands
+cleaning|Broom|Sponge|Teddy bear
+prep|Stopwatch|Memo|Pencil
+stories|Open book|Fire|Star
+react|Clapping hands|Red question mark|Thumbs up
+sounds|Mouth|Headphone|Musical notes
+day|Identification card|School|Four leaf clover
+boost|Rocket|Flexed biceps|Sparkles

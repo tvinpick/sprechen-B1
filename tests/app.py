@@ -46,11 +46,11 @@ with sync_playwright() as pw:
     views=0
     for w,size in WIDTHS:
         p=start({'scale':size},w,w!=412)
-        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
+        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('secrets')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
         shots+=["open_('guide',{k:'%s',i:%d})"%(k,i) for k,n in p.evaluate("themes.filter(t=>t.type==='guide').map(t=>[t.id,t.c.length])") for i in range(n)]
-        shots+=["open_('better',{i:%d,pick:%d})"%(i,j) for i in range(p.evaluate("better.length+ranked.filter(t=>t.better).length")) for j in (0,1,2)]
+        shots+=["open_('better',{i:%d,pick:%d})"%(i,j) for i in range(p.evaluate('mistakes().length')) for j in (0,1,2)]
         for js in shots:
             p.evaluate(js);bad=p.evaluate(check);assert not bad,(w,js,bad);views+=1
         n=p.evaluate("()=>{const check=%s,bad=[];let n=0;const see=k=>{n++;const x=check();if(x.length)bad.push([k,view.page,view.i,x])};"%check+"""
@@ -60,7 +60,7 @@ with sync_playwright() as pw:
             else if(s==='pair'){
              see(t.id);
              if(!examiner(t)){home();open_('pair',{k:t.id,i:0});for(let i=0;i<=10;i++){swap({i});for(const b of document.querySelectorAll('.tabs>.tabbar>.tab')){b.click();see(t.id)}}}
-             home();solo(t.id);const n=dialog(t).length,answer=i=>({text:clean(dialog(t)[i].v[1]),sec:5});
+             home();solo(t.id);see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}const n=dialog(t).length,answer=i=>({text:clean(dialog(t)[i].v[1]),sec:5});
              for(let i=0;i<n;i++){
               swap({i,said:null,reply:'',lost:0,more:0});see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}
               for(const h of [answer(i),{text:'',sec:0},{text:'ja',sec:1},{text:null,sec:3}]){swap({said:null,lost:0,more:0});dialog(t)[i].ask?soloAsked(h):soloSaid(h);see(t.id)}}
@@ -107,6 +107,7 @@ with sync_playwright() as pw:
     assert p.evaluate("back()&&view.page==='home'") and p.evaluate('back()')==False
     # Every topic has exercises whose three pictures differ
     odd=p.evaluate("ranked.filter(t=>tasks(t).some(x=>x.kind==='hear'&&(x.o.length!==3||new Set(x.o.map(o=>o.p.join())).size!==3||!x.o.includes(x.o.find(o=>o.s===x.s))))).map(t=>t.id)");assert not odd,odd
+    lost=p.evaluate("()=>{const all=Object.values(areas).flatMap(a=>a[2].split(' '));return [themes.filter(t=>t.type==='talk'&&all.filter(k=>k===t.id).length!==1).map(t=>t.id),all.filter(k=>by[k]?.type!=='talk')]}");assert lost==[[],[]],lost
     few=p.evaluate("ranked.filter(t=>!tasks(t).length).map(t=>t.id)");print('Topics without exercises',few)
     # Tabs: closed at first, one open at a time, the open one stays for the next answer
     p.evaluate("home();openTheme('kita');openStep('learn')");me='.talk.me '
@@ -147,7 +148,7 @@ with sync_playwright() as pw:
     p.locator('.tile').nth(1).click();assert p.evaluate('ex.pick===ex.pair[1]&&ex.pair[0]!==ex.pair[1]')
     p.click('#tick');p.evaluate('back()');assert p.evaluate('clock===null')
     drawn=p.evaluate("()=>{const c={};for(let i=0;i<20000;i++){const k=draw('talk');c[k]=(c[k]||0)+1}return [Object.keys(c).length,c.kita/c.cash]}")
-    assert drawn[0]==40 and 5.3<drawn[1]<9,drawn
+    assert drawn[0]==p.evaluate("themes.filter(t=>t.type==='talk').length")>=60 and 5.3<drawn[1]<9,drawn
     # 5. Data of version 3.2 stays, own text is saved, settings work
     p=start({'done':{'lernen':1},'draft':{'kita':'Mein <b>Text</b>'},'scale':16,'stars':{'kita.c.0':1},'last':'lernen'})
     assert p.evaluate("isDone(by.lernen)&&st.scale===17") and 'Начать' in p.inner_text('.hero') and p.evaluate("nextTheme('lernen').t") in p.inner_text('.hero')
@@ -172,7 +173,7 @@ with sync_playwright() as pw:
     p.evaluate("openStep('try')");p.click('.talkbtn');speak('ich finde das gut weil kinder dort freunde finden')
     assert 'Связки: weil' in p.inner_text('.chips') and p.locator('.talk.me').is_visible();p.click(big);assert p.locator('.talkbtn').is_visible() and not p.locator('.chips').count()
     p.click('.talkbtn');speak('','0' and 0,'denied');assert 'Разреши микрофон' in p.inner_text('#toast') and p.locator('.talkbtn').is_visible()
-    p.evaluate("home();solo('kita')");her=set(json.loads(Path('build/partner.json').read_text()))
+    p.evaluate("home();solo('kita')");p.click(big);her=set(json.loads(Path('build/partner.json').read_text()))
     p.locator('.talk .ear').first.click();assert p.evaluate('calls.at(-1)[0]') in her
     p.click('.talkbtn');speak('');assert 'nicht verstanden' in p.inner_text('#root')
     p.click('.talkbtn');speak('ja');assert 'genauer' in p.inner_text('#root') or 'mehr' in p.inner_text('#root')

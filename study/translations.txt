@@ -149,3 +149,31 @@ In meinem Text geht es um …|В моём тексте речь идёт о …
 Ich sehe das anders, weil …|Я смотрю на это иначе, потому что …
 Zum Beispiel …|Например, …
 Wie sehen Sie das?|Как вы на это смотрите?
+Einkaufen rund um die Uhr|Покупки круглые сутки
+Sport in der Schule|Спорт в школе
+Schuluniform: ja oder nein?|Школьная форма: да или нет?
+Brauchen wir Zoos?|Нужны ли нам зоопарки?
+Ist das Frühstück wichtig?|Важен ли завтрак?
+Mehrere Generationen unter einem Dach|Несколько поколений под одной крышей
+Mit dem Fahrrad zur Arbeit|На велосипеде на работу
+Kochen als Schulfach|Кулинария как школьный предмет
+Sind Hausaufgaben sinnvoll?|Есть ли смысл в домашних заданиях?
+Camping oder Hotel?|Кемпинг или гостиница?
+Einzelkind oder Geschwister?|Единственный ребёнок или братья и сёстры?
+Väter in Elternzeit|Отцы в отпуске по уходу за ребёнком
+Handyverbot in der Schule|Запрет телефонов в школе
+Geld oder ein Geschenk?|Деньги или подарок?
+Süßigkeiten für Kinder|Сладости для детей
+Stress im Alltag|Стресс в повседневной жизни
+Große Hochzeit oder kleine Feier?|Большая свадьба или маленький праздник?
+Künstliche Intelligenz im Alltag|Искусственный интеллект в повседневной жизни
+Weniger fliegen für die Umwelt?|Меньше летать ради природы?
+Selbst Gemüse anbauen|Самому выращивать овощи
+Ihr Deutschkurs ist bald zu Ende. Sie möchten eine kleine Abschiedsfeier für Ihre Lehrerin organisieren. Besprechen Sie Ort, Zeit, Geschenk, Essen und Musik.|Ваш курс немецкого скоро закончится. Вы хотите устроить небольшой прощальный праздник для учительницы. Обсудите место, время, подарок, еду и музыку.
+In Ihrer Straße soll es im Sommer ein Fest für alle Nachbarn geben. Besprechen Sie Termin, Essen, Programm für Kinder, Einladung und Aufgaben.|На вашей улице летом планируют праздник для всех соседей. Обсудите дату, еду, программу для детей, приглашение и задачи.
+Sie möchten mit Freunden drei Tage mit dem Fahrrad fahren. Besprechen Sie Strecke, Termin, Übernachtung, Gepäck und Pannen.|Вы хотите с друзьями три дня путешествовать на велосипедах. Обсудите маршрут, дату, ночлег, багаж и поломки.
+Eine Freundin braucht einen Laptop für die Arbeit und versteht nicht viel von Technik. Besprechen Sie, wie Sie ihr helfen können.|Подруге нужен ноутбук для работы, а в технике она разбирается плохо. Обсудите, как вы можете ей помочь.
+Freunde von Ihnen heiraten, und viele Gäste kommen mit kleinen Kindern. Besprechen Sie, wie Sie die Kinder während der Feier betreuen.|Ваши друзья женятся, и многие гости приедут с маленькими детьми. Обсудите, как вы присмотрите за детьми во время праздника.
+Ihre Großmutter möchte ans Meer fahren, hat aber kein Auto. Besprechen Sie, wie sie dorthin kommt und wer sie begleitet.|Ваша бабушка хочет поехать на море, но у неё нет машины. Обсудите, как она туда доберётся и кто её будет сопровождать.
+Ein Freund von Ihnen ist nach Wien gezogen. Sie möchten ihn zusammen besuchen. Besprechen Sie Termin, Anreise, Übernachtung, Programm und Geschenk.|Ваш друг переехал в Вену. Вы хотите вместе его навестить. Обсудите дату, дорогу, ночлег, программу и подарок.
+Der Raum von Ihrem Deutschkurs sieht langweilig aus. Sie dürfen ihn schöner machen. Besprechen Sie Ideen, Material, Kosten, Termin und Helfer.|Комната, где занимается ваша группа, выглядит скучно. Вам разрешили её украсить. Обсудите идеи, материалы, расходы, время и помощников.

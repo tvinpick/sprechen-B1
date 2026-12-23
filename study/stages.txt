@@ -1,0 +1,117 @@
+lernen|class|Globe with meridians|ms,ws|Books,Headphone,Memo
+shopping|room|Window,Framed picture|wx|Credit card,Shopping bags*1.3,Package
+car|city|Deciduous tree|mb,w|Tram*1.5,Bicycle*1.2
+office|office|Window,Calendar|mx|Hot beverage,Cat*1.2,Potted plant
+sports|park|Sun|m,wr|Soccer ball,Running shoe,Tennis
+kids|room|Framed picture,Window|b,g|Video game,Mobile phone,Teddy bear
+living|nature|Houses|w,m|House with garden*1.4,Office building*1.4
+food|kitchen||mk,w|Pizza,Pot of food*1.2,Carrot
+reisen|beach|Airplane,Sun|m,wl|Luggage,Camera,Beach with umbrella*1.4
+animals|room|Window,Framed picture|g,w|Dog*1.4,Cat*1.2,Paw prints
+kita|room|Kite,Rainbow|b,wt,g|Crayon,Teddy bear*1.3,Puzzle piece
+dinner|warm|Window,Framed picture|m,g,w|Cup with straw,Spaghetti*1.3,Green salad
+smoke|warm|No smoking,Framed picture|mb,w|Cigarette,Hot beverage,Fork and knife with plate
+veggie|kitchen||w,m|Green salad*1.2,Broccoli,Cut of meat
+mama|room|Window,Framed picture|m,ww|T-shirt,Pot of food*1.3,Bed*1.3
+nap|office|Zzz,Window|mo|Alarm clock,Laptop*1.2,Hot beverage
+chores|room|Window,Framed picture|m,w|Broom*1.4,Bucket,Sponge
+infonet|office|Red question mark,Globe with meridians|wz|Newspaper,Laptop*1.3,Magnifying glass tilted left
+fastfood|city||b,mc|Hamburger*1.3,French fries,Cup with straw
+dream|mountain|Sun|Man climbing,Woman surfing|Trophy,Sports medal
+feste|warm|Balloon,Confetti ball|m,g,w|Wrapped gift,Birthday cake*1.3,Party popper
+studium|class|Graduation cap|ms,Man construction worker|Books,Money bag,Hammer and wrench
+pcschool|class|Globe with meridians|wt,b|Desktop computer*1.4,Books
+fremd|class|World map|wh,m,wc|Speech balloon*1.2,Books,Headphone
+clothes|room|Mirror,Window|w,g|T-shirt,Dress*1.3,Jeans
+coed|class|Bell|b,g|Books,Pencil,Notebook
+music|warm|Musical notes,Framed picture|g,mc|Violin,Guitar*1.4,Musical keyboard
+dating|night|Two hearts|ml,wc|Mobile phone,Hot beverage,Rose
+tv|room|Television*1.7|b,g|Popcorn*1.2,Video game
+cash|shop|Atm sign|w,m|Euro banknote,Coin,Credit card
+used|market||wr,mb|Label,Couch and lamp*1.4,T-shirt
+social|plain:#dfe9fb|Thumbs up,Red heart|wc,mc|Speech balloon*1.2,Mobile phone*1.2,Camera
+plastic|park|Recycling symbol|m,g|Beverage box,Wastebasket*1.3,Shopping bags
+bus|city||w,om|Bus*1.8,Ticket
+abroad|city|Airplane|mb,wl|Luggage*1.2,World map*1.2,Key
+wg|warm|Window,Key|mc,wr,mb|Broom,Pizza*1.2,Hot beverage
+volunteer|park|Red heart|m,ww,ws|Seedling,Basket*1.2,Gloves
+ebooks|warm|Window,Framed picture|w,om|Books*1.2,Mobile phone,Glasses
+sidejob|city||ms,ws|Bicycle*1.4,Newspaper,Coin
+online|office|Window,Teacher|wx|Headphone,Memo,Hot beverage
+roots|nature|Hut|ow,g,om|Basket,Framed picture*1.2,Bread
+papers|warm|Framed picture,Window|w|Old key,Page with curl*1.2,Magnifying glass tilted left,Envelope
+settle|nature|House with garden*1.6|m,b,w|Luggage,Key,Package
+about|office|Window,World map|m,wo|Identification card*1.2,Hot beverage
+about2|room|Alarm clock,Window|m|Bread,Hot beverage,Briefcase*1.2
+meet|city||ms,ws|Waving hand,Hot beverage,Musical note
+meet2|office|Window,Bar chart|mo,wo|Handshake*1.3,Hot beverage
+trip|city|Castle|m,w|High-speed train*1.7,Ticket
+picnic|park|Sun|m,g,w|Sandwich,Basket*1.3,Watermelon
+move|city||m,wr|Package,Delivery truck*1.6,Couch and lamp
+gift|office|Balloon,Window|mo,wo|Euro banknote,Wrapped gift*1.4,Pen
+study|class|Calendar|ms,ws|Books,Hot beverage,Memo
+visit|room|Window,Framed picture|w,mb|Pill,Pot of food*1.3,Teacup without handle
+hike|mountain|Sun|m,w|Backpack*1.2,Compass,Hiking boot
+reunion|class|Graduation cap|mb,wr,ml|Camera,Party popper,Framed picture
+party|office|Balloon,Balloon|wo,mo|Wrapped gift,Birthday cake*1.3,Clinking glasses
+baby|room|Window,Kite|w,m|Baby bottle,Baby*1.4,Wrapped gift
+museum|night|Classical building*1.7|m,wl|Ticket,Flashlight,Amphora
+flea|market||mb,w|Books,Guitar*1.3,Label
+cat|room|Window,Framed picture|wr|Key,Cat*1.5,Potted plant,Envelope
+flood|room|Droplet,Window|m,mb|Bucket*1.2,Couch and lamp*1.2,Sponge
+movie|night|Clapper board|m,wc,w|Popcorn*1.2,Pizza,Television*1.2
+fit|park|Sun|m,wl|Running shoe,Calendar,Badminton
+advice|office|Light bulb,Window|mb,ms|Hammer and wrench,Memo,Laptop*1.2
+dnet|shop||w,m|Laptop*1.2,Shopping bags*1.2
+doffice|office|Window,Bar chart|mo,w|Laptop*1.2,House*1.2
+dsports|park|Sun|wl,m|Running shoe*1.1,Couch and lamp*1.3
+dtraffic|city||m,w|Bicycle*1.2,Automobile*1.4
+pkita|room|Kite,Window|w,m|Teddy bear*1.2,House*1.2
+pdinner|warm|Alarm clock,Window|w,mb|Fork and knife with plate*1.2,Mobile phone
+psmoke|warm|No smoking,Window|w,mr|Hot beverage,Cigarette*1.2
+pveggie|kitchen||mb,w|Cut of meat*1.2,Green salad*1.2
+pmama|room|Window,Framed picture|m,ow|Bed*1.3,Money bag
+pchores|room|Window,Memo|wr,m|Broom*1.3,Bubbles
+pphone|room|Window,Framed picture|w,m|Mobile phone*1.2,Teddy bear
+pstudium|class|Graduation cap|ms,Man mechanic|Books,Hammer and wrench*1.1
+pholiday|beach|Sun|w,mb|Bicycle*1.3,Beach with umbrella*1.3
+pcity|nature|Sun|wr,mc|House with garden*1.4,Cityscape*1.4
+help|plain:#fff0c9|Red question mark,Speech balloon|mz|Ring buoy*1.4,Light bulb
+first|class|Hundred points|m|Memo,Microphone*1.2,Clapping hands
+unknown|plain:#e7e1fa|Red question mark,Red question mark|wz|Game die*1.2,Light bulb,Memo
+points|plain:#d8f0e4|Trophy*1.2,Star|wt,mt|Check mark button,Hundred points*1.3,Memo
+together|plain:#dcebfb|Speech balloon,Speech balloon|m,w|Handshake*1.5
+prep|room|Stopwatch*1.2,Window|ms|Pencil,Memo*1.3,Books
+stories|night|Star|m,w|Open book*1.3,Fire*1.3,Mobile phone
+react|class|Speech balloon|w,m|Clapping hands*1.1,Red question mark,Thumbs up
+sounds|plain:#ffe3e6|Musical notes,Speaker high volume|w|Mouth*1.1,Headphone*1.1,Ear
+day|city|School*1.4|ms,ws|Identification card,Alarm clock,Four leaf clover
+boost|plain:#ffe9cf|Sparkles,Star|mc|Flexed biceps*1.2,Rocket*1.4,Trophy
+open24|night|Convenience store*1.7|w|Glass of milk,Shopping cart*1.4,Alarm clock
+schoolsport|park|School*1.3|b,g|Volleyball*1.1,Running shirt,Soccer ball
+uniform|class|School|b,g|Necktie,Books,T-shirt
+zoo|park|Deciduous tree|m,g|Elephant*1.7,Monkey*1.2,Giraffe*1.5
+breakfast|kitchen||g,m|Cooking*1.2,Bread,Teapot*1.2,Banana
+generations|nature|House with garden*1.5|ow,m,g,om|Birthday cake
+bikework|city|Office building|Man biking,Woman biking|Briefcase
+cookclass|kitchen||b,wk,g|Carrot,Spaghetti*1.2,Tomato
+homework|room|Window,Alarm clock|w,b|Books*1.1,Pencil,Abacus*1.2
+camping|mountain|Sun|m,w|Guitar,Tent*1.7,Fire
+siblings|room|Window,Framed picture|b,g,b|Video game,Soccer ball,Teddy bear
+fathers|room|Window,Kite|Man feeding baby|Baby bottle,Teddy bear*1.2,Alarm clock
+phoneschool|class|No mobile phones|wt,g|Package*1.2,Mobile phone off*1.1
+moneygift|warm|Balloon,Confetti ball|w,m|Euro banknote,Envelope*1.2,Wrapped gift*1.2
+sweets|kitchen||g,ow|Candy,Chocolate bar,Lollipop,Cookie
+stress|office|Cloud with lightning,Alarm clock|Man facepalming|Page with curl,Laptop*1.2,Telephone
+wedding|plain:#fde8ee|Church*1.3,Red heart|Man in tuxedo,Woman with veil|Bouquet,Shortcake*1.3,Ring
+ki|office|Light bulb,Window|w,Robot|Mobile phone,Laptop*1.2,Speech balloon
+fly|nature|Airplane|m,wl|High-speed train*1.6,Globe showing europe-africa
+garden|park|Sun|Woman farmer,g|Tomato,Seedling*1.2,Bucket,Carrot
+farewell|class|Balloon|ms,wt,ws|Shortcake,Bouquet*1.2,Open book
+street|city|Balloon|mb,g,wh|Musical notes,Pizza*1.1,Cup with straw,Soccer ball
+bikes|nature|Mountain*1.3|Man biking,Woman biking|Tent
+laptop|shop|Label|w,mx|Computer mouse,Credit card
+kidsday|room|Balloon,Two hearts|b,w,g|Crayon,Teddy bear*1.2,Popcorn
+grandma|beach|Sun|ow,m|Luggage*1.2,High-speed train*1.6
+vienna|city|Castle*1.4|m,w,mb|Luggage,Hot beverage,Shortcake
+classroom|class|World map|m,wr|Paintbrush,Bucket*1.1,Cactus,Ladder*1.4

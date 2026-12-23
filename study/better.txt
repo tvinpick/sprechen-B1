@@ -14,6 +14,20 @@
 *|Wenn ich Kind war …|Als ich ein Kind war, …|Когда я был ребёнком, …|Один период в прошлом — als. Wenn — для повторений и условий.
 *|Das ist alles.|Damit bin ich am Ende meiner Präsentation. Haben Sie noch Fragen?|На этом моя презентация окончена. У вас есть вопросы?|Чёткий финал даёт пункт за пятый слайд и красиво переводит к третьей части.
 *|Deine Präsentation war gut.|Mir hat besonders gut gefallen, dass Sie von Ihrer Familie erzählt haben.|Мне особенно понравилось, что вы рассказали о своей семье.|В отзыве назови конкретную деталь. Одно слово gut показывает, что ты не слушал.
+*|Am Montag ich arbeite lange.|Am Montag arbeite ich lange.|В понедельник я работаю долго.|Глагол всегда на втором месте. Если начал с времени, ich идёт после глагола.
+*|Ich habe nach Hause gegangen.|Ich bin nach Hause gegangen.|Я пошёл домой.|Глаголы движения берут sein: ich bin gegangen, gefahren, gekommen.
+*|Wir treffen in der Stadt.|Wir treffen uns in der Stadt.|Мы встречаемся в городе.|Встречаться друг с другом — sich treffen. В планировании эта фраза нужна всегда.
+*|Ich warte auf dir.|Ich warte auf dich.|Я жду тебя.|После warten auf винительный падеж: auf dich, auf den Bus.
+*|Ich freue mich für den Urlaub.|Ich freue mich auf den Urlaub.|Я жду отпуска с радостью.|Auf — о том, что впереди. Über — о том, что уже есть: Ich freue mich über das Geschenk.
+*|Ich mag spielen Fußball.|Ich spiele gern Fußball.|Я люблю играть в футбол.|Любимое занятие — это глагол и gern. Mögen нужен для вещей и людей.
+*|Ich bin kalt.|Mir ist kalt.|Мне холодно.|Ощущения говорят через mir: Mir ist kalt, mir ist warm, mir ist langweilig.
+*|Das ist mehr billig.|Das ist billiger.|Это дешевле.|Сравнение делает окончание -er, слово mehr не нужно.
+*|Man muss hier nicht rauchen.|Man darf hier nicht rauchen.|Здесь нельзя курить.|Nicht müssen — «не обязательно», nicht dürfen — «нельзя».
+*|Können Sie sagen, wo ist der Bahnhof?|Können Sie mir sagen, wo der Bahnhof ist?|Не подскажете, где вокзал?|В вопросе внутри предложения глагол уходит в конец.
+*|Ich fahre nach meine Eltern.|Ich fahre zu meinen Eltern.|Я еду к родителям.|К людям — zu и дательный падеж. Nach нужен для городов и стран.
+*|Ich habe keine Zeit kochen.|Ich habe keine Zeit zu kochen.|У меня нет времени готовить.|После Zeit, Lust и Möglichkeit перед глаголом ставь zu.
+*|Ich studiere für die Prüfung.|Ich lerne für die Prüfung.|Я готовлюсь к экзамену.|Studieren — учиться в университете. Готовиться и учить — lernen.
+*|Das kostet viel teuer.|Das ist sehr teuer.|Это очень дорого.|Kosten требует суммы: Das kostet viel. Teuer идёт с ist.
 kita|Kindergarten ist gut für sozial.|Im Kindergarten lernen Kinder, miteinander zu spielen.|В детском саду дети учатся играть вместе.|Не ищи умное слово, опиши действие.
 dinner|Wir essen immer zusammen am Abend.|Abends essen wir fast immer zusammen.|По вечерам мы почти всегда едим вместе.|Время в начале фразы сразу улучшает звучание. Fast immer правдивее.
 smoke|Rauchen ist verboten sein muss.|Rauchen sollte im Restaurant verboten sein.|Курение в ресторане должно быть запрещено.|Модальный глагол на втором месте, verboten sein в конце.

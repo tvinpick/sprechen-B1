@@ -36,3 +36,6 @@ Balance scale
 Link
 Chart increasing
 Page facing up
+Fire
+Key
+Rocket

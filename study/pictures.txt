@@ -1,3 +1,40 @@
+Elephant|Elefant|große Tiere|1
+Monkey|Affen?\b|1
+Tent|Zelt|zelten|gezeltet|Camping|1
+Candy|Süßigkeit|Bonbon|Süßes\b|Süßem|Zucker|1
+Chocolate bar|Schokolade|1
+Necktie|Uniform|Hemd|1
+Volleyball|Volleyball|1
+Skis|Ski\b|1
+Pancakes|Pfannkuchen|1
+Bowl with spoon|Haferbrei|Joghurt|1
+Butter|Butter\b|1
+Rescue workers helmet|Helm\b|1
+Bouquet|Blumen\b|1
+Ring|Hochzeit|heirat|geheiratet|Brautpaar|1
+Robot|künstliche|Künstliche|1
+Seedling|Kräuter|anbauen|Pflanzen|Ernte|Datscha|1
+Cactus|Kakteen|1
+Paintbrush|streichen|Farbe\b|1
+Ladder|Leiter\b|1
+Crayon|Kreide|malen\b|bemalen|1
+Camera|Fotobuch|Fotoalbum|Fotos?\b|1
+Socks|Socken|1
+Flashlight|Taschenlampe|1
+Castle|Schloss|Wien\b|1
+Toolbox|Werkzeug|reparier|Reparieren|1
+Stethoscope|Hausarzt|Facharzt|Arztpraxis|Poliklinik|1
+Playground slide|Spielplatz|Spielplätze|Rutsche|1
+Bus stop|Haltestelle|Bushaltestelle|1
+Watch|auf die Uhr|1
+Chart increasing|Grafik|Besprechung|1
+Tooth|Zähne|1
+Pie|Kuchenverkauf|Teig|1
+Wine glass|Restaurant|Kellner|2
+Keyboard|Tastatur|1
+Exploding head|Stress\b|stresst|nervös|wütend|2
+Snowflake|schneit|minus dreißig|Winter\b|2
+Triangular flag|Strecke|2
 Baby|Babys?\b|1
 Boy|Sohn|Söhne|Junge\b|Neffe|Bruder|Emre|1
 Girl|Tochter|Nichte|Schwester|Mädchen(?!schule)|1

@@ -169,12 +169,14 @@ def rows(name):return [l.split('|') for l in Path('study/'+name+'.txt').read_tex
 rules=[[slug(k),'|'.join(words),int(p)] for k,*words,p in rows('pictures')]
 covers={k:[slug(x) for x in v] for k,*v in rows('covers')}
 art={f.stem for f in Path('study/art').glob('*.webp')}
+stages={k[6:] for k in art if k.startswith('stage-')};art={k for k in art if not k.startswith(('stage-','scene-'))}
 assert not [x for x in [r[0] for r in rules]+sum(covers.values(),[])+[slug(x[0]) for x in rows('ui')] if x not in art]
 assert set(covers)==set(by_id),set(covers)^set(by_id)
+assert stages=={k for k,a in by_id.items() if a['type']!='photo'},stages^{k for k,a in by_id.items() if a['type']!='photo'}
 for a in all_topics:
     if a.pop('scene',None):a['pic']=uri('study/art/scene-'+a['id']+'.webp','image/webp')
 def build():
-    html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf'))+''.join('.a-'+k+'{background-image:url('+uri('study/art/'+k+'.webp','image/webp')+')}\n' for k in sorted(art) if not k.startswith('scene-')))
+    html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf'))+''.join('.a-'+k+'{background-image:url('+uri('study/art/'+k+'.webp','image/webp')+')}\n' for k in sorted(art))+''.join('.sc-'+k+'{background-image:url('+uri('study/art/stage-'+k+'.webp','image/webp')+')}\n' for k in sorted(stages)))
     for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Manrope font')[-1]+'</template></body>')
