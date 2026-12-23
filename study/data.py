@@ -1,0 +1,177 @@
+from pathlib import Path
+import base64, json,runpy,re
+d=runpy.run_path("src/lessons.py")
+def uri(path,typ):
+    return "data:"+typ+";base64,"+base64.b64encode(Path(path).read_bytes()).decode()
+all_topics=[]
+slides={}
+for ln in Path("study/speeches.txt").read_text().strip().splitlines():
+    k,*fields=ln.split('|');assert len(fields)==7;slides[k]=fields
+m=['Скажи главное','Объясни почему','Приведи пример','Покажи другую сторону','Верни вопрос']
+p=['Начало и план','Мой опыт','Как у нас в стране','Плюсы, минусы и мнение','Вывод и благодарность']
+tips=['Объяви тему и подскажи слушателям, в каком порядке пойдёт рассказ. Слова zuerst, dann и zum Schluss помогают держать план.',
+'Приведи случай из жизни. Если опыта нет, скажи Das habe ich selbst noch nicht erlebt и расскажи о знакомом примере.',
+'Можно ограничиться своим городом, семьёй или кругом знакомых. Приведи один наблюдаемый пример.',
+'Назови плюс и сложность, затем скажи, что важнее для тебя. Связки aber, allerdings и deshalb показывают ход мысли.',
+'Закончить можно одним выводом и благодарностью. Новые аргументы здесь не нужны.']
+def firsttext(de,ru):
+    return ('Guten Tag. Heute spreche ich über das Thema „'+de+'“. Zuerst erzähle ich von meinen Erfahrungen. Dann beschreibe ich die Situation in meinem Heimatland. Danach nenne ich einige Vor- und Nachteile und sage, was ich selbst darüber denke.',
+        'Добрый день. Сегодня я расскажу на тему «'+ru+'». Сначала я поделюсь своим опытом. Затем опишу ситуацию в моей стране. После этого назову несколько плюсов и минусов и скажу, что сам об этом думаю.')
+for section in Path('study/topics.txt').read_text().strip().split('@')[1:]:
+    rows=[l.split('|') for l in section.strip().splitlines() if l.strip()]
+    k,t,de,q,r,art=rows[0]; main=k in slides
+    assert len(rows)==11 and all(len(l)==3 for l in rows[1:8]) and all(len(l)==5 for l in rows[8:]),(k,len(rows),list(map(len,rows)))
+    a=dict(id=k,t=t,de=de,art=art,type='talk' if main else 'life',q=q,r=r,c=[],a=[],slides=[])
+    for i,(g,u,h) in enumerate(rows[1:6]):
+        title=m[i]
+        if k in ('settle','papers','roots'):
+            title={'roots':['Ответь прямо','Добавь воспоминание','Приведи пример','Перейди к настоящему','Спроси собеседника'],
+            'papers':['Назови источник','Объясни интерес','Скажи, что сделал','Уточни, в чём не уверен','Переспроси при необходимости'],
+            'settle':['Назови причину','Объясни её','Приведи пример','Расскажи о подготовке','Уточни при необходимости']}[k][i]
+        a['c'].append([title,g,u,h])
+    a['alt']=['Другой вариант']+rows[6]
+    for n,(question,ru,eg,translation,why) in enumerate(rows[8:]):a['a'].append(['Продолжение '+str(n+1),eg,translation,why,question,ru])
+    if main:
+        rt,pros,pror,finish,finishr,fb,fbr=slides[k]
+        first,firstr=firsttext(de,rt)
+        exp=[1,2,3]
+        content=[(first,firstr),(' '.join(rows[j][0] for j in exp),' '.join(rows[j][1] for j in exp)),rows[7][:2],(pros,pror),(finish+' Damit bin ich am Ende meiner Präsentation. Vielen Dank fürs Zuhören!',finishr+' На этом моя презентация окончена. Большое спасибо за внимание!')]
+        a['slides']=[[p[i],g,u,tips[i]] for i,(g,u) in enumerate(content)]
+        a['fb']=['Отзыв и вопрос партнёру',fb,fbr,'Вспомни одну конкретную деталь из чужого выступления. Скажи, что тебя заинтересовало, и спроси о том, чего ещё не услышал.']
+    else:
+        a['extra']=['Ещё одна деталь']+rows[7]
+    all_topics.append(a)
+by_id={a['id']:a for a in all_topics}
+lesson_titles={'about':'Как представиться','about2':'Распорядок дня','meet':'Знакомство на «ты»','meet2':'Знакомство на «вы»','first':'План презентации','help':'Если растерялся'}
+klabels={'plan':['Предложение','Уточнение','Поиск решения','Договорённость'],'guide':p,'photo':['Что видно на фото','Переход к своему опыту'],'discuss':['Перескажи мысль','Дай своё мнение'],'self':['Коротко о себе','Добавь деталь','Расскажи о случае'],'meet':['Представься','Поддержи тему','Спроси в ответ']}
+titles={'trip':['Перенеси встречу','Сравни транспорт','Уточни время и место','Подведи итог'],'picnic':['Предложи место','Раздели задачи','Если будет дождь','Как всех предупредить'],'move':['Согласуй время','Подумай о транспорте','Предложи помощь','Подведи итог'],'gift':['Предложи подарок','Если слишком дорого','Распредели задачи','Выбери момент'],'study':['Назови дни','Подбери место','Объясни цель','Договорись о подготовке'],'visit':['Узнай удобное время','Предложи покупки','Раздели помощь','Помоги на неделе']}
+for s in d['scenes']:
+    k=s['kind'];key=s['id']
+    if k in ('talk','feedback'):continue
+    if k=='life':
+        to=by_id[{'family':'roots','archive':'papers','moveDE':'settle'}[key]]
+        for x in s['cards']:
+            if not any(x['q']==c[4] for c in to['a']):to['a'].append(['Ещё один вопрос',x['ex'],x['tr'],x['why'],x['q'],x['ru']])
+        continue
+    type={'self':'self','meet':'self','guide':'guide','rescue':'guide','discuss':'discuss'}.get(k,k)
+    label=lesson_titles.get(key,s['title'])
+    a=dict(id=key,t=label,de=s['de'],art={'plan':'train','self':'person','guide':'book','photo':'photo','discuss':'chat'}[type],type=type,goal=s['goal'].replace(' Открой фото касанием.',''),c=[],a=[],slides=[])
+    if 'pic' in s:a['pic']=uri('src/www/photos/'+str(s['pic'])+'.jpg','image/jpeg')
+    for i,x in enumerate(s['cards']):
+        title=titles.get(key,klabels.get(k,[]))
+        label=title[i] if i<len(title) else "Ситуация "+str(i+1)
+        a['c'].append([label,x['ex'],x['tr'],x.get('why') or x['idea'],x['q'],x['ru']]+x.get('simple',[]))
+    all_topics.append(a)
+def sections(name):
+    for part in Path('study/'+name+'.txt').read_text().strip().split('@')[1:]:
+        yield [l.split('|') for l in part.strip().splitlines()]
+def six(row):
+    title,q,qr,g,u,why=row
+    return [title,g,u,why,q,qr]
+for rows in sections('short'):
+    (k,t,de,q,r,art),exp,home_country,view,finish,*asked=rows
+    assert len(asked)==3 and len(finish)==2,k
+    first=firsttext(de,t)
+    c=[[title]+row for title,row in zip(('Расскажи о себе','Как у нас в стране','Плюс, минус и мнение'),(exp,home_country,view))]
+    end=(finish[0]+' Damit bin ich am Ende meiner Präsentation. Vielen Dank fürs Zuhören!',finish[1]+' На этом моя презентация окончена. Большое спасибо за внимание!')
+    all_topics.append(dict(id=k,t=t,de=de,art=art,type='talk',q=q,r=r,short=1,c=c,
+        a=[['Продолжение '+str(n+1),g,u,why,question,ru] for n,(question,ru,g,u,why) in enumerate(asked)],
+        slides=[[p[i],g,u,tips[i]] for i,(g,u) in enumerate([first,exp[:2],home_country[:2],view[:2],end])],
+        path=[['c.0',q,r],['a.0'],['a.1'],['a.2']]))
+for rows in sections('plans'):
+    (k,t,de,goal),*body=rows
+    assert len(body)==7,k
+    all_topics.append(dict(id=k,t=t,de=de,goal=goal,art='train',type='plan',c=[six(x) for x in body[:4]],a=[six(x) for x in body[4:]],slides=[]))
+for rows in sections('scenes'):
+    (k,t,scene,goal),look,own,*asked=rows
+    assert len(asked)==3,k
+    c=[[title,g,u,why,q,ru] for title,(g,u,why),(q,ru) in zip(klabels['photo'],(look,own),(('Was sehen Sie auf dem Bild?','Что вы видите на картинке?'),('Welche Erfahrungen haben Sie damit?','Какой у вас опыт в этой теме?')))]
+    all_topics.append(dict(id=k,t=t,de='Beschreiben Sie das Bild. Berichten Sie anschließend von Ihren Erfahrungen.',goal=goal,scene=scene,art='photo',type='photo',c=c,a=[['Продолжение '+str(n+1),g,u,why,q,ru] for n,(q,ru,g,u,why) in enumerate(asked)],slides=[]))
+for rows in sections('pairs'):
+    (k,t,de,name,card),*turns=rows
+    assert len(turns)==5 and all(len(x)==5 for x in turns),k
+    turns=[[title,g,u,why,q,ru] for title,(q,ru,g,u,why) in zip(('Перескажи свой текст','Скажи своё мнение','Ответь на возражение','Расскажи о себе и спроси','Придите к общему выводу'),turns)]
+    all_topics.append(dict(id=k,t=t,de=de+' · '+name+' — «'+card+'»',goal='У каждого свой текст на одну тему. Перескажи его, выслушай партнёра, потом обсудите тему и придите к выводу.',art='chat',type='discuss',c=turns[:2],a=turns[2:],slides=[],path=[['c.0'],['c.1'],['a.0'],['a.1'],['a.2']]))
+for rows in sections('guides'):
+    (k,t,goal),*body=rows
+    all_topics.append(dict(id=k,t=t,de=t,goal=goal,art=dict(unknown='bulb',together='chat').get(k,'stat'),type='guide',c=body,a=[],slides=[]))
+by_id={a['id']:a for a in all_topics}
+# Exam reports. One report counts once per topic, whatever number of people it retells.
+reports=[l.split('|') for l in Path('study/reports.txt').read_text().strip().splitlines()]
+sources={k:[t,u] for k,t,u in (l.split('|') for l in Path('study/sources.txt').read_text().strip().splitlines())}
+for x in reports:
+    assert len(x)==8 and x[6] in sources,x
+    x[4:6]=[[k for k in v.split(',') if k] for v in x[4:6]]
+    for k in set(x[4]+x[5]):by_id[k]['n']=by_id[k].get('n',0)+1
+better=[]
+for k,*row in (l.split('|') for l in Path('study/better.txt').read_text().strip().splitlines()):
+    assert len(row)==4,row
+    if k=='*':better.append(row)
+    else:by_id[k]['better']=row
+for section in Path('study/continue.txt').read_text().strip().split('@')[1:]:
+    key,*rows=section.strip().splitlines()
+    a=by_id[key]
+    assert len(rows)==3 and not a['a'],key
+    for row in rows:
+        title,de,ru,eg,translation,why=row.split('|')
+        a['a'].append([title,eg,translation,why,de,ru])
+for a in all_topics:
+    assert a['type']=='guide' or len(a['a'])>=3
+    for x in a['c']+a['a']+a['slides']:
+        for j,s in enumerate(x):
+            x[j]=re.sub(r'\bAlex\b','Alexander',re.sub(r'\bАлекс\b','Александр',s)).replace('В прошлые выходные я ездил с друзьями','В прошлые выходные я ездила с друзьями').replace('in Riga geboren','in Kasachstan geboren').replace('Родился в Риге','Родился в Казахстане')
+# Dialogue turns point to the lesson cards, so translations and explanations stay in sync.
+for ln in Path("study/bridges.txt").read_text().strip().splitlines():
+    key,q1,r1,q2,r2,q3,r3,choice=ln.split('|')
+    a=by_id[key]
+    a['path']=[['c.0',a['q'],a['r']],['c.1',q1,r1],['c.2',q2,r2]]
+    if q3:a['path'].append(['c.3',q3,r3])
+    a['path'].append(['a.'+choice])
+for a in all_topics:
+    if 'path' in a or not a['a']:continue
+    a['path']=[['c.'+str(i)] for i in range(len(a['c']))]
+    k=a['id']
+    if a['type']=='photo':
+        a['path'].insert(1,['a.0'])
+        a['path'].append(['a.1'])
+    elif a['type']=='plan':
+        a['path'].append(['a.'+dict(trip='1',study='1').get(k,'2' if k in ('picnic','move','gift','visit') else '0')])
+    elif a['type']=='discuss':
+        a['path'].append(['a.0'])
+    elif k=='about':a['path'].append(['a.2'])
+    elif k=='about2':a['path'].append(['a.2'])
+    elif k=='meet':
+        a['path'].append(['a.0','Ich mache am Wochenende auch gern Fotos. Was fotografierst du am liebsten?','Мне по выходным тоже нравится фотографировать. Что ты больше всего любишь снимать?'])
+    elif k=='meet2':
+        a['path'].append(['a.0','Ich suche oft das Gespräch mit Kollegen. Seit wann lernen Sie schon Deutsch?','Я часто стараюсь поговорить с коллегами. С каких пор вы учите немецкий?'])
+for a in all_topics:
+    for card in a.get("path",[]):
+        k,n=card[0].split('.')
+        x=a[k][int(n)]
+        assert len(card)==3 or len(x)>=6
+assert len(all_topics)==len(set(a['id'] for a in all_topics))
+phrases=[]
+for l in Path('study/phrases.txt').read_text().splitlines():
+    if not l.strip():continue
+    if l.startswith('@'):g=l[1:];continue
+    f=l.split('|');assert len(f)==5
+    phrases.append([g]+f)
+puzzles=[l.split('|') for l in Path('study/order.txt').read_text().strip().splitlines()]
+assert len(puzzles)==len(phrases)
+for row,parts in zip(phrases,puzzles):
+    assert ' '.join(parts)==row[5].split('~')[0],row
+    row.append(parts)
+for a,b,c in d['sos']:phrases.append(['Если растерялся',b,a,c,'Используй, когда нужно выиграть время или уточнить смысл.',''])
+def build():
+    html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf')))
+    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better)]:
+        html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
+    html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Manrope font')[-1]+'</template></body>')
+    html=html.replace('/*CODE*/',Path('study/app.js').read_text())
+    assert 'виктор' not in html.lower()
+    Path('final').mkdir(exist_ok=True)
+    Path('final/B1-Themen.html').write_text(html)
+    print('Topics',len(all_topics),'blocks',sum(len(t['c']) for t in all_topics),'questions',sum(len(t['a']) for t in all_topics),'phrases',len(phrases),'slides',len(slides))
+    print('DE example word counts:',[sum(len(c[1].split()) for c in t['slides']) for t in all_topics if t['slides']])
+if __name__=='__main__':build()
+

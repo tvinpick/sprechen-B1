@@ -1,0 +1,19 @@
+Sprechzeit B1. Unofficial training material. Original exercise texts and prompts.
+Vosk Android 0.3.47, small German model 0.15. Copyright 2020 Alpha Cephei Inc. Apache License 2.0. https://alphacephei.com/vosk/models
+Java Native Access 5.13.0. Apache License 2.0. https://github.com/java-native-access/jna
+Audio examples generated with Piper, thorsten medium, German, Thorsten Voice, CC0. https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/medium
+Manrope font, SIL Open Font License (www/OFL.txt).
+Photographs by contributors to Pexels. https://www.pexels.com/license/
+https://www.pexels.com/photo/4173323/
+https://www.pexels.com/photo/7203881/
+https://www.pexels.com/photo/1251833/
+https://www.pexels.com/photo/16116887/
+https://www.pexels.com/photo/9354880/
+https://www.pexels.com/photo/9576752/
+https://www.pexels.com/photo/6929206/
+https://www.pexels.com/photo/4199194/
+Exam references for independent training as of 21 Dec 2026
+https://www.gast.de/fileadmin/gast.de/GAST/5_DTZ/PDF/DTZ_UEbungssatz_1_Erwachsene.pdf
+https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/
+https://shop.telc.net/media/catalog/product/file/2/0/20201225_5061-b00-010301_web.pdf
+https://bfu.goethe.de/b1_mod/sprechen.php
