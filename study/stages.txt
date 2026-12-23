@@ -115,3 +115,7 @@ kidsday|room|Balloon,Two hearts|b,w,g|Crayon,Teddy bear*1.2,Popcorn
 grandma|beach|Sun|ow,m|Luggage*1.2,High-speed train*1.6
 vienna|city|Castle*1.4|m,w,mb|Luggage,Hot beverage,Shortcake
 classroom|class|World map|m,wr|Paintbrush,Bucket*1.1,Cactus,Ladder*1.4
+phomework|class|Alarm clock|w,mt|Books*1.1,Pencil,Soccer ball
+pcamping|mountain|Sun|mb,wl|Tent*1.6,Luggage
+pki|room|Window,Light bulb|wh,m|Mobile phone*1.2,Books*1.2
+pstress|office|Alarm clock,Window|m,wo|Teddy bear,Laptop*1.2,Money bag

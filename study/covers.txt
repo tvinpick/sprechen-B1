@@ -137,3 +137,7 @@ react|Clapping hands|Red question mark|Thumbs up
 sounds|Mouth|Headphone|Musical notes
 day|Identification card|School|Four leaf clover
 boost|Rocket|Flexed biceps|Sparkles
+phomework|Pencil|Books|Soccer ball
+pcamping|Tent|Hotel|Mountain
+pki|Robot|Teacher|Mobile phone
+pstress|Balance scale|Alarm clock|House

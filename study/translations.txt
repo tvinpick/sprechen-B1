@@ -177,3 +177,10 @@ Freunde von Ihnen heiraten, und viele Gäste kommen mit kleinen Kindern. Besprec
 Ihre Großmutter möchte ans Meer fahren, hat aber kein Auto. Besprechen Sie, wie sie dorthin kommt und wer sie begleitet.|Ваша бабушка хочет поехать на море, но у неё нет машины. Обсудите, как она туда доберётся и кто её будет сопровождать.
 Ein Freund von Ihnen ist nach Wien gezogen. Sie möchten ihn zusammen besuchen. Besprechen Sie Termin, Anreise, Übernachtung, Programm und Geschenk.|Ваш друг переехал в Вену. Вы хотите вместе его навестить. Обсудите дату, дорогу, ночлег, программу и подарок.
 Der Raum von Ihrem Deutschkurs sieht langweilig aus. Sie dürfen ihn schöner machen. Besprechen Sie Ideen, Material, Kosten, Termin und Helfer.|Комната, где занимается ваша группа, выглядит скучно. Вам разрешили её украсить. Обсудите идеи, материалы, расходы, время и помощников.
+Hausaufgaben: ja oder nein?|Домашние задания: да или нет?
+Meine Tochter macht jeden Tag eine Stunde Hausaufgaben. So wiederholt sie alles noch einmal. Ich sehe dabei, was sie schon kann.|Моя дочь каждый день час делает уроки. Так она ещё раз всё повторяет. Я при этом вижу, что она уже умеет.
+Ich fahre jeden Sommer mit dem Zelt weg. Am Morgen höre ich die Vögel. Ein Hotel ist mir zu teuer und zu langweilig.|Каждое лето я уезжаю с палаткой. Утром я слышу птиц. Гостиница для меня слишком дорогая и скучная.
+Mit einem Computerprogramm lernen?|Учиться с компьютерной программой?
+Ich lerne Deutsch mit einem Programm auf dem Handy. Es hat immer Zeit für mich. Meine Fehler sind mir dort nicht peinlich.|Я учу немецкий с программой в телефоне. У неё всегда есть для меня время. Мне там не стыдно за свои ошибки.
+Viel arbeiten oder mehr Freizeit?|Много работать или больше свободного времени?
+Ich arbeite nur noch vier Tage pro Woche. Ich verdiene weniger, aber ich schlafe besser. Am Freitag gehe ich mit meinem Sohn schwimmen.|Теперь я работаю только четыре дня в неделю. Я зарабатываю меньше, но сплю лучше. В пятницу я хожу с сыном плавать.
