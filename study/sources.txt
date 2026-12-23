@@ -10,3 +10,8 @@ f9|expat-rus.de, DTZ|expat-rus.de/deutschtest-zuwanderer
 f10|germany.ru, «Подскажите по В1»|foren.germany.ru/Deutsch/f/27858068.html
 f11|germany.ru, Deutsch-Test für Zuwanderer B1|foren.germany.ru/Deutsch/f/14907204.html
 f12|germany.ru, «Кто недавно сдавал В1»|foren.germany.ru/arch/Deutsch/f/11811211.html
+f13|Goethe-Institut, образец B1 с критериями оценки|goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf
+f14|deutsch-vorbereitung.com, темы и баллы за планирование|deutsch-vorbereitung.com/117-blog-artikel.html
+f15|certium.ai, частые ошибки на устной части|certium.ai/de/guide/common-mistakes-german-b1-sprechen
+f16|heylama.com, за что теряют баллы в планировании|heylama.com/blog/b1-sprechen-gemeinsam-planen-telc-goethe
+f17|getpapagei.app, 24 темы планирования|getpapagei.app/blog/gemeinsam-etwas-planen-b1
