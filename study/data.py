@@ -164,9 +164,18 @@ for row,parts in zip(phrases,puzzles):
     assert ' '.join(parts)==row[5].split('~')[0],row
     row.append(parts)
 for a,b,c in d['sos']:phrases.append(['Если растерялся',b,a,c,'Используй, когда нужно выиграть время или уточнить смысл.',''])
+def slug(n):return n.lower().replace(' ','-')
+def rows(name):return [l.split('|') for l in Path('study/'+name+'.txt').read_text().strip().splitlines()]
+rules=[[slug(k),'|'.join(words),int(p)] for k,*words,p in rows('pictures')]
+covers={k:[slug(x) for x in v] for k,*v in rows('covers')}
+art={f.stem for f in Path('study/art').glob('*.webp')}
+assert not [x for x in [r[0] for r in rules]+sum(covers.values(),[])+[slug(x[0]) for x in rows('ui')] if x not in art]
+assert set(covers)==set(by_id),set(covers)^set(by_id)
+for a in all_topics:
+    if a.pop('scene',None):a['pic']=uri('study/art/scene-'+a['id']+'.webp','image/webp')
 def build():
-    html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf')))
-    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations)]:
+    html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf'))+''.join('.a-'+k+'{background-image:url('+uri('study/art/'+k+'.webp','image/webp')+')}\n' for k in sorted(art) if not k.startswith('scene-')))
+    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Manrope font')[-1]+'</template></body>')
     html=html.replace('/*TEXT*/',Path('study/text.js').read_text())

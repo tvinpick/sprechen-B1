@@ -1,0 +1,97 @@
+lernen|Books|Speech balloon|Alarm clock
+shopping|Laptop|Shopping bags|Package
+car|Tram|Bicycle|Automobile
+office|Laptop|House|Office building
+sports|Running shoe|Soccer ball|Flexed biceps
+kids|Mobile phone|Girl|Video game
+living|Cityscape|House with garden|Deciduous tree
+food|Pot of food|Pizza|Carrot
+reisen|Beach with umbrella|Airplane|Mountain
+animals|Dog|Cat|Paw prints
+kita|Teddy bear|Boy|Girl
+dinner|Fork and knife with plate|Spaghetti|Green salad
+smoke|No smoking|Cigarette|Fork and knife with plate
+veggie|Green salad|Carrot|Cut of meat
+mama|House|Bed|Pot of food
+nap|Sleeping face|Office building|Bed
+chores|Broom|Bubbles|Sponge
+infonet|Newspaper|Laptop|Red question mark
+fastfood|Hamburger|French fries|Canned food
+dream|Man climbing|Trophy|Man swimming
+feste|Party popper|Birthday cake|Balloon
+studium|Graduation cap|Money bag|Books
+pcschool|Desktop computer|School|Teacher
+fremd|Globe with meridians|Speech balloon|Books
+clothes|T-shirt|Dress|Girl
+coed|School|Boy|Girl
+music|Guitar|Musical notes|Soccer ball
+dating|Two hearts|Mobile phone|Speech balloon
+tv|Television|Popcorn|Boy
+cash|Euro banknote|Credit card|Coin
+used|Couch and lamp|T-shirt|Recycling symbol
+social|Mobile phone|Speech balloon|Thumbs up
+plastic|Recycling symbol|Beverage box|Leaf fluttering in wind
+bus|Bus|Ticket|Tram
+abroad|Luggage|Airplane|World map
+wg|Houses|Key|Broom
+volunteer|Raising hands|Red heart|Deciduous tree
+ebooks|Books|Mobile phone|Glasses
+sidejob|Newspaper|Coin|Student
+online|Laptop|Teacher|House
+roots|Houses|Old woman|Old man
+papers|Page facing up|Magnifying glass tilted left|Old key
+settle|House with garden|Key|Luggage
+about|Identification card|Waving hand|Speech balloon
+about2|Alarm clock|Hot beverage|Office worker
+meet|Waving hand|Student|Speech balloon
+meet2|Handshake|Office worker|Speech balloon
+trip|High-speed train|Ticket|Round pushpin
+picnic|Basket|Sandwich|Sun
+move|Delivery truck|Package|Couch and lamp
+gift|Wrapped gift|Euro banknote|Birthday cake
+study|Books|Student|Calendar
+visit|Pot of food|Face with thermometer|Shopping cart
+hike|Mountain|Backpack|Hiking boot
+reunion|Graduation cap|Camera|Party popper
+party|Birthday cake|Balloon|Office building
+baby|Baby|Baby bottle|Wrapped gift
+museum|Classical building|Crescent moon|Ticket
+flea|Label|Books|Couch and lamp
+cat|Cat|Potted plant|Key
+flood|Droplet|Couch and lamp|Raising hands
+movie|Popcorn|Television|Pizza
+fit|Man swimming|Running shoe|Calendar
+advice|Hammer and wrench|Memo|Light bulb
+dnet|Laptop|Shopping bags|Package
+doffice|Laptop|House|Office building
+dsports|Running shoe|Couch and lamp|Flexed biceps
+dtraffic|Bicycle|Tram|Automobile
+pkita|Teddy bear|House|Boy
+pdinner|Fork and knife with plate|Mobile phone|Alarm clock
+psmoke|Cigarette|No smoking|Leaf fluttering in wind
+pveggie|Cut of meat|Green salad|Paw prints
+pmama|Bed|House|Money bag
+pchores|Broom|Bubbles|Memo
+pphone|Mobile phone|Girl|School
+pstudium|Hammer and wrench|Graduation cap|Money bag
+pholiday|Bicycle|Beach with umbrella|House
+pcity|House with garden|Cityscape|Automobile
+shop|Shopping cart|Tomato|Red apple
+boxes|Package|House|Handshake
+home|Laptop|House|Hot beverage
+rail|High-speed train|Luggage|Ticket
+cycle|Bicycle|Deciduous tree|Sun
+out|Fork and knife with plate|Clinking glasses|Speech balloon
+course|Teacher|Books|Speech balloon
+fruit|Red apple|Carrot|Shopping bags
+pharmacy|Pill|Health worker|Lotion bottle
+sick|Face with thermometer|Bed|Teacup without handle
+road|Horizontal traffic light|Child|Automobile
+atm|Atm sign|Euro banknote|Credit card
+family|Spaghetti|Pot of food|Tomato
+office_party|Birthday cake|Office building|Party popper
+help|Ring buoy|Red question mark|Speech balloon
+first|Microphone|Memo|Clapping hands
+unknown|Game die|Red question mark|Light bulb
+points|Hundred points|Check mark button|Trophy
+together|People hugging|Speech balloon|Handshake

@@ -23,6 +23,7 @@ with zipfile.ZipFile(d/'unsigned.apk','a',zipfile.ZIP_DEFLATED) as z:
     z.write(d/'dex/classes.dex','classes.dex')
     z.write('final/B1-Themen.html','assets/reader.html')
     z.write('src/www/OFL.txt','assets/notices/OFL.txt')
+    z.write('src/notices/Fluent-Emoji-LICENSE.txt','assets/notices/Fluent-Emoji-LICENSE.txt')
     z.writestr('assets/notices/Info.txt','\n'.join(x for x in Path('src/notices/Info.txt').read_text().splitlines() if not x.startswith(('Vosk','Java Native'))))
     # MediaPlayer opens recordings by offset, so they must stay uncompressed.
     for k in sorted(json.loads(Path('build/speech.json').read_text())):

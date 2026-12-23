@@ -1,0 +1,175 @@
+Baby|Babys?\b|1
+Boy|Sohn|Söhne|Junge\b|Neffe|Bruder|Emre|1
+Girl|Tochter|Nichte|Schwester|Mädchen(?!schule)|1
+Child|Kind\b|Kindes\b|Kleinkind|dreijährig|1
+kids|Kinder\b|Kindern\b|2
+House with garden|auf dem Land|aufs Land|Garten|Dorf\b|aufs Dorf|Balkon|1
+House|zu Hause|nach Hause|Zuhause|Wohnung|Zimmer|Wohnheim|WG\b|Wohngemeinschaft|Haus\b|wohne|wohnt|gewohnt|2
+Houses|Kleinstadt|kleinen Stadt|kleine Stadt|Ort\b|Heimatort|Wohnort|Nachbar|2
+Cityscape|Stadt\b|Städte|Großstadt|Zentrum|Altstadt|Innenstadt|Heimatstadt|2
+Old woman|Großmutter|Oma\b|Rentnerin|alten? Menschen|ältere|alten Leuten|1
+Old man|Großvater|Opa\b|Rentner\b|Großeltern|Urgroßeltern|im Alter|1
+Woman|Mutter\b|Mama|Frau\b|Cousine|Tante|Freundin\b|Kollegin|Olga|Heike|Petra|Karin|Sabine|Elena|Nina|Anna|Kundin|2
+Man|Vater\b|Mann\b|Onkel|Lukas|Tim\b|Murat|Ben\b|Paul|Jonas|Max\b|Alexander|2
+family|Familie|Verwandte|Generationen|2
+parents|Eltern\b|Paare?\b|Mein Mann und ich|2
+people|Leute\b|Leuten|Menschen|Personen|Gruppe|Gäste|Teilnehmer|Anderen|2
+friends|Freunde\b|Freunden|Freund\b|Bekannte|Gastfreundschaft|zusammenbring|gegenseitig|einander|zu zweit|Zu zweit|zusammen\b|gemeinsam|2
+Handshake|Das passt mir|Passt|passt\b|einig\b|einverstanden|Kompromiss|Vertrauen|kennenlern|kennengelernt|Partner|abgemacht|verabred|3
+Speech balloon|Beispiel|Thema|sprechen|spricht|gesprochen|Gespräch|reden|Reden|erzähl|Diskussion|besprechen|Besprechen|Meinung|sagen|sage\b|3
+Red question mark|Frage\b|Fragen\b|frage\b|fragen\b|Was für|Warum|Wer\?|Wo\?|Wann\?|Wie oft|Woher|Wieso|3
+Thinking face|Was hältst|meinen Sie|meinst du|sehen Sie das|Erfahrung|Ich finde\b|denke\b|denken|überlegen|vermute|Vermutlich|weiß nicht|unsicher|glaube|vielleicht|Vielleicht|Das hängt|kommt auf|3
+Light bulb|Idee|Vorschlag|vorschlagen|schlage vor|Lösung|Tipp|Rat\b|3
+Thumbs up|gefällt mir|gefallen|einverstanden|stimmt|Stimmt|recht\b|Prima|Super\b|gern\b|Gern\b|finde ich gut|finde das gut|Natürlich|Unbedingt|Klar\b|Ja, genau|3
+Plus|Vorteil|Vor- und|Möglichkeit|Chance|3
+Minus|Nachteil|3
+Warning|Problem|gefährlich|Gefahr|vorsichtig|Grenze|Achtung|3
+Trophy|Ziel\b|Profis?\b|Profisport|gewinn|Traumsport|3
+Check mark button|Ergebnis|fertig|geschafft|klappt|geklärt|Ordnung\b|erledig|alles\?|3
+Cross mark|verboten|Verbot|darf nicht|dürfen nicht|Falsch|falsch|3
+Money bag|Geld\b|sparen|spart|spare\b|gespart|Kosten|Gehalt|verdien|Miete|Summen|3
+Euro banknote|Euro\b|Preis|teuer|teurer|billig|günstig|kostet|kosten\b|Bargeld|Schein|Taschengeld|ausgeben|gibt.*aus\b|kostenlos|gratis|2
+Coin|Münzen|1
+Credit card|Karte bezahl|mit Karte|Karte sperren|Konto|meine Karte|Karte verlieren|Karte nicht zurück|Karten ist|1
+Atm sign|Geldautomat|Automat\b|abgehoben|hebe.*Geld ab|1
+Bank|Bank\b|1
+Receipt|Rechnung|Quittung|Garantie|Rechnungen|1
+Wrapped gift|Geschenk|schenk|Überraschung|Gutschein|1
+Birthday cake|Geburtstag|Torte|Kuchen|Geburtstagskind|1
+Party popper|Feier\b|feier|Feste?\b|Festen?\b|Nauryz|Karneval|Klassentreffen|2
+Christmas tree|Weihnachten|Weihnachtsmarkt|1
+Egg|Ostern|Eier\b|1
+Calendar|Termin|Datum|Kalender|Monat\b|Monate\b|Woche\b|Wochen\b|Samstag|Sonntag|Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Wochenende|Juni|August|September|März|Tag\b|Jahr\b|Jahre\b|Jahren\b|3
+Alarm clock|Uhr\b|um sieben|um neun|um fünf|um sechs|um acht|um drei|halb sieben|pünktlich|Uhrzeit|Viertel|morgens|früh\b|Morgen\b|2
+Hourglass not done|Zeit\b|Minuten|Stunden?\b|lange\b|dauert|Geduld|warten|warte\b|Verspätung|später\b|3
+Crescent moon|abends|Abend\b|nachts|Nacht\b|Mitternacht|2
+Books|lerne\b|lernen|gelernt|üben|übe\b|Übung|geübt|Bücher|Bibliothek|Buchhandlung|Archiv|Vokabeln|1
+Open book|Buch\b|lesen\b|lese\b|liest|gelesen|vorlesen|Geschichten?\b|Text\b|Heft|Krimi|2
+Orange book|Rezept|Grammatik|Tagebuch|1
+Memo|Regel|Aufgabe|schreib|Notizen|Liste|Plan\b|planen|Lebenslauf|Bewerbung|notier|aufgeschrieben|Hausaufgaben|Prüfung|2
+Page facing up|Unterlagen|Dokument|Papiere?\b|Zeugnis|Urkunde|Kopie|Anfrage|Ämter|Geburtsurkunde|Versicherung|1
+Teacher|Lehrer|Trainer|Kurs\b|Kurse\b|Kursraum|Sprachkurs|Unterricht|Erzieherin|Klassenlehrerin|Nachhilfe|1
+School|Schule|Klasse\b|Klassen\b|Klassenzimmer|Grundschule|Schulen|1
+Graduation cap|Studi|studi|Ausbildung|Universität|Schulabschluss|1
+Student|Schüler|Student|Lerngruppe|1
+Person standing|allein\b|Allein|selbstständig|niemandem|2
+Backpack|Rucksack|wandern|Wanderung|1
+Hammer and wrench|reparier|Reparatur|Handwerker|Werkzeug|Technik|1
+Office worker|Arbeit\b|arbeite|Beruf|Job\b|Chef|Kolleg|Firma|Firmen|Mitarbeiter|Praktikum|2
+Office building|Büro|1
+Mobile phone|Handy|Smartphone|App\b|Apps\b|anruf|angerufen|rufe.*an\b|telefonier|Telefon|Nachricht\b|Messenger|Chat\b|soziale Medien|Soziale Medien|1
+Laptop|Laptop|Computer|Internet|online|Online|Homeoffice|E-Book|Bildschirm|Profil|1
+Television|Fernseh|fernseh|Fernsehen|Sendung|Film|Komödie|Video|ferngesehen|fern\b|1
+Newspaper|Zeitung|Nachrichten\b|Information|Journalist|1
+Shopping cart|einkauf|Einkauf|eingekauft|Supermarkt|Lebensmittel|Einkäufe|kaufe.*ein\b|1
+Shopping bags|kaufen|kaufe\b|kauft|gekauft|Laden\b|Geschäfte?\b|Marken|Ware|Verkauf|verkauf|Flohmarkt|Markt\b|2
+Package|Paket|Karton|Kiste|zurückschick|liefern|Versand|Umzug|umzieh|umgezogen|ausziehen|ausgezogen|gezogen|1
+Delivery truck|Transporter|Transport|1
+T-shirt|Kleidung|anzieh|Pullover|Uniform|Sachen\b|2
+Dress|Kleid\b|Sommerkleid|Kleider\b|1
+Running shoe|Schuhe|laufe\b|laufen|gelaufen|joggen|1
+Umbrella with rain drops|Regen|regnet|Regenjacke|nass\b|1
+Sun|Sommer|Sonne|warm\b|heiß\b|Wetter|1
+Snowflake|Winter|kalt\b|minus zwanzig|1
+Skis|Ski\b|1
+Mountain|Berge\b|Bergen\b|Hütte|1
+Tent|Zelt|1
+Beach with umbrella|Urlaub|Meer\b|See\b|Türkei|1
+Luggage|Reise|reisen|Koffer|verreis|Ausland|umziehen nach|1
+Airplane|Flugzeug|fliegt|Flug\b|1
+Globe with meridians|anderen Land|neuen Land|Fremdsprache|Sprache|Englisch|Russisch|Kasachisch|Deutsch\b|2
+Automobile|Auto\b|Autos|Fahrer|Benzin|Parkplatz|1
+Bus|Bus\b|Busse|Bushaltestelle|Busverbindung|Haltestelle|1
+High-speed train|Zug\b|Bahn\b|Bahnhof|Bahnsteig|Zugfahrt|Bahnen|umsteigen|einsteigen|1
+Tram|Straßenbahn|1
+Bicycle|Fahrrad|Fahrräder|Rad\b|Radfahren|Radtour|Radwege|1
+Man walking|zu Fuß|spazieren|Spaziergang|Spaziergänge|Schulweg|Weg\b|2
+Round pushpin|Treffpunkt|treffen|Eingang|Haupteingang|Seiteneingang|Platz\b|Adresse|Nähe|2
+Ticket|Fahrkarte|Ticket|Zehnerkarte|Eintritt|die Karten|Karten kaufen|kaufe die Karten|1
+Classical building|Museum|Museen|Kunstmuseum|1
+Framed picture|Bilder\b|Kunst|malen|Bild\b|Foto\b|2
+Camera|Fotos|fotografier|1
+Popcorn|Kino|Fernsehabend|Filmabend|1
+Fork and knife with plate|essen\b|Essen\b|isst|esse\b|gegessen|Abendessen|Mittagessen|Restaurant|Gericht\b|Gerichte|satt\b|hungrig|Mahlzeit|1
+Pot of food|koche|gekocht|Suppe|Topf|Küche|Kochen|kochen|Linsensuppe|Bohnensuppe|1
+Spaghetti|Nudel|1
+Cooked rice|Reis\b|Plow|1
+Green salad|Gemüse|Salat|Vegetarier|vegetarisch|Vegetarisch|1
+Carrot|Karotte|1
+Potato|Kartoffel|1
+Tomato|Tomate|1
+Red apple|Obst|Äpfel|Apfel|1
+Cut of meat|Fleisch|Beschbarmak|1
+Hamburger|Fast Food|Burger|1
+Pizza|Pizza|1
+Bread|Brot|1
+Glass of milk|Milch|1
+Cheese wedge|Käse|1
+Fish|Fisch\b|1
+Peanuts|Nüsse|1
+Dumpling|Teigtaschen|1
+Canned food|Fertig|1
+Honey pot|Honig|1
+Teacup without handle|Tee\b|1
+Hot beverage|Kaffee|Café|Pause\b|Pausen\b|1
+Droplet|Wasser|1
+Cup with straw|Getränke|trinken|trinkt|1
+Cigarette|Zigarette|Rauch\b|rauch|Rauchen|Raucher|1
+No smoking|Rauchverbot|nicht rauchen|Nichtraucher|nicht geraucht|1
+Leaf fluttering in wind|Luft\b|Umwelt|Natur|1
+Deciduous tree|Baum|Bäume|Park\b|Stadtpark|Hofgarten|Wiese|Wald|1
+Recycling symbol|Umweltschutz|trennen.*Müll|Müll|wegwirft|wegwerf|Container|1
+Bubbles|Wäsche|waschen|wäscht|1
+Broom|putz|Hausarbeit|Haushalt|aufräum|sauber|Abwasch|1
+Beverage box|Plastik|Flaschen|1
+Key|Schlüssel|1
+Door|Tür\b|1
+Bed|Bett|schlaf|Schlaf|schläf|übernacht|Übernachtung|Mittagsschlaf|1
+Sleeping face|müde|ausschlafen|1
+Couch and lamp|Sofa|Möbel|Wohnzimmer|Lampe|gemütlich|1
+Chair|Tisch\b|Stuhl|Sessel|Küchentisch|1
+Potted plant|Pflanze|gießen|1
+Bouquet|Blumen|1
+Cat|Katze|Katzen|1
+Dog|Hund\b|Haustier|Tierpension|1
+Paw prints|Tiere?\b|Tieren|Tierarzt|Futter|Füttern|gefüttert|1
+Bird|Vögel|Vogel|1
+Hospital|Krankenhaus|1
+Health worker|Arzt|Ärzte|Apotheker|Medizin|Kinderarzt|Arzttermin|1
+Pill|Apotheke|Medikament|Packung|1
+Face with thermometer|krank|Fieber|Erkältung|erkältet|Kopfschmerzen|Asthma|Allergie|1
+Red heart|gesund|Gesundheit|Liebe\b|liebt|Herz|2
+Flexed biceps|Sport\b|Kraft|trainier|Training|Bewegung|fitter|Fitness|1
+Man climbing|kletter|Kletter|geklettert|Extremsport|1
+Man swimming|schwimm|Schwimm|1
+Soccer ball|Fußball|1
+Boxing glove|Boxen|Ringen|1
+Goal net|Sportverein|Verein|1
+Guitar|Gitarre|Dombra|Musiker|Instrument|Musikschule|1
+Musical notes|Musik\b|Lied|Radio|singen|gesungen|1
+Teddy bear|Spielzeug|spielen|spielt|gespielt|Kindergarten|Spielplätz|Babysitten|1
+Baby bottle|Windeln|1
+Puzzle piece|Hobby|basteln|Unterschied|Mischung|kombinier|2
+Clapper board|Programm|1
+Megaphone|laut\b|Lärm|lauter|1
+Shushing face|leise|ruhig|Ruhe\b|2
+Smiling face with smiling eyes|freu|Freude|Spaß|glücklich|froh|lustig|schön|zufrieden|lach|nett|wunderbar|toll\b|3
+Worried face|Angst|Sorge|Stress|traurig|schlecht|schwierig|schwer\b|Streit|stört|vermiss|einsam\b|Leider|leider|weint|schade|Schade|3
+Yawning face|langweilig|1
+Star-struck|spannend|interessant|Interessen|mutig|stolz|Abenteuer|3
+Folded hands|Vielen Dank|danke|Danke|Bitte\b|bitte\b|Entschuldigung|3
+Waving hand|Guten Tag|Hallo|heiße|Mein Name|vorstellen|3
+Raising hands|helfen|hilft|Hilfe|geholfen|Unterstützung|kümmer|Ehrenamt|ehrenamtlich|unterstütz|2
+Bullseye|wichtig|Wichtig|3
+Balance scale|vergleich|entscheiden|Entscheidung|gerecht|Einerseits|andererseits|Andererseits|Wahl|3
+Identification card|Name\b|Geburtsort|geboren|Herkunft|1
+World map|Kasachstan|Deutschland|Heimatland|Heimat\b|Bamberg|Bayreuth|Nürnberg|Wien|Berlin|Riga|Italien|2
+Horizontal traffic light|Ampel|Zebrastreifen|Straße\b|Kreuzung|Verkehr|1
+Bellhop bell|Hotel\b|1
+Sponge|Handtuch|1
+Microphone|Präsentation|Vortrag|Vielen Dank fürs Zuhören|2
+Ear|zuhören|höre\b|hören|Zuhören|3
+Eyes|sehe\b|sieht|nachsehen|zusehen|schau|3
+Counterclockwise arrows button|verschieben|tauschen|ändern|ändert|noch einmal|wiederhol|zurück\b|3
+Person shrugging|egal\b|irgendwann|Keine Ahnung|nicht genau|Eher nicht|Nicht unbedingt|3
+Man gesturing no|Nein\b|nie\b|niemand|nichts\b|3

@@ -21,7 +21,14 @@ check="""()=>{const h=document.querySelector('#root').textContent,bad=[];
  if(/undefined|NaN|\\[object/.test(h+document.querySelector('#bottom').textContent))bad.push('text');
  if(document.documentElement.scrollWidth>innerWidth+1)bad.push('wide');
  for(const b of document.querySelectorAll('button')){const r=b.getBoundingClientRect();if(r.width&&(r.height<44||r.right>innerWidth+1))bad.push('button '+b.textContent.slice(0,20)+' '+r.height)}
- for(const d of document.querySelectorAll('.de')){const n=d.nextElementSibling,r=n&&(n.matches('.ru')?n:n.matches('details')&&n.querySelector('.ru'));if(!r||r.textContent.trim().length<3)bad.push('no translation: '+d.textContent.slice(0,40))}
+ for(const d of document.querySelectorAll('.de:not(.hide)')){
+  let r=d.nextElementSibling?.matches('.ru')&&d.nextElementSibling.textContent;
+  for(let u=d;!r&&(u=u.parentElement?.closest('[data-say],.turn,.exercise'));)r=u.querySelector(u.matches('.exercise')?'.ru':'.p-ru .ru, :scope>.ru')?.textContent;
+  if(!r||r.trim().length<3)bad.push('no translation: '+d.textContent.slice(0,40))}
+ for(const i of document.querySelectorAll('.art'))if(getComputedStyle(i).backgroundImage==='none')bad.push('no picture '+i.className);
+ for(const x of document.querySelectorAll('.say'))if(!x.querySelector('.art'))bad.push('sentence without picture');
+ for(const t of document.querySelectorAll('.tab span,.node b,.flow small'))if(t.scrollWidth>t.clientWidth+1&&getComputedStyle(t).display!=='inline')bad.push('cut '+t.textContent);
+ for(const t of document.querySelectorAll('.tab')){const r=t.getBoundingClientRect(),q=t.firstElementChild.nextElementSibling.getBoundingClientRect();if(q.width&&(q.left<r.left||q.right>r.right))bad.push('tab text '+t.textContent)}
  for(const s of document.querySelectorAll('.s'))seen.add(clip(s.textContent)+'|'+voiced(s.textContent));
  return bad}"""
 with sync_playwright() as pw:
@@ -35,18 +42,20 @@ with sync_playwright() as pw:
     views=0
     for w,size in ((320,20),(360,17),(412,17)):
         p=start({'scale':size},w)
-        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('mistakes')","open_('reports')","open_('settings')","open_('about')","startExam()"]
+        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('reports')","open_('settings')","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
-        shots+=["open_('guide',{k:'%s'})"%k for k in p.evaluate("themes.filter(t=>t.type==='guide').map(t=>t.id)")]
+        shots+=["open_('guide',{k:'%s',i:%d})"%(k,i) for k,n in p.evaluate("themes.filter(t=>t.type==='guide').map(t=>[t.id,t.c.length])") for i in range(n)]
+        shots+=["open_('better',{i:%d,pick:%d})"%(i,j) for i in range(p.evaluate("better.length+ranked.filter(t=>t.better).length")) for j in (0,1,2)]
         for js in shots:
             p.evaluate(js);bad=p.evaluate(check);assert not bad,(w,js,bad);views+=1
         n=p.evaluate("()=>{const check=%s,bad=[];let n=0;const see=k=>{n++;const x=check();if(x.length)bad.push([k,view.page,view.i,x])};"%check+"""
           for(const t of ranked){home();openTheme(t.id);see(t.id);
            for(const [s] of steps(t)){home();openTheme(t.id);openStep(s);
-            if(s==='speech')see(t.id);
-            else if(s==='pair')for(let i=0;i<=10;i++){swap({i});see(t.id)}
-            else for(let i=0;i<lines(t).length;i++){swap({i,show:s==='try'});see(t.id);if(s==='try'){swap({show:false});see(t.id)}}}}
+            if(s==='speech')for(let i=0;i<5;i++){swap({i});see(t.id)}
+            else if(s==='pair')for(let i=0;i<=10;i++){swap({i});for(const b of document.querySelectorAll('.tabs>.tabbar>.tab')){b.click();see(t.id)}}
+            else if(s==='build')for(let i=0;i<tasks(t).length;i++){swap({i,won:false,put:[],no:[]});see(t.id);swap({won:true});see(t.id)}
+            else for(let i=0;i<lines(t).length;i++){swap({i,show:s==='try'});see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}if(s==='try'){swap({show:false});see(t.id)}}}}
           for(const f of ['goethe','telc','dtz'])for(let j=0;j<12;j++){home();startExam();drawTicket(f);while(ex.i<ex.steps.length){see(f);examNext()}see(f)}
           return [n,bad]}""")
         assert not n[1],(w,n[1][:5]);views+=n[0]
@@ -55,58 +64,88 @@ with sync_playwright() as pw:
         assert not missing,missing[:10]
         print(w,size,'screens',n[0]+len(shots),'different sentences on screen',len(said),flush=True)
         p.close()
-    # 2. A learner's way through one topic, touching only the big buttons
+    # 2. A learner's way through one topic, touching only the big buttons, pictures and words
     p=start();big='#bottom .main'
-    p.click('.hero .main');assert p.inner_text('h1')=='Детский сад или дом'
+    p.click('.hero .main');assert p.inner_text('h1')=='Детский сад или дом' and p.inner_text(big)=='Слушай'
     p.click(big);n=p.evaluate("lines(by.kita).length")
-    for i in range(n):assert f'{i+1} из {n}' in p.inner_text('.count');p.click(big)
-    assert p.locator('.row.ok').count()==1 and 'Ответь сам' in p.inner_text(big);p.click(big)
+    for i in range(n):assert p.get_attribute('.bar','aria-valuenow')==str(i+1);p.click(big)
+    assert p.locator('.node.ok').count()==1 and p.inner_text(big)=='Собери';p.click(big)
+    jobs=p.evaluate("tasks(by.kita).map(x=>x.kind==='hear'?{good:x.o.findIndex(o=>o.s===x.s)}:{w:x.w})");assert {'good' in j for j in jobs}=={True,False}
+    for j in jobs:
+        assert not p.locator(big).count()
+        if 'good' in j:
+            assert not p.locator('.hear .s').is_visible()
+            p.locator('.choice button').nth((j['good']+1)%3).click();assert p.locator('.choice .wrong').count()==1 and not p.locator(big).count()
+            p.locator('.choice button').nth(j['good']).click();assert p.locator('.hear .s').is_visible()
+        else:
+            wrong=j['w'][::-1]
+            for x in wrong:p.locator('.words .word:enabled').get_by_text(x,exact=True).click()
+            assert 'порядок другой' in p.inner_text('#root')
+            while p.locator('.slots .word').count():p.locator('.slots .word').first.click()
+            for x in j['w']:p.locator('.words .word:enabled').get_by_text(x,exact=True).click()
+            assert p.locator('.slots.good').count()==1
+        p.click(big)
+    assert p.inner_text(big)=='Говори';p.click(big)
     for i in range(n):
-        if p.locator('.wait').count():assert not p.locator('.answer').count();p.click(big)
-        assert p.locator('.answer').count()==1;p.click(big)
-    p.click(big);assert p.inner_text('h1')=='Доклад';p.click(big)
+        if p.locator('.cue').count():assert not p.locator('.talk.me').count();p.click(big)
+        assert p.locator('.talk.me').count()==1;p.click(big)
+    assert p.inner_text(big)=='Доклад';p.click(big)
+    for i in range(5):assert f'Слайд {i+1}' in p.inner_text('.slide');p.click(big)
     assert 'Следующая тема' in p.inner_text(big) and p.evaluate("JSON.parse(box).done.kita===1")
     p.click(big);assert p.inner_text('h1')!='Детский сад или дом'
     assert p.evaluate("back()&&view.page==='home'") and p.evaluate('back()')==False
-    # 3. Voice: a tap plays one sentence, a button plays the block, a second tap stops it
-    p.evaluate("home();openTheme('kita');openStep('speech')");p.evaluate('calls.length=0')
-    assert p.locator('.hint').count()==1
-    s=p.locator('.s').nth(1);text=s.inner_text();s.click();c=p.evaluate('calls.at(-1)')
+    # Every topic has exercises whose three pictures differ
+    odd=p.evaluate("ranked.filter(t=>tasks(t).some(x=>x.kind==='hear'&&(x.o.length!==3||new Set(x.o.map(o=>o.p.join())).size!==3||!x.o.includes(x.o.find(o=>o.s===x.s))))).map(t=>t.id)");assert not odd,odd
+    few=p.evaluate("ranked.filter(t=>!tasks(t).length).map(t=>t.id)");print('Topics without exercises',few)
+    # Tabs: closed at first, one open at a time, the open one stays for the next answer
+    p.evaluate("home();openTheme('kita');openStep('learn')");me='.talk.me '
+    assert not p.locator('.panel:visible').count()
+    p.click(me+'.t-ru');assert p.locator(me+'.p-ru').is_visible()
+    p.click(me+'.t-tip');assert p.locator(me+'.p-tip').is_visible() and not p.locator(me+'.p-ru').is_visible()
+    p.click(big);assert p.locator(me+'.p-tip').is_visible() and p.locator(me+'.t-tip').get_attribute('aria-expanded')=='true'
+    p.click(me+'.t-tip');assert not p.locator('.panel:visible').count()
+    # 3. Voice: the first phrase plays by itself, a tap plays one sentence, a button plays the block, a second tap stops it
+    p.evaluate("st.tapped=false;home();openTheme('kita');openStep('speech')");assert speech[p.evaluate('calls.at(-1)[0]')]==p.locator('.say .s').first.inner_text()
+    p.evaluate('spoken(calls.at(-1)[2],false)');assert not p.inner_text('#toast') and not p.locator('.s.on').count()
+    p.evaluate("home();openTheme('kita');openStep('learn')");assert p.locator('.hint').count()==1
+    p.evaluate("swap({i:4})");k=p.evaluate("lines(by.kita).findIndex(x=>sentences(x.v[1]).length>1)");p.evaluate(f'swap({{i:{k}}})');p.evaluate('hush();calls.length=0')
+    s=p.locator('.say .s').nth(1);text=s.inner_text();p.locator('.say').nth(1).locator('.art').first.click();c=p.evaluate('calls.at(-1)')
     assert speech[c[0]]==text and c[1] is False and p.locator('.s.on').count()==1 and p.locator('.hint').count()==0
     p.evaluate('spoken(calls.at(-1)[2],true)');assert p.locator('.s.on').count()==0
-    p.locator('.listen').first.click();total=p.locator('.s').count();heard=[]
+    p.locator('.sounds .ear').first.click();total=p.locator('.say .s').count();heard=[]
     while p.locator('.s.on').count():
-        assert 'Стоп' in p.locator('.listen').first.inner_text()
+        assert p.locator('.sounds .ear.on').count()==1
         c=p.evaluate('calls.at(-1)');heard.append(speech[c[0]]);assert p.locator('.s.on').inner_text()==heard[-1]
         p.evaluate('spoken(calls.at(-1)[2],true)')
-    assert len(heard)==total>10 and 'Слушать весь доклад' in p.locator('.listen').first.inner_text()
-    p.locator('.listen').nth(1).click();assert p.evaluate('calls.at(-1)[1]') is True
-    p.locator('.listen').nth(1).click();assert p.evaluate("calls.at(-1)==='hush'") and not p.locator('.s.on').count()
+    assert len(heard)==total>1 and not p.locator('.ear.on').count()
+    p.locator('.sounds .slow').click();assert p.evaluate('calls.at(-1)[1]') is True
+    p.locator('.sounds .slow').click();assert p.evaluate("calls.at(-1)==='hush'") and not p.locator('.s.on').count()
     p.locator('.ear').first.click();old=p.evaluate('calls.at(-1)[2]');p.evaluate('back()')
     assert p.evaluate("calls.at(-1)==='hush'");k=p.evaluate('calls.length');p.evaluate(f'spoken({old},true)');assert p.evaluate('calls.length')==k
     p.locator('.ear').first.click();p.evaluate('spoken(calls.at(-1)[2],false)');assert 'Звук не включился' in p.inner_text('#toast')
+    p.evaluate("st.auto=false;calls.length=0;openStep('learn')");assert not p.evaluate("calls.some(c=>c!=='hush')")
     # The translation of a task is the task itself in Russian, not a hint (reported by the user on the birthday task)
-    p.evaluate("home();startExam();drawTicket('goethe');ex.plan='party';render()");p.locator('.card.plain summary').click()
-    assert p.inner_text('.card.plain .ru')=='Коллега отмечает день рождения, и вы организуете небольшой праздник. Обсудите место, время, еду и подарок.'
+    p.evaluate("home();startExam();drawTicket('goethe');ex.plan='party';ex.steps[1][3]='party';examNext();render()");p.locator('.card .t-ru').first.click()
+    assert p.locator('.card .p-ru').first.inner_text()=='Коллега отмечает день рождения, и вы организуете небольшой праздник. Обсудите место, время, еду и подарок.'
     pairs=p.evaluate("themes.filter(t=>t.type!=='guide'&&t.type!=='life').flatMap(t=>{const x=twoTexts(t);return (x?[x.title,x.text]:[t.de]).map(d=>[d,translations[d]])})")
     for d,r in pairs:
         assert r and (len(d)<45 or .6<len(r)/len(d)<1.5) and abs(p.evaluate('t=>sentences(t).length',d)-len(re.findall(r'[.?!](?= |$)',r) or [1]))==0,(d,r)
     # 4. Exam clock and draw
-    p.evaluate("home();startExam();drawTicket('goethe')");p.click('#tick');p.wait_for_timeout(1300);assert 890<p.evaluate('ex.left')<900
+    p.evaluate("home();startExam()");p.get_by_text('Goethe-Zertifikat').click();assert p.locator('.route>div').count()==4;p.click(big);p.click('#tick');p.wait_for_timeout(1300);assert 890<p.evaluate('ex.left')<900
     p.click('#tick');v=p.evaluate('ex.left');p.wait_for_timeout(700);assert p.evaluate('ex.left')==v
-    p.locator('.pick').nth(1).click();assert p.evaluate('ex.pick===ex.pair[1]&&ex.pair[0]!==ex.pair[1]')
+    p.locator('.tile').nth(1).click();assert p.evaluate('ex.pick===ex.pair[1]&&ex.pair[0]!==ex.pair[1]')
     p.click('#tick');p.evaluate('back()');assert p.evaluate('clock===null')
     drawn=p.evaluate("()=>{const c={};for(let i=0;i<20000;i++){const k=draw('talk');c[k]=(c[k]||0)+1}return [Object.keys(c).length,c.kita/c.cash]}")
     assert drawn[0]==40 and 5.3<drawn[1]<9,drawn
     # 5. Data of version 3.2 stays, own text is saved, settings work
     p=start({'done':{'lernen':1},'draft':{'kita':'Mein <b>Text</b>'},'scale':16,'stars':{'kita.c.0':1},'last':'lernen'})
-    assert p.evaluate("isDone(by.lernen)&&st.scale===17") and 'Следующая тема' in p.inner_text('.hero')
-    p.evaluate("openTheme('kita')");assert p.input_value('textarea')=='Mein <b>Text</b>'
+    assert p.evaluate("isDone(by.lernen)&&st.scale===17") and 'Начать' in p.inner_text('.hero') and p.evaluate("nextTheme('lernen').t") in p.inner_text('.hero')
+    p.evaluate("openTheme('kita')");p.click('.t-own');assert p.input_value('textarea')=='Mein <b>Text</b>'
     p.fill('textarea','Neu');assert p.evaluate("JSON.parse(box).draft.kita==='Neu'&&JSON.parse(box).stars['kita.c.0']===1")
     p.evaluate("home();open_('settings')")
-    for x in ('Показывать перевод','Говорить медленнее','Тёмная тема'):p.get_by_text(x,exact=True).click()
-    assert p.evaluate("!st.ru&&st.slow&&document.documentElement.classList.contains('night')")
-    p.evaluate("home();openTheme('kita');openStep('learn')");assert not p.locator('.answer .ru').is_visible()
-    p.locator('.answer summary').click();assert p.locator('.answer .ru').is_visible()
+    for x in ('Сразу показывать перевод','Озвучивать сразу','Говорить медленнее','Тёмная тема'):p.get_by_text(x,exact=True).click()
+    assert p.evaluate("st.tr&&!st.auto&&st.slow&&document.documentElement.classList.contains('night')")
+    p.evaluate("home();openTheme('kita');openStep('learn')");assert p.locator('.talk.me .p-ru').is_visible()
+    p.click('.talk.me .t-ru');p.click('.talk.me .t-ru');assert p.locator('.talk.me .p-ru').is_visible()
     assert not errors,errors
     print('Screens',views,'way through a topic, voice, exam, saved data: passed')
