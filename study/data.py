@@ -168,6 +168,20 @@ def slug(n):return n.lower().replace(' ','-')
 def rows(name):return [l.split('|') for l in Path('study/'+name+'.txt').read_text().strip().splitlines()]
 rules=[[slug(k),'|'.join(words),int(p)] for k,*words,p in rows('pictures')]
 covers={k:[slug(x) for x in v] for k,*v in rows('covers')}
+# Dictionary: [German with article and second form, Russian, pattern of its forms]
+words=[]
+for part in re.split(r'^@\w+\n',Path('study/words.txt').read_text(),flags=re.M)[1:]:
+    for l in part.strip().splitlines():
+        f=l.split('|')
+        if len(f)==4 and f[1] in ('der','die','das'):
+            w,g,many,ru=f
+            forms=[re.escape(w)+'(?:e?s|e?n)?']+([re.escape(many)+'n?'] if many else [])
+            words.append([g+' '+w+(', die '+many if many else ''),ru,'|'.join(forms)])
+        elif len(f)>=4:words.append([f[0]+', '+f[1],f[2],'|'.join(f[3:])])
+        else:
+            assert len(f)==2,f
+            words.append([f[0],f[1],f[0]+'(?:e[nrsm]?)?'])
+assert len(words)==len({w[0] for w in words})
 art={f.stem for f in Path('study/art').glob('*.webp')}
 stages={k[6:] for k in art if k.startswith('stage-')};art={k for k in art if not k.startswith(('stage-','scene-'))}
 assert not [x for x in [r[0] for r in rules]+sum(covers.values(),[])+[slug(x[0]) for x in rows('ui')] if x not in art]
@@ -177,7 +191,7 @@ for a in all_topics:
     if a.pop('scene',None):a['pic']=uri('study/art/scene-'+a['id']+'.webp','image/webp')
 def build():
     html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf'))+''.join('.a-'+k+'{background-image:url('+uri('study/art/'+k+'.webp','image/webp')+')}\n' for k in sorted(art))+''.join('.sc-'+k+'{background-image:url('+uri('study/art/stage-'+k+'.webp','image/webp')+')}\n' for k in sorted(stages)))
-    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers)]:
+    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Manrope font')[-1]+'</template></body>')
     html=html.replace('/*TEXT*/',Path('study/text.js').read_text()).replace('/*TALK*/',Path('study/talk.js').read_text())

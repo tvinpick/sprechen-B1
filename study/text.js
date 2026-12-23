@@ -64,6 +64,7 @@ function allGerman(){
  for(const m of Object.values(moves).flat())out.push(...m[2]);
  for(const c of Object.values(checks).flat())out.push(c[1]);
  out.push(...Object.values(replies.sie).flat().map(x=>x[0]));
+ out.push(...words.map(w=>w[0]));
  return out.filter(Boolean)
 }
 

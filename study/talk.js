@@ -101,6 +101,13 @@ function keysOf(sample){
 }
 function saidKey(word,text){const w=clean(word).replace(/ /g,''),s=clean(text).replace(/ /g,'');return s.includes(w.length>6?w.slice(0,Math.ceil(w.length*.75)):w)}
 
+// Dictionary words that occur in a text, in the order of appearance
+const wordRules=words.map(([de,ru,p])=>({de,ru,r:new RegExp('(?<![A-Za-zÄÖÜäöüß-])(?:'+p+')(?![A-Za-zÄÖÜäöüß-])',/^[a-zäöü]/.test(p)?'i':'')}));
+function wordsIn(text,most=6){
+ const s=String(text||'');
+ return wordRules.map(w=>({...w,at:s.search(w.r)})).filter(w=>w.at>=0).sort((a,b)=>a.at-b.at).slice(0,most)
+}
+
 // Everything the woman's voice says: [text]. The man's voice reads the rest.
 function partnerGerman(){
  const out=Object.values(replies.du).concat(Object.values(replies.sie)).flat().map(x=>x[0]);

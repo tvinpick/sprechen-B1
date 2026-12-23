@@ -46,7 +46,7 @@ with sync_playwright() as pw:
     views=0
     for w,size in WIDTHS:
         p=start({'scale':size},w,w!=412)
-        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('secrets')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
+        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","home();drillNew()","swap({won:true})","swap({i:10})","open_('secrets')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
         shots+=["open_('guide',{k:'%s',i:%d})"%(k,i) for k,n in p.evaluate("themes.filter(t=>t.type==='guide').map(t=>[t.id,t.c.length])") for i in range(n)]
@@ -81,11 +81,11 @@ with sync_playwright() as pw:
     p.click(big);n=p.evaluate("lines(by.kita).length")
     for i in range(n):assert p.get_attribute('.bar','aria-valuenow')==str(i+1);p.click(big)
     assert p.locator('.node.ok').count()==1 and p.inner_text(big)=='Собери';p.click(big)
-    jobs=p.evaluate("tasks(by.kita).map(x=>x.kind==='hear'?{good:x.o.findIndex(o=>o.s===x.s)}:{w:x.w})");assert {'good' in j for j in jobs}=={True,False}
+    jobs=p.evaluate("tasks(by.kita).map(x=>x.o?{good:x.o.findIndex(o=>o.s===x.s),kind:x.kind}:{w:x.w})");assert {j.get('kind') for j in jobs}=={'hear','mean',None}
     for j in jobs:
         assert not p.locator(big).count()
         if 'good' in j:
-            assert not p.locator('.hear .s').is_visible()
+            assert p.locator('.hear .s').is_visible()==(j['kind']=='mean')
             p.locator('.choice button').nth((j['good']+1)%3).click();assert p.locator('.choice .wrong').count()==1 and not p.locator(big).count()
             p.locator('.choice button').nth(j['good']).click();assert p.locator('.hear .s').is_visible()
         else:
@@ -189,6 +189,13 @@ with sync_playwright() as pw:
     p.evaluate(f"heard({no},'work','90000');heard({no},'text','heute spreche ich über den kindergarten vielen dank')");p.click(big)
     assert p.evaluate('points(1)')==[True,False,False,True,False] and p.evaluate('points(2)')==[True,False,False,False,True]
     p.locator('.point').nth(1).click();assert p.evaluate('points(1)[1]') and '5 из 13' in p.inner_text('.score')
+    # Words: a mistake keeps the word in the deck, a right answer moves on
+    p.evaluate("home();drillNew()");w=p.evaluate('view.list');ok="(()=>{const w=wordRules.find(w=>w.de===view.list[view.i]);return wordTask(w).o.findIndex(o=>o.s===w.de)})()"
+    p.locator('.choice button').nth((p.evaluate(ok)+1)%3).click();p.locator('.choice button').nth(p.evaluate(ok)).click();p.click(big)
+    p.locator('.choice button').nth(p.evaluate(ok)).click();p.click(big);assert p.evaluate('([a,b])=>[st.words[a],st.words[b]]',w[:2])==[0,1]
+    same=p.evaluate("wordRules.filter(w=>{const o=wordTask(w).o;return o.length!==3||new Set(o.map(x=>x.r)).size!==3||o.filter(x=>x.s===w.de).length!==1}).map(w=>w.de)");assert not same,same
+    idle=p.evaluate("wordRules.filter(w=>!themes.some(t=>[...t.c,...t.a,...t.slides].some(v=>w.r.test(v[1])))).map(w=>w.de)");print('Words that occur nowhere',idle)
+    bare=p.evaluate("ranked.filter(t=>wordsIn(lines(t).map(x=>x.v[1]).join(' '),14).length<4).map(t=>t.id)");print('Topics with few words',bare)
     # 7. Plan: a finished topic comes back the next day, then after three days
     p=start({});p.evaluate("for(const s of ['learn','build','try','speech'])finishStep(by.kita,s)");assert p.evaluate("st.due.kita[0]-today()")==1 and p.evaluate('st.day[1]')==1
     p.evaluate("st.due.kita[0]=today();home()");p.click('.again');assert p.evaluate("view.s==='try'&&view.k==='kita'")

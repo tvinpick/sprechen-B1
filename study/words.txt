@@ -1,0 +1,347 @@
+@nouns
+Vorteil|der|Vorteile|плюс, преимущество
+Nachteil|der|Nachteile|минус, недостаток
+Beispiel|das|Beispiele|пример
+Meinung|die|Meinungen|мнение
+Erfahrung|die|Erfahrungen|опыт
+Regel|die|Regeln|правило
+Aufgabe|die|Aufgaben|задача, задание
+Fehler|der|Fehler|ошибка
+Frage|die|Fragen|вопрос
+Antwort|die|Antworten|ответ
+Termin|der|Termine|встреча, приём
+Verspätung|die|Verspätungen|опоздание
+Fahrkarte|die|Fahrkarten|билет на транспорт
+Haltestelle|die|Haltestellen|остановка
+Bahnhof|der|Bahnhöfe|вокзал
+Bahnsteig|der|Bahnsteige|платформа
+Strecke|die|Strecken|расстояние, маршрут
+Parkplatz|der|Parkplätze|парковка
+Stau|der|Staus|пробка
+Straßenbahn|die|Straßenbahnen|трамвай
+Verbindung|die|Verbindungen|связь, рейс
+Fahrrad|das|Fahrräder|велосипед
+Radweg|der|Radwege|велодорожка
+Helm|der|Helme|шлем
+Unfall|der|Unfälle|авария
+Ampel|die|Ampeln|светофор
+Reise|die|Reisen|путешествие
+Urlaub|der|Urlaube|отпуск
+Ausflug|der|Ausflüge|экскурсия, вылазка
+Flug|der|Flüge|рейс, полёт
+Koffer|der|Koffer|чемодан
+Rucksack|der|Rucksäcke|рюкзак
+Zelt|das|Zelte|палатка
+Hütte|die|Hütten|хижина, приют
+Pension|die|Pensionen|пансион
+Ausrüstung|die||снаряжение
+Einladung|die|Einladungen|приглашение
+Feier|die|Feiern|праздник, вечеринка
+Fest|das|Feste|праздник
+Hochzeit|die|Hochzeiten|свадьба
+Geburtstag|der|Geburtstage|день рождения
+Geschenk|das|Geschenke|подарок
+Gutschein|der|Gutscheine|подарочная карта
+Überraschung|die|Überraschungen|сюрприз
+Gast|der|Gäste|гость
+Verwandte|der|Verwandten|родственник
+Großeltern|die||бабушка и дедушка
+Enkel|der|Enkel|внук
+Geschwister|die||братья и сёстры
+Cousin|der|Cousins|двоюродный брат
+Nichte|die|Nichten|племянница
+Generation|die|Generationen|поколение
+Kindheit|die||детство
+Freundeskreis|der|Freundeskreise|круг друзей
+Nachbar|der|Nachbarn|сосед
+Nachbarin|die|Nachbarinnen|соседка
+Kindergarten|der|Kindergärten|детский сад
+Erzieherin|die|Erzieherinnen|воспитательница
+Spielplatz|der|Spielplätze|детская площадка
+Spielzeug|das|Spielzeuge|игрушка
+Märchen|das|Märchen|сказка
+Schüler|der|Schüler|школьник
+Unterricht|der||урок, занятие
+Klasse|die|Klassen|класс
+Note|die|Noten|оценка
+Hausaufgabe|die|Hausaufgaben|домашнее задание
+Fach|das|Fächer|предмет
+Uniform|die|Uniformen|форма
+Prüfung|die|Prüfungen|экзамен
+Kurs|der|Kurse|курс
+Ausbildung|die|Ausbildungen|профессиональное обучение
+Studium|das||учёба в вузе
+Beruf|der|Berufe|профессия
+Praktikum|das|Praktika|практика, стажировка
+Bewerbung|die|Bewerbungen|заявление на работу
+Lebenslauf|der|Lebensläufe|резюме
+Zeugnis|das|Zeugnisse|аттестат, диплом
+Nachhilfe|die||репетиторство
+Firma|die|Firmen|фирма
+Chef|der|Chefs|начальник
+Kollege|der|Kollegen|коллега
+Gehalt|das|Gehälter|зарплата
+Besprechung|die|Besprechungen|совещание
+Büro|das|Büros|офис
+Arbeitsplatz|der|Arbeitsplätze|рабочее место
+Arbeitsweg|der|Arbeitswege|дорога на работу
+Feierabend|der||конец рабочего дня
+Pause|die|Pausen|перерыв
+Vertretung|die|Vertretungen|замена на работе
+Verantwortung|die||ответственность
+Entscheidung|die|Entscheidungen|решение
+Haushalt|der|Haushalte|домашнее хозяйство
+Hausarbeit|die|Hausarbeiten|домашняя работа
+Müll|der||мусор
+Verpackung|die|Verpackungen|упаковка
+Umwelt|die||окружающая среда
+Plastiktüte|die|Plastiktüten|пластиковый пакет
+Flasche|die|Flaschen|бутылка
+Strom|der||электричество
+Lärm|der||шум
+Ruhe|die||покой, тишина
+Rauch|der||дым
+Verbot|das|Verbote|запрет
+Luft|die||воздух
+Wohnung|die|Wohnungen|квартира
+Miete|die|Mieten|аренда
+Umzug|der|Umzüge|переезд
+Karton|der|Kartons|коробка
+Möbel|die||мебель
+Küche|die|Küchen|кухня
+Zimmer|das|Zimmer|комната
+Balkon|der|Balkone|балкон
+Garten|der|Gärten|сад
+Schlüssel|der|Schlüssel|ключ
+Briefkasten|der|Briefkästen|почтовый ящик
+Kühlschrank|der|Kühlschränke|холодильник
+Lebensmittel|die||продукты
+Gemüse|das||овощи
+Obst|das||фрукты
+Fleisch|das||мясо
+Gericht|das|Gerichte|блюдо
+Rezept|das|Rezepte|рецепт
+Frühstück|das|Frühstücke|завтрак
+Getränk|das|Getränke|напиток
+Süßigkeit|die|Süßigkeiten|сладость
+Zucker|der||сахар
+Zutat|die|Zutaten|ингредиент
+Mahlzeit|die|Mahlzeiten|приём пищи
+Bestellung|die|Bestellungen|заказ
+Trinkgeld|das|Trinkgelder|чаевые
+Rechnung|die|Rechnungen|счёт
+Preis|der|Preise|цена
+Kosten|die||расходы
+Bargeld|das||наличные
+Schein|der|Scheine|купюра
+Münze|die|Münzen|монета
+Konto|das|Konten|счёт в банке
+Taschengeld|das||карманные деньги
+Geldautomat|der|Geldautomaten|банкомат
+Garantie|die|Garantien|гарантия
+Laden|der|Läden|магазин
+Geschäft|das|Geschäfte|магазин
+Verkäufer|der|Verkäufer|продавец
+Kundin|die|Kundinnen|покупательница
+Einkauf|der|Einkäufe|покупка
+Markt|der|Märkte|рынок
+Flohmarkt|der|Flohmärkte|блошиный рынок
+Paket|das|Pakete|посылка
+Ware|die|Waren|товар
+Gerät|das|Geräte|прибор, устройство
+Bildschirm|der|Bildschirme|экран
+Akku|der|Akkus|аккумулятор
+Nachricht|die|Nachrichten|сообщение, новость
+Sendung|die|Sendungen|передача
+Kontakt|der|Kontakte|связь, общение
+Technik|die|Techniken|техника
+Werkzeug|das|Werkzeuge|инструмент
+Tastatur|die|Tastaturen|клавиатура
+Arzt|der|Ärzte|врач
+Apotheke|die|Apotheken|аптека
+Erkältung|die|Erkältungen|простуда
+Fieber|das||температура, жар
+Schmerz|der|Schmerzen|боль
+Gesundheit|die||здоровье
+Bewegung|die|Bewegungen|движение
+Ernährung|die||питание
+Spaziergang|der|Spaziergänge|прогулка
+Verein|der|Vereine|клуб, общество
+Mannschaft|die|Mannschaften|команда
+Ziel|das|Ziele|цель
+Angst|die|Ängste|страх
+Geduld|die||терпение
+Spaß|der||удовольствие
+Lust|die||желание, охота
+Freude|die||радость
+Streit|der||ссора
+Stimmung|die|Stimmungen|настроение
+Hilfe|die||помощь
+Unterstützung|die||поддержка
+Möglichkeit|die|Möglichkeiten|возможность
+Unterschied|der|Unterschiede|разница
+Mischung|die|Mischungen|смесь, сочетание
+Grund|der|Gründe|причина
+Vorschlag|der|Vorschläge|предложение
+Lösung|die|Lösungen|решение
+Plan|der|Pläne|план
+Heimat|die||родина
+Sprache|die|Sprachen|язык
+Muttersprache|die|Muttersprachen|родной язык
+Gespräch|das|Gespräche|разговор
+Wort|das|Wörter|слово
+Satz|der|Sätze|предложение
+Geschichte|die|Geschichten|история
+Unterlagen|die||документы
+Geburtsurkunde|die|Geburtsurkunden|свидетельство о рождении
+Adresse|die|Adressen|адрес
+Tier|das|Tiere|животное
+Haustier|das|Haustiere|домашнее животное
+Futter|das||корм
+Pflanze|die|Pflanzen|растение
+Ernte|die|Ernten|урожай
+Kräuter|die||зелень, травы
+Wetter|das||погода
+Regen|der||дождь
+See|der|Seen|озеро
+Berg|der|Berge|гора
+Fluss|der|Flüsse|река
+Dorf|das|Dörfer|деревня
+Hintergrund|der|Hintergründe|задний план
+Vormittag|der|Vormittage|первая половина дня
+Erwachsene|der|Erwachsenen|взрослый
+Gewohnheit|die|Gewohnheiten|привычка
+Fremdsprache|die|Fremdsprachen|иностранный язык
+Notfall|der|Notfälle|экстренный случай
+Erlaubnis|die||разрешение
+Umschlag|der|Umschläge|конверт
+Stoff|der|Stoffe|материал
+Bruder|der|Brüder|брат
+Zahn|der|Zähne|зуб
+Weltkarte|die|Weltkarten|карта мира
+@verbs
+helfen|hat geholfen|помогать|hilf\w*|helf\w*|geholfen
+sich treffen|hat sich getroffen|встречаться|triff\w*|treff\w*|getroffen
+vergleichen|hat verglichen|сравнивать|vergleich\w*|verglichen
+sparen|hat gespart|экономить|spar(e|en|t|st)|gespart
+bezahlen|hat bezahlt|платить|bezahl\w*
+kosten|hat gekostet|стоить|kostet|gekostet
+bestellen|hat bestellt|заказывать|bestell(e|en|t|st)
+anprobieren|hat anprobiert|примерять|anprobier\w*
+zurückschicken|hat zurückgeschickt|отправлять обратно|zurückschick\w*|zurückgeschickt
+verkaufen|hat verkauft|продавать|verkauf(e|en|t|st)
+leihen|hat geliehen|одалживать|leih\w*|geliehen
+teilen|hat geteilt|делить|teilen|teilt|geteilt
+sammeln|hat gesammelt|собирать|samm(eln|elt|le)|gesammelt
+besuchen|hat besucht|навещать, посещать|besuch(e|en|t|st)
+einladen|hat eingeladen|приглашать|einladen|eingeladen|lädt|lade
+mitbringen|hat mitgebracht|приносить с собой|mitbring\w*|mitgebracht
+mitnehmen|hat mitgenommen|брать с собой|mitnehmen|mitgenommen
+abholen|hat abgeholt|забирать|abholen|abgeholt
+aufstehen|ist aufgestanden|вставать|aufstehen|aufgestanden
+aufräumen|hat aufgeräumt|прибирать|aufräum\w*|aufgeräumt|räum(e|en|t)
+putzen|hat geputzt|чистить, мыть|putz(e|en|t)|geputzt
+waschen|hat gewaschen|стирать, мыть|wäsch\w*|wasche|waschen|gewaschen
+kochen|hat gekocht|готовить|koch(e|en|t|st)|gekocht
+schmecken|hat geschmeckt|быть вкусным|schmeck\w*|geschmeckt
+anbauen|hat angebaut|выращивать|anbau\w*|angebaut
+gießen|hat gegossen|поливать|gieß\w*|gegossen
+wachsen|ist gewachsen|расти|wachs\w*|wächst|gewachsen
+sich bewegen|hat sich bewegt|двигаться|beweg(e|en|t)
+sich kümmern um|hat sich gekümmert|заботиться о|kümmer\w*|gekümmert
+sich freuen auf|hat sich gefreut|радоваться тому, что впереди|freu(e|en|t)|gefreut
+sich erinnern an|hat sich erinnert|вспоминать|erinner\w*
+sich konzentrieren|hat sich konzentriert|сосредоточиться|konzentrier\w*
+aufpassen auf|hat aufgepasst|присматривать за|aufpass\w*|aufgepasst
+zuhören|hat zugehört|слушать|zuhör\w*|zugehört|zuzuhören
+erklären|hat erklärt|объяснять|erklär\w*
+erzählen|hat erzählt|рассказывать|erzähl\w*
+besprechen|hat besprochen|обсуждать|besprech(e|en)|besprochen
+entscheiden|hat entschieden|решать|entscheide\w*|entschieden
+vorschlagen|hat vorgeschlagen|предлагать|vorschlag(en|e)|schlage|vorgeschlagen
+empfehlen|hat empfohlen|советовать|empf(e|ie)hl\w*|empfohlen
+raten|hat geraten|советовать|raten|geraten
+verschieben|hat verschoben|переносить|verschieb\w*|verschoben
+anrufen|hat angerufen|звонить|anruf(en|e)|angerufen
+telefonieren|hat telefoniert|говорить по телефону|telefonier\w*
+schicken|hat geschickt|отправлять|schick(e|en|t)|geschickt
+vergessen|hat vergessen|забывать|vergess\w*|vergiss\w*
+verlieren|hat verloren|терять|verlier\w*|verloren
+suchen|hat gesucht|искать|such(e|en|t)|gesucht
+finden|hat gefunden|находить|gefunden
+bekommen|hat bekommen|получать|bekomm(e|en|t|st)
+brauchen|hat gebraucht|нуждаться|brauch(e|en|t|st)
+benutzen|hat benutzt|пользоваться|benutz\w*
+verbringen|hat verbracht|проводить время|verbring\w*|verbracht
+übernachten|hat übernachtet|ночевать|übernacht\w*
+reservieren|hat reserviert|бронировать|reservier\w*
+umsteigen|ist umgestiegen|делать пересадку|umsteig\w*|umgestiegen
+mieten|hat gemietet|снимать, брать напрокат|mieten|gemietet
+umziehen|ist umgezogen|переезжать|umziehen|umgezogen
+verpassen|hat verpasst|опоздать, упустить|verpass\w*
+feiern|hat gefeiert|праздновать|feier(e|n|t)|gefeiert
+schenken|hat geschenkt|дарить|schenk(e|en|t)|geschenkt
+üben|hat geübt|тренироваться|üb(e|en|t)|geübt
+lernen|hat gelernt|учить|lern(e|en|t)|gelernt
+beibringen|hat beigebracht|научить кого-то|beibring\w*|beigebracht
+kennenlernen|hat kennengelernt|знакомиться|kennenlern\w*|kennengelernt
+verstehen|hat verstanden|понимать|versteh\w*|verstanden
+wiederholen|hat wiederholt|повторять|wiederhol\w*
+sich trauen|hat sich getraut|решиться|trau(e|en|t)
+versuchen|hat versucht|пытаться|versuch(e|en|t)
+schaffen|hat geschafft|справиться|schaff(e|en|t)|geschafft
+verbieten|hat verboten|запрещать|verbiet\w*|verboten
+stören|hat gestört|мешать|stör(e|en|t)|gestört
+schaden|hat geschadet|вредить|schadet|schaden|geschadet
+vermissen|hat vermisst|скучать по|vermiss\w*
+streiten|hat gestritten|ссориться|streiten|streitet|gestritten
+heiraten|hat geheiratet|жениться, выйти замуж|heirat\w*|geheiratet
+arbeiten|hat gearbeitet|работать|arbeite(n|t|st)?|gearbeitet
+verdienen|hat verdient|зарабатывать|verdien\w*
+abhängen von|hat abgehangen|зависеть от|hängt|abhängig
+reparieren|hat repariert|чинить|reparier\w*
+fehlen|hat gefehlt|не хватать|fehl(en|t|te)|gefehlt
+übernehmen|hat übernommen|брать на себя|übern(e|i)hm\w*|übernimm\w*|übernommen
+sich lohnen|hat sich gelohnt|стоить того|lohn(en|t)|gelohnt
+@other
+trotzdem|всё равно, несмотря на это
+deshalb|поэтому
+außerdem|кроме того
+seitdem|с тех пор
+obwohl|хотя
+stattdessen|вместо этого
+meistens|чаще всего
+manchmal|иногда
+selten|редко
+plötzlich|вдруг
+wahrscheinlich|вероятно
+vermutlich|предположительно
+unbedingt|обязательно
+höchstens|не больше чем
+mindestens|как минимум
+gegenseitig|взаимно, друг друга
+gemeinsam|вместе, общий
+unterwegs|в пути
+draußen|на улице
+drinnen|внутри
+früher|раньше
+überall|везде
+regelmäßig|регулярно
+pünktlich|вовремя
+günstig|недорогой
+gebraucht|подержанный
+kostenlos|бесплатно
+anstrengend|утомительный
+bequem|удобный
+praktisch|практичный, удобный
+nützlich|полезный
+sinnvoll|разумный, имеющий смысл
+selbstständig|самостоятельный
+gefährlich|опасный
+gesund|здоровый, полезный
+höflich|вежливый
+ehrlich|честный
+nervös|нервный
+müde|уставший
+zufrieden|довольный
+ruhig|спокойный
