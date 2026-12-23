@@ -17,6 +17,7 @@ const icons={
  card:'M3 6h18v12H3zM3 10h18M7 15h3',
  mic:'M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7',
  date:'M4 6h16v15H4zM4 10.5h16M8 3v5M16 3v5M8.5 15l2.5 2.5 4.5-4.5',
+ headphones:'M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z',
  book:'M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14',
  bulb:'M9 18c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9zM10 21h4',
  x:'M6 6l12 12M6 18 18 6'};
@@ -70,13 +71,14 @@ function replay(b){
  const same=playing?.btn===b;hush();if(same)return;
  playing={els:[],i:0,btn:b,label:b.innerHTML};b.innerHTML=ic('stop',20)+'<span>Стоп</span>';b.classList.add('on');window.Reader.replay(++token)
 }
+function playAll(b){play([...document.querySelectorAll('[data-auto] .s')],false,b)}
 function playBox(b,slow){play([...b.closest('[data-say]').querySelectorAll('.s')],slow,b)}
 document.addEventListener('click',e=>{
  const s=e.target.closest?.('.s')||e.target.closest?.('.say')?.querySelector('.s');if(!s)return;
  if(!st.tapped){st.tapped=true;save();document.querySelectorAll('.hint').forEach(x=>x.remove())}play([s])});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList?.contains('s'))e.target.click();if(e.key==='Escape')back()});
 // Plays everything marked for this screen right after a tap on the main button
-function autoplay(){if(st.auto)play([...document.querySelectorAll('[data-auto] .s')],false,null,true)}
+function autoplay(){if(st.auto)play([...document.querySelectorAll('[data-auto] .s')],false,$('all'),true)}
 
 // ---- Microphone. The app records and recognises speech without the internet. A browser cannot, so every screen works without it too.
 let mic=null,micNo=0;
@@ -300,7 +302,7 @@ topic(){
  return ['',`<section class="big">${t.pic?picture(t):scene(t,'wide')}<h1>${esc(t.t)}</h1></section>
  <div class="path">${list.map(([s,l,p])=>`<button class="node ${stepDone(t,s)?'ok':now&&now[0]===s?'now':''}" onclick="openStep('${s}')"><span>${art(p)}${stepDone(t,s)?`<em>${ic('yes',16)}</em>`:''}</span><b>${l}</b></button>`).join('')}</div>
  <section class="card" data-say><div class="line"><div class="grow">${de(text,x?'':'mid')}</div>${ear()}</div>${tabs([T.ru(ruText(r)),T.tip(t.goal&&t.type!=='photo'&&`<p>${esc(t.goal)}</p>`),wordTab(lines(t).map(x=>x.v[1]).join(' '),14)])}</section>
- ${tabs([['own',st.draft[t.id]?'Мой текст':'Записать своё','pen',`<textarea aria-label="Мой текст" rows="6" placeholder="Напиши здесь свои предложения. Они сохранятся в телефоне." oninput="st.draft['${t.id}']=this.value;save()">${esc(st.draft[t.id]||'')}</textarea>`]])}`,
+ ${tabs([['own',st.draft[t.id]?'Мой текст':'Записать своё','pen',`<textarea aria-label="Мой текст" rows="6" placeholder="Напиши здесь свои предложения. Они сохранятся в телефоне." oninput="st.draft['${t.id}']=this.value;save()">${esc(st.draft[t.id]||'')}</textarea>`]])}${second(ic('headphones',22)+' Слушать всю тему подряд',`open_('whole',{k:'${t.id}'})`)}`,
  now?main(now[1],`openStep('${now[0]}')`):main('Следующая тема',`replaceTheme('${after.id}')`)]
 },
 lesson(){
@@ -310,6 +312,13 @@ lesson(){
   :`<section class="cue"><b>Ответь вслух</b><div>${[...new Set(sentences(v[1]).flatMap(s=>picturesOf(s,spare(t))))].slice(0,5).map(k=>art(k)).join('')}</div>${canHear()?micBox('Нажми и говори','micTap(this,h=>swap({heard:h,show:true}))'):''}</section>`;
  return [progress(view.i+1,all.length),`${first?hint():''}${t.pic?picture(t,!first):''}${text&&first?`<section class="card" data-say><b class="label">Твой текст</b><div class="line"><div class="grow">${de(text.text)}</div>${ear()}</div>${tabs([T.ru(told(text.text))])}</section>`:''}${q}${a}`,
  (first?'':side('Предыдущий','swap({i:view.i-1,show:false,heard:null})','back'))+(shown?main(last?'Готово':'Дальше','lessonNext()',last?'yes':'next'):canHear()?second('Показать ответ','swap({show:true})'):main('Показать ответ','swap({show:true})',''))]
+},
+whole(){
+ const t=by[view.k],talk=view.speech,rows=talk?t.slides:lines(t);
+ return [t.t,`<p class="sub center">Слушай и повторяй. Нажми на фразу, чтобы услышать её отдельно.</p><div data-auto>${talk
+  ?t.slides.map((v,i)=>`<section class="slide"><header>${art(flows.talk[i][0])}<div><small>Слайд ${i+1}</small><h1>${esc(v[0])}</h1></div></header><div data-say>${lines_(v[1],t)}${tabs([T.ru(ruText(v[2]))])}</div></section>`).join('')
+  :rows.map(x=>(x.q?asks(partner(t),x.q,x.r):'')+bubble('me',`${lines_(x.v[1],t)}${tabs([T.ru(ruText(x.v[2]))])}`)).join('')}</div>`,
+ `<button class="main" id="all" onclick="playAll(this)">Слушать всё${ic('sound',22)}</button>`]
 },
 build(){
  const t=by[view.k],all=tasks(t),x=all[view.i],last=view.i+1===all.length,next=main(last?'Готово':'Дальше','buildNext()',last?'yes':'next');
@@ -322,7 +331,7 @@ build(){
 },
 speech(){
  const t=by[view.k],v=t.slides[view.i],last=view.i===4,[pic]=flows.talk[view.i];
- return [progress(view.i+1,5),`<section class="slide"><header>${art(pic)}<div><small>Слайд ${view.i+1}</small><h1>${esc(v[0])}</h1></div></header><div data-say data-auto class="${view.memo?'memo':''}">${lines_(v[1],t)}${sounds(`<button class="pill ${view.memo?'on':''}" onclick="view.memo=!view.memo;view.y=scrollY;render()">${ic('card',20)}<span>${view.memo?'Показать текст':'По картинкам'}</span></button>`)}${tabs([T.ru(ruText(v[2])),T.tip(`<p>${esc(v[3])}</p>`),wordTab(v[1],8)],1)}</div></section>`,
+ return [progress(view.i+1,5),`<section class="slide"><header>${art(pic)}<div><small>Слайд ${view.i+1}</small><h1>${esc(v[0])}</h1></div></header><div data-say data-auto class="${view.memo?'memo':''}">${lines_(v[1],t)}${sounds(`<button class="pill ${view.memo?'on':''}" onclick="view.memo=!view.memo;view.y=scrollY;render()">${ic('card',20)}<span>${view.memo?'Показать текст':'По картинкам'}</span></button>`)}${tabs([T.ru(ruText(v[2])),T.tip(`<p>${esc(v[3])}</p>`),wordTab(v[1],8)],1)}</div></section>${second(ic('headphones',22)+' Весь доклад подряд',`open_('whole',{k:'${t.id}',speech:1})`)}`,
  (view.i?side('Предыдущий','swap({i:view.i-1})','back'):'')+main(last?'Готово':'Дальше',last?`finishStep(by['${t.id}'],'speech');back()`:'swap({i:view.i+1})',last?'yes':'next')]
 },
 pairStart(){return ['Разговор',`<h2 class="first">${art('mobile-phone')} С телефоном</h2><p class="sub">${canHear()?'Партнёрша в телефоне говорит, слушает и отвечает.':'В приложении партнёрша слышит ответы. Здесь она только говорит.'}</p>

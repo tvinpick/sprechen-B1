@@ -125,6 +125,7 @@ public final class BookActivity extends Activity {
             if(x!=player)return;
             if(slow)try{x.setPlaybackParams(new PlaybackParams().setSpeed(.72f).setPitch(1f));}catch(RuntimeException keepNormalSpeed){}
             x.start();
+            getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         });
         try{source.set(p);p.prepareAsync();}
         catch(java.io.IOException|RuntimeException missing){report(token,false);}
@@ -171,7 +172,7 @@ public final class BookActivity extends Activity {
         @JavascriptInterface public void say(String clip,boolean slow,int token){
             if(clip!=null&&clip.matches("[0-9a-f]{8}"))runOnUiThread(()->play(p->clip(p,clip),slow,token));
         }
-        @JavascriptInterface public void hush(){runOnUiThread(()->quiet());}
+        @JavascriptInterface public void hush(){runOnUiThread(()->{quiet();getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);});}
         /** Records until enough(), a pause of the given milliseconds (0: never) or the time limit. */
         @JavascriptInterface public void listen(int token,int pause,int seconds){runOnUiThread(()->BookActivity.this.listen(token,pause,seconds));}
         @JavascriptInterface public void enough(){runOnUiThread(()->mic.enough());}

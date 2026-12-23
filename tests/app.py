@@ -54,9 +54,9 @@ with sync_playwright() as pw:
         for js in shots:
             p.evaluate(js);bad=p.evaluate(check);assert not bad,(w,js,bad);views+=1
         n=p.evaluate("()=>{const check=%s,bad=[];let n=0;const see=k=>{n++;const x=check();if(x.length)bad.push([k,view.page,view.i,x])};"%check+"""
-          for(const t of ranked){home();openTheme(t.id);see(t.id);
+          for(const t of ranked){home();openTheme(t.id);see(t.id);open_('whole',{k:t.id});see(t.id);
            for(const [s] of steps(t)){home();openTheme(t.id);openStep(s);
-            if(s==='speech')for(let i=0;i<5;i++){swap({i});see(t.id)}
+            if(s==='speech'){for(let i=0;i<5;i++){swap({i});see(t.id)}open_('whole',{k:t.id,speech:1});see(t.id)}
             else if(s==='pair'){
              see(t.id);
              if(!examiner(t)){home();open_('pair',{k:t.id,i:0});for(let i=0;i<=10;i++){swap({i});for(const b of document.querySelectorAll('.tabs>.tabbar>.tab')){b.click();see(t.id)}}}
