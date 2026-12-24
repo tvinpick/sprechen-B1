@@ -124,3 +124,4 @@ p.lead{font-size:1.12rem;font-weight:600;margin:14px 0 16px}
 .words2{grid-template-columns:1fr 1fr}.choice.words2 button{flex-direction:column;align-items:flex-start;gap:3px;min-height:92px}.words2 b{font-size:1.35rem}.two-words{display:grid;gap:12px}.rule{font-weight:600}
 .ab h2{margin:0 0 8px;font-size:1.3rem}.ab p{display:flex;gap:12px}.ab p b{flex:none;width:2rem;color:var(--sub)}.ab .b1 b{color:var(--accent)}
 .slide>.stage+div{padding-top:14px}
+.cols.dates{grid-template-columns:1fr auto}.cols.dates small:first-child{text-align:left}.stage.wide+.card{margin-top:10px}.exam-name{margin-top:6px}.check p.point{margin:0}

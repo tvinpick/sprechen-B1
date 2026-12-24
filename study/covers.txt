@@ -160,3 +160,4 @@ xmasparty|Christmas tree|Wrapped gift|Wine glass
 cookeve|Cooking|Globe with meridians|Bowl with spoon
 alive|Speech balloon|Smiling face with smiling eyes|Star
 asked|Red question mark|Teacher|Speech balloon
+goethe|Graduation cap|Microphone|Check mark button

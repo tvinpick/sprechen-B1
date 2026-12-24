@@ -54,9 +54,11 @@ with sync_playwright() as pw:
         shots+=["open_('better',{i:%d,pick:%d})"%(i,j) for i in range(p.evaluate('mistakes().length')) for j in (0,1,2)]
         # Exercises: about yourself, quick questions, a difficult partner, sounds
         shots+=["home();open_('mePick',{m:%d})"%i for i in range(p.evaluate('training.me.length'))]
-        shots+=["st.name='Ivan';st.me={from:0,since:3,home:1,family:1,work:0,german:'Ich lerne mit einer App.',langs:2,free:6,goal:0};home();open_('me')","open_('meTell')","view.memo=true;render()","home();open_('blitz',{i:-1})"]
+        shots+=["st.name='Ivan';st.me={from:0,since:1,home:1,family:1,work:0,german:'Ich lerne mit einer App.',langs:2,free:6,goal:0};home();open_('me')","open_('meTell')","view.memo=true;render()","home();open_('blitz',{i:-1})"]
         shots+=["blitzNew(%s)"%o for o in ('true','false')]+["swap({i:%d,said:%s})"%(i,s) for i in range(10) for s in ('null',"{text:'ich finde das gut weil es hilft',sec:4}",'{}')]+["view.log=[{text:'ich finde das gut weil es hilft',sec:4}];swap({i:10,said:null})"]
         shots+=["home();open_('hardDo',{h:%d,i:%d,good:0,said:%s})"%(h,i,s) for h in range(p.evaluate('training.hard.length')) for i in range(6) for s in ('null',"{text:'darf ich etwas fragen',sec:4}",'{}')]
+        shots+=["home();open_('fbDo',{k:'%s',i:%d,said:%s})"%(k,i,s) for k in ('garden','kita','bio') for i in range(4) for s in ('null',"{text:'danke für den vortrag',sec:4}",'{}')]
+        shots+=["st.place='d';home();open_('me')","open_('mePick',{m:1})","home();open_('meTell')","st.exam='telc';home();open_('themes')","home();open_('pairStart')","st.exam='dtz';home();open_('themes')","home();open_('pairStart')","home();startExam('')","st.exam='goethe';home()"]
         for g in range(p.evaluate('training.sound.length')):shots+=["home();open_('earDo',{g:%d,i:-1})"%g,"earNew()","earPick(0)","swap({i:3,pick:undefined});earPick(1)","swap({i:8})"]
         for js in shots:
             p.evaluate(js);bad=p.evaluate(check);assert not bad,(w,js,bad);views+=1
@@ -143,7 +145,7 @@ with sync_playwright() as pw:
     for i in (0,1,4):p.locator('.row').nth(i).click();p.locator('.card .pill').first.click()
     p.locator('.row').nth(2).click();p.fill('textarea','Ich wohne in Bayreuth.');p.click(big);assert p.evaluate("JSON.parse(box).me.home==='Ich wohne in Bayreuth.'&&JSON.parse(box).me.from===0")
     p.click(big);assert all(x in p.inner_text('.slide') for x in ('Ich heiße Ivan.','aus Kasachstan','Ich wohne in Bayreuth.','Woher kommen Sie?'));p.locator('.sounds .ear').first.click()
-    assert speech[p.evaluate('calls.at(-1)[0]')]=='Ich komme aus Kasachstan.'
+    assert speech[p.evaluate('calls.at(-1)[0]')]=='Ich komme aus Kasachstan.' and 'noch in Kasachstan' in p.inner_text('.slide')
     p.click(big);assert p.evaluate("view.page==='blitz'&&view.list.length===10&&new Set(view.list.map(x=>x[0])).size===10")
     # Sounds: eight words, one mistake, the best result stays
     p.evaluate("home();open_('ears')");p.locator('.row').nth(3).click();p.click(big)
@@ -178,7 +180,12 @@ with sync_playwright() as pw:
     for d,r in pairs:
         assert r and (len(d)<45 or .6<len(r)/len(d)<1.5) and abs(p.evaluate('t=>sentences(t).length',d)-len(re.findall(r'[.?!](?= |$)',r) or [1]))==0,(d,r)
     # 4. Exam clock and draw
-    p.evaluate("home();startExam()");p.get_by_text('Goethe-Zertifikat').click();assert p.locator('.route>div').count()==4;p.click(big);p.click('#tick');p.wait_for_timeout(1300);assert 890<p.evaluate('ex.left')<900
+    p.evaluate("home();startExam()");assert p.locator('.route>div').count()==4 and 'Goethe-Zertifikat' in p.inner_text('#root')
+    p.click('.second:has-text("Другой экзамен")');p.click('.exams button:has-text("DTZ")');assert p.locator('.route>div').count()==3 and p.evaluate("JSON.parse(box).exam==='dtz'&&mine().some(t=>t.type==='photo')")
+    p.evaluate("home();open_('themes')");assert p.locator('.tiles').nth(1).locator('.tile').count()==1
+    p.evaluate("home();open_('settings')");p.click('.filter button:has-text("Goethe")');assert p.evaluate("st.exam==='goethe'&&mine().every(t=>['talk','plan'].includes(t.type))&&dayPlan().left===mine().filter(t=>!isDone(t)).length&&mine().length>90")
+    p.evaluate("home();open_('themes')");assert p.locator('.tiles').nth(1).locator('.tile').count()==3
+    p.evaluate("home();startExam()");p.click(big);p.click('#tick');p.wait_for_timeout(1300);assert 890<p.evaluate('ex.left')<900
     p.click('#tick');v=p.evaluate('ex.left');p.wait_for_timeout(700);assert p.evaluate('ex.left')==v
     p.locator('.tile').nth(1).click();assert p.evaluate('ex.pick===ex.pair[1]&&ex.pair[0]!==ex.pair[1]')
     p.click('#tick');p.evaluate('back()');assert p.evaluate('clock===null')
@@ -235,6 +242,13 @@ with sync_playwright() as pw:
     p.click('.talkbtn');speak('ja');assert 'не услышан' in p.inner_text('.verdict');p.click(big)
     for i in range(3):p.evaluate('swap({said:{}})');p.click(big)
     assert '1 из 5' in p.inner_text('#root') and p.evaluate("!!st.steps['hard-talker']")
+    # Part three of Goethe: the talk sounds without its text, the praise and the question are recognised
+    p.evaluate("home();st.auto=true;open_('fbDo',{k:'garden',i:0})");n=len(p.evaluate("sentences(by.garden.slides.slice(1,4).map(v=>v[1]).join(' '))"));c=p.evaluate("calls.filter(c=>c!=='hush').at(-1)[0]")
+    assert speech[c]==p.evaluate("sentences(by.garden.slides[1][1])[0]") and p.locator('[data-auto] .s').count()==n and not p.locator('.said:visible').count()
+    p.click(big);p.click('.talkbtn');speak('das beispiel mit den tomaten hat mir gefallen wie oft sind sie im garten');assert p.locator('.check .on').count()==2;p.click(big)
+    p.click('.talkbtn');speak('tomaten sind leicht');p.click(big);assert 'до 16 баллов' in p.inner_text('#root');p.evaluate('st.auto=false')
+    # What fits only before or after moving to Germany
+    p.evaluate("home();st.place='k';open_('mePick',{m:1})");a=p.inner_text('#root');p.evaluate("st.place='d';render()");b2=p.inner_text('#root');assert 'Astana' in a and 'seit zwei Jahren' not in a and 'Astana' not in b2 and 'seit zwei Jahren' in b2;p.evaluate("st.place='k'")
     # Quick questions: the answer is counted
     p.evaluate("home();open_('blitz',{i:-1})");p.click(big);p.click('.talkbtn');speak('ich finde das gut weil kinder dort freunde finden');assert 'weil' in p.inner_text('.chips');p.click(big)
     for i in range(9):p.evaluate('swap({said:{}})');p.click(big)

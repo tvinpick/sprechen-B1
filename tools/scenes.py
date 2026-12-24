@@ -883,6 +883,11 @@ def s_alive():
     o+=chair(230,460,1.12)+who('zoe',246,450,1.16,sit='right',d=.8,mood='laugh',L=(330,396),R=(370,300),hr='open')+chair(690,460,1.12,right=False)+who('jan',676,450,1.16,sit='left',d=-.8,mood='laugh',L=(560,380),R=(610,404),pattern='',top=NAVY)
     o+=table(460,590,290,160,DARKWOOD,None,False)+rect(450,440,20,150,INK)+oval(460,590,70,10,INK)+mug(410,428,1,CHALK)+mug(530,428,1,CHALK)
     return o+speech(390,190,150,62,GOLD,False,word(390,168,'Ach so!',32,INK))+speech(560,250,120,58,CHALK,True,word(560,230,'Genau!',28,INK))+speech(480,110,100,50,BRICK,False,word(480,92,'Doch!',26))
+def s_goethe():
+    o=wall('#c3c2b3','#8d7a63',480)+window(60,60,150,190,view=tree(140,256,.9))+poster(380,44,150,120,CHALK,rect(0,0,150,40,NAVY)+word(75,29,'Sprechen',26)+word(75,86,'B1',44,BRICK)+rect(25,100,100,5,STEEL))+clock(620,100,34)+plant(850,540,1.1)
+    o+=who('ute',160,440,1.1,d=.6,mood='smile',L=(116,440),R=(216,436),sit='')+who('li',330,440,1.1,d=.5,mood='talk',L=(286,440),R=(400,370),sit='',hr='open')
+    o+=who('emre',590,446,1.14,d=-.5,mood='smile',L=(546,446),R=(636,446),sit='')+who('anna',760,446,1.12,d=-.6,mood='laugh',L=(690,380),R=(806,446),sit='',hl='open')
+    return o+desk(240,600,440,150,WOOD,False)+table(680,600,380,146,WOOD)+paper(190,456,1.1)+paper(320,456,1,6)+paper(600,462,1.1)+paper(740,462,1.1,-5)+glass(100,450,.9,'#c9d3c6')+glass(840,456,.9,'#c9d3c6')+pens(400,452,.8)
 def s_asked():
     o=exam_room(False)+who('hans',210,452,1.18,d=.7,mood='talk',L=(164,452),R=(310,400),sit='',top=STEEL,kind='shirt',hr='open')+who('ute',90,470,1.05,d=.7,mood='smile',L=(56,470),R=(136,466),sit='')+who('mia',670,444,1.2,d=-.7,mood='smile',L=(590,396),R=(724,452),sit='')
     o+=desk(230,600,450,144)+desk(710,600,300,144,WOOD,False)+paper(250,464,1.1)+paper(400,464,.9,6)+glass(790,456,.9,'#c9d3c6')

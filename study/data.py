@@ -218,7 +218,9 @@ for part in Path('study/training.txt').read_text().strip().split('@')[1:]:
     (kind,*top),*body=[l.split('|') for l in part.strip().split('\n')]
     if kind=='follow':training[kind]=body
     else:training[kind].append(top+[body])
-    assert len(top)==dict(me=3,follow=0,sound=4,hard=5)[kind] and {len(x) for x in body}=={dict(me=2,follow=4,sound=4,hard=6)[kind]},part[:200]
+    n=dict(me=2,follow=4,sound=4,hard=6)[kind]
+    # A last column k or d marks what fits only before or after moving to Germany
+    assert len(top)==dict(me=3,follow=0,sound=4,hard=5)[kind] and all(len(x)==n or len(x)==n+1 and x[n] in ('k','d') for x in body),part[:200]
 assert not [x for x in [m[2] for m in training['me']]+[h[3] for h in training['hard']] if x not in signs]
 # Drawings without their first and last tag, which are the same in all of them
 pics={f.stem:re.sub(r'^<svg[^>]*>|</svg>$','',f.read_text()) for f in sorted(Path('study/scenes').glob('*.svg'))}

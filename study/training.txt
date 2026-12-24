@@ -9,14 +9,18 @@ Ich komme aus Moldau.|Я из Молдовы.
 Ich komme aus Georgien.|Я из Грузии.
 Ich komme aus Armenien.|Я из Армении.
 Ich komme aus Aserbaidschan.|Я из Азербайджана.
-@me|since|Сколько ты в Германии|calendar
-Ich lebe seit ein paar Monaten in Deutschland.|Я живу в Германии несколько месяцев.
-Ich lebe seit einem Jahr in Deutschland.|Я живу в Германии год.
-Ich lebe seit zwei Jahren in Deutschland.|Я живу в Германии два года.
-Ich lebe seit drei Jahren in Deutschland.|Я живу в Германии три года.
-Ich lebe seit fünf Jahren in Deutschland.|Я живу в Германии пять лет.
-Ich lebe schon seit vielen Jahren in Deutschland.|Я уже много лет живу в Германии.
-@me|home|Где живёшь|house
+@me|since|Где живёшь сейчас|round-pushpin
+Ich lebe noch in Kasachstan, möchte aber nach Deutschland ziehen.|Я пока живу в Казахстане, но хочу переехать в Германию.|k
+Ich wohne in Astana.|Я живу в Астане.|k
+Ich wohne in Almaty.|Я живу в Алматы.|k
+Ich wohne in Karaganda.|Я живу в Караганде.|k
+Ich wohne in Pawlodar.|Я живу в Павлодаре.|k
+Ich lebe seit ein paar Monaten in Deutschland.|Я живу в Германии несколько месяцев.|d
+Ich lebe seit einem Jahr in Deutschland.|Я живу в Германии год.|d
+Ich lebe seit zwei Jahren in Deutschland.|Я живу в Германии два года.|d
+Ich lebe seit drei Jahren in Deutschland.|Я живу в Германии три года.|d
+Ich lebe schon seit vielen Jahren in Deutschland.|Я уже много лет живу в Германии.|d
+@me|home|Город и жильё|house
 Ich wohne in einer kleinen Stadt, und mir gefällt die Ruhe.|Я живу в небольшом городе, и мне нравится тишина.
 Ich wohne in einer großen Stadt und fahre viel mit dem Bus.|Я живу в большом городе и много езжу на автобусе.
 Ich wohne auf dem Dorf, dort kennt jeder jeden.|Я живу в деревне, там все друг друга знают.
@@ -43,17 +47,18 @@ Im Moment suche ich Arbeit.|Сейчас я ищу работу.
 Ich mache gerade eine Ausbildung.|Я сейчас учусь на профессию.
 Ich bin zu Hause und kümmere mich um die Kinder.|Я дома и занимаюсь детьми.
 @me|german|Где учишь немецкий|open-book
-Deutsch habe ich in einem Integrationskurs gelernt.|Немецкий я учил на интеграционном курсе.
-Deutsch lerne ich an der Volkshochschule.|Немецкий я учу на курсах Volkshochschule.
+Deutsch lerne ich seit einem Jahr in einem Kurs.|Немецкий я год учу на курсах.
 Deutsch lerne ich allein, mit dem Handy und mit Büchern.|Немецкий я учу сам, с телефоном и книгами.
-Deutsch lerne ich vor allem bei der Arbeit.|Немецкому я учусь в основном на работе.
 Ein bisschen Deutsch habe ich schon in der Schule gelernt.|Немного немецкого я выучил ещё в школе.
+Meine Großeltern haben manchmal Deutsch mit mir gesprochen.|Бабушка и дедушка иногда говорили со мной по-немецки.
+Deutsch habe ich in einem Integrationskurs gelernt.|Немецкий я учил на интеграционном курсе.|d
+Deutsch lerne ich vor allem bei der Arbeit.|Немецкому я учусь в основном на работе.|d
 @me|langs|Языки|speech-balloon
 Ich spreche Russisch und Deutsch.|Я говорю по-русски и по-немецки.
 Meine Muttersprache ist Russisch, und Deutsch lerne ich noch.|Мой родной язык русский, а немецкий я ещё учу.
 Ich spreche Russisch, Kasachisch und Deutsch.|Я говорю по-русски, по-казахски и по-немецки.
 Ich spreche Russisch, Ukrainisch und Deutsch.|Я говорю по-русски, по-украински и по-немецки.
-Zu Hause sprechen wir Russisch, bei der Arbeit spreche ich Deutsch.|Дома мы говорим по-русски, на работе я говорю по-немецки.
+Zu Hause sprechen wir Russisch, bei der Arbeit spreche ich Deutsch.|Дома мы говорим по-русски, на работе я говорю по-немецки.|d
 Ich spreche Russisch, Deutsch und ein bisschen Englisch.|Я говорю по-русски, по-немецки и немного по-английски.
 @me|free|Свободное время|guitar
 In meiner Freizeit koche ich gern für die Familie.|В свободное время я люблю готовить для семьи.
@@ -65,14 +70,15 @@ In meiner Freizeit lese ich gern und höre Musik.|В свободное врем
 Ich spiele Gitarre, aber nur für mich.|Я играю на гитаре, но только для себя.
 Zweimal pro Woche mache ich Sport.|Два раза в неделю я занимаюсь спортом.
 @me|goal|Зачем нужен B1|bullseye
-Das Zertifikat brauche ich für die Einbürgerung.|Сертификат нужен мне для гражданства.
+Ich möchte mit meiner Familie nach Deutschland ziehen.|Я хочу переехать с семьёй в Германию.|k
+Meine Verwandten leben schon in Deutschland, und ich möchte auch dorthin.|Мои родственники уже живут в Германии, и я тоже хочу туда.|k
 Das Zertifikat brauche ich für meine Arbeit.|Сертификат нужен мне для работы.
 Mit dem Zertifikat möchte ich eine Ausbildung anfangen.|С сертификатом я хочу пойти учиться на профессию.
-Ich möchte für immer in Deutschland bleiben.|Я хочу навсегда остаться в Германии.
-Ich möchte besser mit den Lehrern von meinem Kind sprechen.|Я хочу лучше говорить с учителями моего ребёнка.
+Das Zertifikat brauche ich für die Einbürgerung.|Сертификат нужен мне для гражданства.|d
+Ich möchte besser mit den Lehrern von meinem Kind sprechen.|Я хочу лучше говорить с учителями моего ребёнка.|d
 @follow
-Was gefällt Ihnen in Deutschland besonders gut?|Что вам особенно нравится в Германии?|Die Natur und die vielen Radwege. Man kann überall spazieren gehen.|Природа и множество велодорожек. Гулять можно везде.
-Was war am Anfang schwer für Sie?|Что было трудно вначале?|Die Sprache und die vielen Briefe vom Amt. Zum Glück hat mir ein Nachbar geholfen.|Язык и множество писем из ведомств. К счастью, мне помог сосед.
+Was gefällt Ihnen in Deutschland besonders gut?|Что вам особенно нравится в Германии?|Die Natur und die vielen Radwege. Man kann überall spazieren gehen.|Природа и множество велодорожек. Гулять можно везде.|d
+Was war am Anfang schwer für Sie?|Что было трудно вначале?|Die Sprache und die vielen Briefe vom Amt. Zum Glück hat mir ein Nachbar geholfen.|Язык и множество писем из ведомств. К счастью, мне помог сосед.|d
 Was genau machen Sie bei Ihrer Arbeit?|Что именно вы делаете на работе?|Ich kontrolliere Maschinen und schreibe alles auf. Wir sind fünf Kollegen in einem Team.|Я проверяю станки и всё записываю. В команде нас пятеро.
 Wie sieht ein normaler Tag bei Ihnen aus?|Как проходит ваш обычный день?|Ich stehe um sechs auf und arbeite bis vier. Danach koche ich und lerne ein bisschen Deutsch.|Встаю в шесть и работаю до четырёх. Потом готовлю и немного учу немецкий.
 Was machen Ihre Kinder gern?|Что любят делать ваши дети?|Mein Sohn spielt Fußball, und meine Tochter malt gern. Beide sehen auch gern Filme.|Сын играет в футбол, а дочь любит рисовать. Оба ещё любят смотреть фильмы.
@@ -80,15 +86,20 @@ Seit wann sprechen Sie Russisch?|С каких пор вы говорите по
 Wie lernen Sie neue Wörter?|Как вы учите новые слова?|Ich schreibe sie auf kleine Karten und wiederhole sie im Bus.|Записываю их на карточки и повторяю в автобусе.
 Was machen Sie heute nach der Prüfung?|Что вы будете делать сегодня после экзамена?|Zuerst rufe ich meine Familie an. Dann gehen wir zusammen essen.|Сначала позвоню родным. Потом мы вместе пойдём поесть.
 Haben Sie Kontakt zu Ihren Nachbarn?|Вы общаетесь с соседями?|Ja, wir grüßen uns immer. Im Sommer grillen wir manchmal zusammen.|Да, мы всегда здороваемся. Летом иногда вместе жарим мясо.
-Was fehlt Ihnen hier aus Ihrer Heimat?|Чего вам здесь не хватает с родины?|Meine Freunde und das Essen. Mit meinen Freunden telefoniere ich jede Woche.|Друзей и еды. С друзьями я созваниваюсь каждую неделю.
+Was fehlt Ihnen hier aus Ihrer Heimat?|Чего вам здесь не хватает с родины?|Meine Freunde und das Essen. Mit meinen Freunden telefoniere ich jede Woche.|Друзей и еды. С друзьями я созваниваюсь каждую неделю.|d
 Was möchten Sie in den nächsten Jahren machen?|Что вы хотите сделать в ближайшие годы?|Ich möchte besser Deutsch sprechen und einen neuen Beruf lernen.|Хочу лучше говорить по-немецки и освоить новую профессию.
 Würden Sie gern in einer anderen Stadt wohnen?|Вы хотели бы жить в другом городе?|Eigentlich nicht. Hier kenne ich viele Leute, und die Arbeit ist in der Nähe.|Вообще-то нет. Здесь я знаю многих, и работа рядом.
+Wie lange lernen Sie schon Deutsch?|Как давно вы учите немецкий?|Seit einem Jahr. Zweimal pro Woche gehe ich in den Kurs, und abends lerne ich zu Hause.|Год. Два раза в неделю я хожу на курсы, а вечером учусь дома.
+Warum möchten Sie nach Deutschland ziehen?|Почему вы хотите переехать в Германию?|Ein Teil von meiner Familie lebt schon dort. Außerdem wünsche ich mir für meine Kinder gute Chancen.|Часть моей семьи уже живёт там. Кроме того, я хочу для детей хороших возможностей.|k
+Waren Sie schon einmal in Deutschland?|Вы уже бывали в Германии?|Nein, noch nie. Ich kenne das Land aus Filmen und von meinen Verwandten.|Нет, никогда. Я знаю страну по фильмам и по рассказам родственников.|k
+Was wird in Deutschland schwer für Sie?|Что вам будет трудно в Германии?|Am Anfang bestimmt die Sprache. Auch viele Regeln kenne ich noch nicht.|Вначале точно язык. И многих правил я ещё не знаю.|k
+Was möchten Sie dort arbeiten?|Кем вы хотите там работать?|Ich möchte in meinem Beruf bleiben. Zuerst mache ich aber noch einen Sprachkurs.|Хочу остаться в своей профессии. Но сначала пройду ещё языковой курс.|k
+Wer spricht in Ihrer Familie Deutsch?|Кто в вашей семье говорит по-немецки?|Meine Großmutter spricht gut Deutsch. Meine Kinder lernen es jetzt auch.|Моя бабушка хорошо говорит по-немецки. Теперь и мои дети его учат.|k
 @sound|Staat или Stadt|Перед одной согласной гласный обычно долгий, перед двумя короткий. Тяни первый и обрывай второй.|Ich bleibe zu Hause, denn den Film kenne ich schon.|Я останусь дома, потому что этот фильм я уже знаю.
 Staat|государство|Stadt|город
 den|этого|denn|потому что
 wen|кого|wenn|если
 Beet|грядка|Bett|кровать
-Schal|шарф|Schall|звук
 @sound|Miete или Mitte|Долгое ie тянется, короткое i звучит быстро и чуть ближе к «э». То же с o, ö и ü.|In der Mitte vom Monat bezahle ich die Miete.|В середине месяца я плачу за квартиру.
 Miete|аренда|Mitte|середина
 ihn|его|in|в, внутри
