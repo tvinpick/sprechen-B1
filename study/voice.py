@@ -45,6 +45,7 @@ if __name__=='__main__':
             if f!=mark and (f.suffix!='.ogg' or f.stem not in texts):f.unlink()
         todo=[x for x in texts.items() if not (out/(x[0]+'.ogg')).exists()]
         print('To record',len(todo),flush=True)
+        Path('build/new.json').write_text(json.dumps([k for k,_ in todo])) # tests/listen.py checks these
         if todo:
             with cf.ProcessPoolExecutor(initializer=warm) as pool:
                 for i,_ in enumerate(pool.map(make,todo,chunksize=4)):
