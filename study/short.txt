@@ -351,7 +351,7 @@ Bei uns spielen viele Kinder jeden Tag am Handy, sogar im Bus. Früher haben sic
 Spiele machen Spaß, und manche trainieren das Denken. Wer aber den ganzen Tag spielt, bewegt sich zu wenig. Eine Stunde am Tag finde ich in Ordnung.|Игры приносят радость, а некоторые тренируют мышление. Но кто играет целый день, слишком мало двигается. Один час в день, по-моему, нормально.|Wer … spielt, bewegt sich … — «кто играет, тот …». Назови своё число, это конкретно.
 Nicht das Spiel ist das Problem, sondern die Zeit.|Проблема не в игре, а во времени.
 Welche Regeln gibt es bei Ihnen zu Hause?|Какие правила у вас дома?|Erst die Hausaufgaben, dann das Spiel. Und beim Essen liegt kein Handy auf dem Tisch.|Сначала уроки, потом игра. И за едой телефона на столе нет.|Erst …, dann … — короткое и понятное правило.
-Spielen Sie selbst auch?|А вы сами тоже играете?|Selten. Am Wochenende spielen wir manchmal zusammen, und meistens verliere ich.|Редко. По выходным мы иногда играем вместе, и чаще всего я проигрываю.|Verlieren — «проигрывать». Улыбка помогает разговору.
+Spielen Sie selbst auch?|А вы сами тоже играете?|Ja, aber nur selten. Am Wochenende spielen wir manchmal zusammen, und meistens verliere ich.|Да, но редко. По выходным мы иногда играем вместе, и чаще всего я проигрываю.|Verlieren — «проигрывать». Улыбка помогает разговору.
 Was ist besser: verbieten oder erklären?|Что лучше: запрещать или объяснять?|Erklären. Wenn man alles verbietet, spielen die Kinder heimlich bei Freunden.|Объяснять. Если всё запретить, дети будут играть тайком у друзей.|Heimlich — «тайком».
 
 @seaside|Море или горы|Urlaub am Meer oder in den Bergen|Fahren Sie lieber ans Meer oder in die Berge?|Вы больше любите ездить на море или в горы?|sun
@@ -369,7 +369,7 @@ In Kasachstan möchten fast alle eine eigene Wohnung haben. In Deutschland wohne
 Wer mietet, ist frei und kann schnell umziehen. Wer kauft, muss lange einen Kredit bezahlen, aber später gehört ihm die Wohnung. Für eine junge Familie finde ich Mieten am Anfang besser.|Кто снимает, тот свободен и может быстро переехать. Кто покупает, долго платит кредит, зато потом квартира принадлежит ему. Молодой семье, по-моему, вначале лучше снимать.|Das gehört mir — «это моё». Der Kredit — «кредит».
 Wichtig ist nicht der Vertrag, sondern dass man sich zu Hause fühlt.|Важен не договор, а то, чтобы чувствовать себя дома.
 Was war bei Ihrer Wohnungssuche schwierig?|Что было трудным, когда вы искали квартиру?|Die Preise. Außerdem wollten viele Vermieter keine Haustiere.|Цены. А ещё многие хозяева не хотели домашних животных.|Der Vermieter — «тот, кто сдаёт», der Mieter — «тот, кто снимает».
-Was ist Ihnen wichtiger: die Lage oder die Größe?|Что вам важнее: район или размер?|Die Lage. Ich nehme lieber eine kleine Wohnung und gehe zu Fuß zur Arbeit.|Район. Лучше я выберу маленькую квартиру и буду ходить на работу пешком.|Die Lage — «расположение». Lieber показывает выбор.
+Was ist Ihnen wichtiger: die Lage oder die Größe?|Что вам важнее: район или размер?|Die Lage ist mir wichtiger. Ich nehme lieber eine kleine Wohnung und gehe zu Fuß zur Arbeit.|Район важнее. Лучше я выберу маленькую квартиру и буду ходить на работу пешком.|Die Lage — «расположение». Lieber показывает выбор.
 Würden Sie gern ein Haus bauen?|Вы бы хотели построить дом?|Ja, das ist mein Traum. Aber zuerst müssen wir ein paar Jahre sparen.|Да, это моя мечта. Но сначала нам надо несколько лет копить.|Der Traum — «мечта». Sparen — «копить».
 
 @neighbors|Хорошие соседи|Gute Nachbarn|Wie wichtig sind gute Nachbarn?|Насколько важны хорошие соседи?|sun

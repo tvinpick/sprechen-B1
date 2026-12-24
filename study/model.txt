@@ -29,7 +29,7 @@ a|Ich könnte für ihn einkaufen. Und du?|Я могла бы покупать е
 t|Ich würde ihm die Hausaufgaben bringen und mit ihm Deutsch üben. Dann verpasst er nicht so viel.|Я бы приносил ему домашние задания и занимался с ним немецким. Тогда он не так много пропустит.
 a|Das ist nett von dir. Haben wir alles?|Мило с твоей стороны. Мы всё обсудили?
 t|Ich fasse kurz zusammen: Wir treffen uns am Samstag um halb drei an der Haltestelle. Ich rufe an und besorge das Buch, du kaufst das Obst.|Коротко подведу итог: мы встречаемся в субботу в половине третьего на остановке. Я звоню и достаю книгу, ты покупаешь фрукты.
-a|Genau. Und nächste Woche helfen wir ihm zu Hause. Dann bis Samstag!|Точно. А на следующей неделе помогаем ему дома. Тогда до субботы!
+a|Ja, genau so machen wir das. Und nächste Woche helfen wir ihm zu Hause. Dann bis Samstag!|Да, так и сделаем. А на следующей неделе помогаем ему дома. Тогда до субботы!
 +|Итог в конце: день, время, место и кто что делает. Все четыре пункта с листка обсудили.
 @Доклад Тимура|Часть 2, до 40 баллов|microphone|shops
 e|Vielen Dank. Kommen wir zu Teil zwei. Herr Beck, welches Thema haben Sie gewählt?|Большое спасибо. Перейдём ко второй части. Господин Бек, какую тему вы выбрали?

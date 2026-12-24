@@ -68,12 +68,12 @@ for k in range(15):
     if letters()>.01:break
     time.sleep(1);shot('1-home')
 print('First screen painted: letters',round(letters(),3),'more pictures needed',k);assert letters()>.01,'The first screen stays empty'
-for name,code in (('a-themes',"open_('group',{g:'plan'})"),('b-lesson',"home();openTheme('hike')"),('c-experience',"home();open_('xmain')"),('e-memory',"home();openTheme('kita');openStep('speech');view.memo=true;render()"),('f-exercises',"home();open_('pairStart');scrollTo(0,420)"),('d-light',"home();st.light=true;home()")):js(code);ready(name)
+for name,code in (('a-themes',"open_('group',{g:'plan'})"),('b-lesson',"home();openTheme('hike')"),('c-experience',"home();open_('xmain')"),('g-model',"home();st.auto=false;open_('model');open_('modelPart',{m:1})"),('h-new',"home();openTheme('hospital')"),('e-memory',"home();openTheme('kita');openStep('speech');view.memo=true;render()"),('f-exercises',"home();open_('pairStart');scrollTo(0,420)"),('d-light',"home();st.light=true;home()")):js(code);ready(name)
 js("st.light=false;home()")
 # Recordings of both voices
-for who in ('',"p"):
-    text,ms=js("""new Promise(done=>{const t=Object.values(replies.sie).flat()[1][0],at=Date.now(),old=window.spoken;
-      window.spoken=(n,ok)=>{window.spoken=old;done([ok?t:'failed',Date.now()-at])};token+=1;Reader.say(clip(sentences(t)[0],'%s'),false,token)})"""%who)
+for who in ('',"p","x"):
+    text,ms=js("""new Promise(done=>{const t='%s'==='x'?model[0][4][0][1]:Object.values(replies.sie).flat()[1][0],at=Date.now(),old=window.spoken;
+      window.spoken=(n,ok)=>{window.spoken=old;done([ok?t:'failed',Date.now()-at])};token+=1;Reader.say(clip(sentences(t)[1]||sentences(t)[0],'%s'),false,token)})"""%(who,who))
     print('Plays',who or 'main',text,ms);assert text!='failed' and ms>800
 js("window.spoken=spoken;st.auto=false;home();openTheme('kita');openStep('learn')");time.sleep(4);shot('2-lesson')
 # The question about the microphone appears; the answer comes from the shell
