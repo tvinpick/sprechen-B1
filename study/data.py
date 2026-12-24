@@ -145,7 +145,7 @@ for a in all_topics:
     elif k=='meet':
         a['path'].append(['a.0','Ich mache am Wochenende auch gern Fotos. Was fotografierst du am liebsten?','Мне по выходным тоже нравится фотографировать. Что ты больше всего любишь снимать?'])
     elif k=='meet2':
-        a['path'].append(['a.0','Ich suche oft das Gespräch mit Kollegen. Seit wann lernen Sie schon Deutsch?','Я часто стараюсь поговорить с коллегами. С каких пор вы учите немецкий?'])
+        a['path'].append(['a.0','Ich suche oft das Gespräch mit Kollegen. Seit wann lernen Sie Deutsch?','Я часто стараюсь поговорить с коллегами. С каких пор вы учите немецкий?'])
 for a in all_topics:
     for card in a.get("path",[]):
         k,n=card[0].split('.')
