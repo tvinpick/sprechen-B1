@@ -29,7 +29,7 @@ check="""()=>{const h=document.querySelector('#root').textContent,bad=[];
   let r=d.nextElementSibling?.matches('.ru')&&d.nextElementSibling.textContent;
   for(let u=d;!r&&(u=u.parentElement?.closest('[data-say],.turn,.exercise'));)r=u.querySelector(u.matches('.exercise')?'.ru':'.p-ru .ru, :scope>.ru')?.textContent;
   if(!r||r.trim().length<3)bad.push('no translation: '+d.textContent.slice(0,40))}
- for(const i of document.querySelectorAll('.art'))if(getComputedStyle(i).backgroundImage==='none')bad.push('no picture '+i.className);
+ for(const i of document.querySelectorAll('.art'))if(!getComputedStyle(i).webkitMaskImage.startsWith('url'))bad.push('no picture '+i.className);
  for(const x of document.querySelectorAll('.say'))if(!x.querySelector('.art'))bad.push('sentence without picture');
  for(const t of document.querySelectorAll('.tab span,.node b,.flow small'))if(t.scrollWidth>t.clientWidth+1&&getComputedStyle(t).display!=='inline')bad.push('cut '+t.textContent);
  for(const t of document.querySelectorAll('.tab')){const r=t.getBoundingClientRect(),q=t.firstElementChild.nextElementSibling.getBoundingClientRect();if(q.width&&(q.left<r.left||q.right>r.right))bad.push('tab text '+t.textContent)}
@@ -156,8 +156,8 @@ with sync_playwright() as pw:
     p.evaluate("openTheme('kita')");p.click('.t-own');assert p.input_value('textarea')=='Mein <b>Text</b>'
     p.fill('textarea','Neu');assert p.evaluate("JSON.parse(box).draft.kita==='Neu'&&JSON.parse(box).stars['kita.c.0']===1")
     p.evaluate("home();open_('settings')")
-    for x in ('Сразу показывать перевод','Озвучивать сразу','Говорить медленнее','Тёмная тема'):p.get_by_text(x,exact=True).click()
-    assert p.evaluate("st.tr&&!st.auto&&st.slow&&document.documentElement.classList.contains('night')")
+    for x in ('Сразу показывать перевод','Озвучивать сразу','Говорить медленнее','Светлая тема'):p.get_by_text(x,exact=True).click()
+    assert p.evaluate("st.tr&&!st.auto&&st.slow&&document.documentElement.classList.contains('light')")
     p.evaluate("home();openTheme('kita');openStep('learn')");assert p.locator('.talk.me .p-ru').is_visible()
     p.click('.talk.me .t-ru');p.click('.talk.me .t-ru');assert p.locator('.talk.me .p-ru').is_visible()
     # 6. Microphone: repeating a sample, a free answer, a talk with the phone, the exam with a review

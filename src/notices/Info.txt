@@ -5,8 +5,8 @@ ONNX Runtime, Copyright (c) Microsoft Corporation, MIT License (ONNX-Runtime-LIC
 Kotlin standard library 1.9.25, Copyright JetBrains s.r.o. and Kotlin contributors, Apache License 2.0. https://github.com/JetBrains/kotlin
 Audio examples generated with Piper, thorsten medium, German, Thorsten Voice, CC0. https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/medium
 Partner's voice generated with Piper, kerstin low, German, CC0. https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/kerstin/low
-Manrope font, SIL Open Font License (www/OFL.txt).
-Illustrations: Fluent Emoji 3D, Copyright (c) Microsoft Corporation, MIT License (Fluent-Emoji-LICENSE.txt). https://github.com/microsoft/fluentui-emoji
+Sofia Sans and Sofia Sans Extra Condensed fonts, SIL Open Font License (www/OFL.txt). https://github.com/lettersoup/Sofia-Sans
+Signs: Fluent Emoji High Contrast, Copyright (c) Microsoft Corporation, MIT License (Fluent-Emoji-LICENSE.txt). https://github.com/microsoft/fluentui-emoji
 Photographs by contributors to Pexels. https://www.pexels.com/license/
 https://www.pexels.com/photo/4173323/
 https://www.pexels.com/photo/7203881/

@@ -196,18 +196,17 @@ vocab=[[*p[0],p[1:]] for p in sections('vocabulary')]
 assert all(len(w)==4 for p in vocab for w in p[2])
 deck=[w[0] for w in words]+[w[0] for p in vocab for w in p[2]]
 assert len(deck)==len(set(deck)),[w for w in deck if deck.count(w)>1]
-art={f.stem for f in Path('study/art').glob('*.webp')}
-stages={k[6:] for k in art if k.startswith('stage-')};art={k for k in art if not k.startswith(('stage-','scene-'))}
-assert not [x for x in [r[0] for r in rules]+sum(covers.values(),[])+[slug(x[0]) for x in rows('ui')] if x not in art]
+signs={f.stem for f in Path('study/signs').glob('*.svg')}
+assert not [x for x in [r[0] for r in rules]+sum(covers.values(),[])+[slug(x[0]) for x in rows('ui')] if x not in signs]
 assert set(covers)==set(by_id),set(covers)^set(by_id)
-assert stages=={k for k,a in by_id.items() if a['type']!='photo'},stages^{k for k,a in by_id.items() if a['type']!='photo'}
 for a in all_topics:
-    if a.pop('scene',None):a['pic']=uri('study/art/scene-'+a['id']+'.webp','image/webp')
+    if a.pop('scene',None):a['pic']=uri('study/scenes/'+a['id']+'.svg','image/svg+xml')
 def build():
-    html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf'))+''.join('.a-'+k+'{background-image:url('+uri('study/art/'+k+'.webp','image/webp')+')}\n' for k in sorted(art))+''.join('.sc-'+k+'{background-image:url('+uri('study/art/stage-'+k+'.webp','image/webp')+')}\n' for k in sorted(stages)))
+    css=Path('study/style.css').read_text().replace('HEAD_DATA',uri('src/www/head.woff','font/woff')).replace('TEXT_DATA',uri('src/www/text.woff','font/woff'))
+    html=Path('study/page.html').read_text().replace('/*STYLES*/',css+''.join('.a-'+k+'{--i:url('+uri('study/signs/'+k+'.svg','image/svg+xml')+')}\n' for k in sorted(signs)))
     for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words),('BANK',bank),('VOCAB',vocab)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
-    html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Manrope font')[-1]+'</template></body>')
+    html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Sofia Sans')[-1]+'</template></body>')
     html=html.replace('/*TEXT*/',Path('study/text.js').read_text()).replace('/*TALK*/',Path('study/talk.js').read_text())
     html=html.replace('/*CODE*/',Path('study/app.js').read_text())
     assert 'виктор' not in html.lower()

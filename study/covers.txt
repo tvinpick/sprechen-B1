@@ -8,7 +8,7 @@ living|Cityscape|House with garden|Deciduous tree
 food|Pot of food|Pizza|Carrot
 reisen|Beach with umbrella|Airplane|Mountain
 animals|Dog|Cat|Paw prints
-kita|Teddy bear|Boy|Girl
+kita|Kids|House|School
 dinner|Fork and knife with plate|Spaghetti|Green salad
 smoke|No smoking|Cigarette|Fork and knife with plate
 veggie|Green salad|Carrot|Cut of meat
@@ -53,7 +53,7 @@ study|Books|Student|Calendar
 visit|Pot of food|Face with thermometer|Shopping cart
 hike|Mountain|Backpack|Hiking boot
 reunion|Graduation cap|Camera|Party popper
-party|Birthday cake|Balloon|Office building
+party|Birthday cake|Wrapped gift|Office building
 baby|Baby|Baby bottle|Wrapped gift
 museum|Classical building|Crescent moon|Ticket
 flea|Label|Books|Couch and lamp
@@ -66,7 +66,7 @@ dnet|Laptop|Shopping bags|Package
 doffice|Laptop|House|Office building
 dsports|Running shoe|Couch and lamp|Flexed biceps
 dtraffic|Bicycle|Tram|Automobile
-pkita|Teddy bear|House|Boy
+pkita|House|Kids|Calendar
 pdinner|Fork and knife with plate|Mobile phone|Alarm clock
 psmoke|Cigarette|No smoking|Leaf fluttering in wind
 pveggie|Cut of meat|Green salad|Paw prints
@@ -106,7 +106,7 @@ cookclass|Cook|Spaghetti|Carrot
 homework|Pencil|Books|Alarm clock
 camping|Tent|Guitar|Mountain
 siblings|Boy|Girl|Soccer ball
-fathers|Man feeding baby|Baby bottle|Teddy bear
+fathers|Man feeding baby|Baby bottle|Briefcase
 phoneschool|No mobile phones|School|Mobile phone
 moneygift|Envelope|Euro banknote|Wrapped gift
 sweets|Candy|Lollipop|Chocolate bar
@@ -116,10 +116,10 @@ ki|Robot|Laptop|Speech balloon
 fly|Airplane|High-speed train|Globe showing europe-africa
 garden|Tomato|Seedling|Bucket
 farewell|Bouquet|Teacher|Waving hand
-street|Balloon|Pizza|Houses
+street|Houses|Pizza|Handshake
 bikes|Bicycle|Tent|Compass
 laptop|Laptop|Label|Computer mouse
-kidsday|Crayon|Teddy bear|Two hearts
+kidsday|Kids|Crayon|Pizza
 grandma|Old woman|Luggage|High-speed train
 vienna|Castle|Hot beverage|Luggage
 classroom|Paintbrush|Cactus|World map
@@ -130,13 +130,13 @@ restaurant|Fork and knife with plate|Wine glass|Spaghetti
 busstop|Bus|Bus stop|Watch
 meeting|Chart increasing|Office worker|Memo
 lesson|Teacher|Books|Raising hands
-cleaning|Broom|Sponge|Teddy bear
+cleaning|Broom|Sponge|House
 prep|Stopwatch|Memo|Pencil
 stories|Open book|Fire|Star
 react|Clapping hands|Red question mark|Thumbs up
 sounds|Mouth|Headphone|Musical notes
 day|Identification card|School|Four leaf clover
-boost|Rocket|Flexed biceps|Sparkles
+boost|Chart increasing|Flexed biceps|Star
 phomework|Pencil|Books|Soccer ball
 pcamping|Tent|Hotel|Mountain
 pki|Robot|Teacher|Mobile phone

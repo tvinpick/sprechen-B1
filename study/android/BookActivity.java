@@ -5,7 +5,6 @@ import android.app.Activity;
 import android.content.*;
 import android.content.pm.*;
 import android.content.res.AssetFileDescriptor;
-import android.graphics.Color;
 import android.media.*;
 import android.os.*;
 import android.view.*;
@@ -39,24 +38,24 @@ public final class BookActivity extends Activity {
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         mic=new Mic(this,(token,type,data)->runOnUiThread(()->heard(token,type,data)));
         if((getApplicationInfo().flags&ApplicationInfo.FLAG_DEBUGGABLE)!=0)WebView.setWebContentsDebuggingEnabled(true);
-        paint(book.getBoolean("night",false));
+        paint(book.getBoolean("dark",true));
         startReader();
     }
     private void paint(boolean night){
         dark=night;
-        int color=night?0xff101e1d:0xfff6f6f0;
+        int color=night?0xff212527:0xffcfccc4;
         root.setBackgroundColor(color);
         if(web!=null)web.setBackgroundColor(color);
         Window win=getWindow();
         win.setStatusBarColor(color);
-        win.setNavigationBarColor(night?0xff172926:Color.WHITE);
+        win.setNavigationBarColor(color);
         win.getDecorView().setSystemUiVisibility(night?0:View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
     }
     private void help(){
         release();
         TextView v=new TextView(this);
         v.setText("Учебник не открылся. Обнови Android System WebView или Chrome и открой приложение снова.\n\nТексты также можно читать в браузере из файла B1-Themen.html.");
-        v.setTextColor(dark?Color.WHITE:0xff0f4640);
+        v.setTextColor(dark?0xffece7dc:0xff1c2022);
         v.setTextSize(18);v.setGravity(Gravity.CENTER);
         int p=(int)(24*getResources().getDisplayMetrics().density);v.setPadding(p,p,p,p);
         root.addView(v);
@@ -65,7 +64,7 @@ public final class BookActivity extends Activity {
         if(gone)return;
         try{
             web=new WebView(this);
-            web.setBackgroundColor(dark?0xff101e1d:0xfff6f6f0);
+            web.setBackgroundColor(dark?0xff212527:0xffcfccc4);
             WebSettings w=web.getSettings();
             w.setJavaScriptEnabled(true);
             w.setDomStorageEnabled(true);
@@ -167,7 +166,7 @@ public final class BookActivity extends Activity {
             if(value!=null)book.edit().putString("state",value).apply();
         }
         @JavascriptInterface public void theme(boolean night){
-            runOnUiThread(()->{if(!gone&&night!=dark){paint(night);book.edit().putBoolean("night",night).apply();}});
+            runOnUiThread(()->{if(!gone&&night!=dark){paint(night);book.edit().putBoolean("dark",night).apply();}});
         }
         @JavascriptInterface public void say(String clip,boolean slow,int token){
             if(clip!=null&&clip.matches("[0-9a-f]{8}"))runOnUiThread(()->play(p->clip(p,clip),slow,token));
