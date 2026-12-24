@@ -62,16 +62,13 @@ jobs:
           git init -q -b builds && git add -A
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Сборка ${{ github.sha }}"
           git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" builds
-      # The same code on a real Android: a virtual microphone hears a recording.
+      # The same code on a real Android: the emulator's microphone hears a recording.
       - name: Prepare the emulator
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-          sudo apt-get update -qq && sudo apt-get install -y -qq pulseaudio pulseaudio-utils libpulse0 ffmpeg
-          pulseaudio --start --exit-idle-time=-1 && pactl load-module module-null-sink sink_name=virtual && pactl set-default-source virtual.monitor
-          pactl load-module module-native-protocol-unix auth-anonymous=1 socket=/tmp/pulse.sock
-          echo "PULSE_SERVER=unix:/tmp/pulse.sock" >> "$GITHUB_ENV"; echo "QEMU_AUDIO_DRV=pa" >> "$GITHUB_ENV"
-          pip install -q websocket-client
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q websocket-client grpcio-tools
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -79,7 +76,7 @@ jobs:
           arch: x86_64
           disk-size: 4096M
           profile: pixel_5
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none -allow-host-audio
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none -grpc 8554
           script: python3 tests/device.py
       - name: Add the screens to the builds branch
         if: always()

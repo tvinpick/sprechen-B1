@@ -1,8 +1,21 @@
 """Runs the APK on an Android emulator: starts it, plays a recording, speaks into the microphone and reads the result.
-Needs adb with a running emulator, build/emulator.apk and pip install websocket-client."""
+Needs adb with a running emulator started with -grpc 8554, build/emulator.apk and
+pip install websocket-client grpcio-tools."""
 from pathlib import Path
-import json,re,subprocess,sys,time,urllib.request
+import json,os,re,subprocess,sys,time,urllib.request
+import grpc
+from grpc_tools import protoc
 import websocket
+# The emulator takes sound for its microphone over gRPC
+sdk=Path(os.environ.get('ANDROID_HOME','/usr/local/lib/android/sdk'))/'emulator/lib';gen=Path('build/grpc');gen.mkdir(parents=True,exist_ok=True)
+assert protoc.main(['','-I'+str(sdk),'-I'+str(Path(protoc.__file__).parent/'_proto'),'--python_out='+str(gen),'--grpc_python_out='+str(gen),str(sdk/'emulator_controller.proto')])==0
+sys.path.insert(0,str(gen))
+import emulator_controller_pb2 as pb,emulator_controller_pb2_grpc as rpc
+emulator=rpc.EmulatorControllerStub(grpc.insecure_channel('localhost:8554'))
+def speak(file='build/say.raw'):
+    pcm=bytes(9600)+Path(file).read_bytes()+bytes(96000);form=pb.AudioFormat(samplingRate=16000,channels=0,format=1)
+    try:emulator.injectAudio(pb.AudioPacket(format=form,timestamp=int(time.time()*1e6),audio=pcm[i:i+960]) for i in range(0,len(pcm),960))
+    except grpc.RpcError as e:print('No sound for the microphone:',e.code(),e.details())
 app='de.sprechzeit.b1.praxis';out=Path('build/screens');out.mkdir(parents=True,exist_ok=True)
 def sh(*a,check=True):return subprocess.run(['adb',*a],capture_output=True,text=True,check=check).stdout
 def shot(name):(out/(name+'.png')).write_bytes(subprocess.run(['adb','exec-out','screencap','-p'],capture_output=True,check=True).stdout)
@@ -52,15 +65,14 @@ def wait(code,seconds,what):
         time.sleep(1)
     shot('stuck');crash();sys.exit(what+' '+str(state()))
 def say(selector):
-    # Plays the recordings of the sample into the virtual microphone
+    # Plays the recordings of the sample into the microphone
     ids=js(f"[...document.querySelectorAll('{selector}')].map(x=>clip(x.textContent))");names=''
     for k in ids:names+=f"file '../local/voice/{k}.ogg'\n"
     Path('build/say.txt').write_text(names)
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i','build/say.txt','build/say.wav'],check=True)
-    subprocess.run(['paplay','--device=virtual','build/say.wav'],check=False)
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i','build/say.txt','-ar','16000','-ac','1','-f','s16le','build/say.raw'],check=True)
+    speak()
 at=time.time();wait("document.querySelector('.mic')?.dataset.state==='on'",90,'The microphone did not start');print('Microphone ready after',round(time.time()-at),'s')
 shot('4-recording')
-print(subprocess.run(['pactl','list','short','source-outputs'],capture_output=True,text=True).stdout or 'The emulator does not listen')
 say('.me .lines .s')
 text=wait("document.querySelector('.repeat .result')?.textContent",40,'No result')
 print('Result:',text);time.sleep(1);shot('5-result')
@@ -72,7 +84,7 @@ js("hush();document.querySelector('.talkbtn').click()");wait("document.querySele
 wait("view.said?1:0",40,'No reply');time.sleep(2);shot('6-talk');print('The partner heard:',js("view.said.text"),'| reply:',js("view.reply"))
 # The exam keeps recording while the next step opens
 js("home();startExam();drawTicket('goethe');examNext();examNext()");time.sleep(1);js("document.querySelector('.talkbtn').click()");wait("document.querySelector('.mic')?.dataset.state==='on'",30,'No microphone in the exam')
-subprocess.run(['paplay','--device=virtual','build/say.wav'],check=False);shot('7-exam');js("examNext()");time.sleep(6);print('Exam heard:',js("JSON.stringify(ex.said[1])"))
+speak();shot('7-exam');js("examNext()");time.sleep(6);print('Exam heard:',js("JSON.stringify(ex.said[1])"))
 js("home()");shot('8-end')
 assert not crash(),'Crash'
 js("openTheme('kita')")
