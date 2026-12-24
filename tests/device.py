@@ -22,6 +22,8 @@ def shot(name):(out/(name+'.png')).write_bytes(subprocess.run(['adb','exec-out',
 def crash():
     log=sh('logcat','-d','-s','AndroidRuntime:E','NemeckijB1:*','*:F')
     print(log[-3000:]);return 'FATAL EXCEPTION' in log
+# The emulator's own launcher sometimes hangs and covers the app with its message
+sh('shell','settings','put','global','hide_error_dialogs','1')
 sh('install','-r','build/emulator.apk');sh('logcat','-c')
 print(sh('shell','am','start','-W','-n',app+'/.BookActivity'))
 for _ in range(60):
@@ -51,11 +53,13 @@ js("window.spoken=spoken;st.auto=false;home();openTheme('kita');openStep('learn'
 # The question about the microphone appears; the answer comes from the shell
 js("window.said=null;hush();repeatTap(document.querySelector('.me .sounds .ear:last-child'))");time.sleep(3);shot('3-permission')
 focus=sh('shell','dumpsys','window');assert 'permissioncontroller' in focus.lower(),'No question about the microphone'
-for _ in range(5):
+for _ in range(8):
     print(sh('shell','uiautomator','dump','/data/local/tmp/ui.xml',check=False).strip())
     ui=sh('shell','cat','/data/local/tmp/ui.xml',check=False)
     m=re.search(r'permission_allow_foreground_only_button"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',ui)
-    if m:x1,y1,x2,y2=map(int,m.groups());sh('shell','input','tap',str((x1+x2)//2),str((y1+y2)//2));break
+    late=re.search(r'aerr_wait"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',ui)
+    if m or late:x1,y1,x2,y2=map(int,(m or late).groups());sh('shell','input','tap',str((x1+x2)//2),str((y1+y2)//2))
+    if m:break
     time.sleep(2)
 def state():return js("document.querySelector('.mic')?.dataset.state||''"),js("document.querySelector('.micnote')?.textContent||''")
 def wait(code,seconds,what):
