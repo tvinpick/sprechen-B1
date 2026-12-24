@@ -3,6 +3,7 @@ Needs adb with a running emulator started with -grpc 8554, build/emulator.apk an
 pip install websocket-client grpcio-tools."""
 from pathlib import Path
 import json,os,re,subprocess,sys,time,urllib.request
+import faulthandler
 import grpc
 from grpc_tools import protoc
 import websocket
@@ -14,8 +15,12 @@ import emulator_controller_pb2 as pb,emulator_controller_pb2_grpc as rpc
 emulator=rpc.EmulatorControllerStub(grpc.insecure_channel('localhost:8554'))
 def speak(file='build/say.raw'):
     pcm=bytes(9600)+Path(file).read_bytes()+bytes(96000);form=pb.AudioFormat(samplingRate=16000,channels=0,format=1)
-    try:emulator.injectAudio(pb.AudioPacket(format=form,timestamp=int(time.time()*1e6),audio=pcm[i:i+960]) for i in range(0,len(pcm),960))
-    except grpc.RpcError as e:print('No sound for the microphone:',e.code(),e.details())
+    # The emulator sometimes never answers here, so every attempt has its own limit
+    for attempt in range(3):
+        try:emulator.injectAudio((pb.AudioPacket(format=form,timestamp=int(time.time()*1e6),audio=pcm[i:i+960]) for i in range(0,len(pcm),960)),timeout=30+len(pcm)/32000);return
+        except grpc.RpcError as e:print('No sound for the microphone:',e.code(),e.details())
+# Shows the line where the test stands if it takes too long
+faulthandler.dump_traceback_later(420,exit=True)
 app='de.sprechzeit.b1.praxis';out=Path('build/screens');out.mkdir(parents=True,exist_ok=True)
 def sh(*a,check=True):return subprocess.run(['adb',*a],capture_output=True,text=True,check=check,timeout=240).stdout
 def shot(name):(out/(name+'.png')).write_bytes(subprocess.run(['adb','exec-out','screencap','-p'],capture_output=True,check=True,timeout=60).stdout)
