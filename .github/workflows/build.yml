@@ -37,7 +37,8 @@ jobs:
         if: env.NEW_VOICE
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q piper-tts vosk
+          pip install -q piper-tts vosk sherpa-onnx
+          set -euo pipefail
           for x in de:thorsten/medium/de_DE-thorsten-medium partner:kerstin/low/de_DE-kerstin-low; do
             base=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/de/de_DE/${x#*:}.onnx
             curl -fsSL --retry 3 -o "local/${x%%:*}.onnx" "$base"
@@ -46,6 +47,12 @@ jobs:
           sha256sum local/*.onnx
           python3 study/voice.py
           python3 tests/listen.py
+          base=https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx
+          for x in online:streaming-zipformer-de-kroko-2025-08-06 offline:nemo-fast-conformer-transducer-en-de-es-fr-14288-int8; do
+            mkdir -p "local/clear/${x%%:*}"
+            curl -fsSL --retry 3 "$base-${x#*:}.tar.bz2" | tar -xj -C "local/clear/${x%%:*}" --strip-components 1
+          done
+          python3 study/clear.py
           cp -r local/voice "$RUNNER_TEMP/voice" && cd "$RUNNER_TEMP/voice"
           git init -q -b voice && git add -A
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Записи фраз"

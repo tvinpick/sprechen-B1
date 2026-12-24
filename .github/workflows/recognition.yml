@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches-ignore: [builds, voice]
-    paths: ['tools/shortwords.py', 'tools/recognition.py']
+    paths: ['tools/recognition.py']
 permissions:
   contents: read
 jobs:
@@ -18,7 +18,4 @@ jobs:
           for m in streaming-zipformer-de-kroko-2025-08-06 nemo-fast-conformer-ctc-en-de-es-fr-14288-int8 nemo-fast-conformer-ctc-be-de-en-es-fr-hr-it-pl-ru-uk-20k-int8 nemo-fast-conformer-transducer-en-de-es-fr-14288-int8; do
             curl -fsSL --retry 3 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-$m.tar.bz2" | tar -xj
           done
-      - run: |
-          python3 study/data.py && node study/speech.js
-          mkdir -p local/voice && git fetch -q --depth 1 origin voice && git archive FETCH_HEAD | tar -x -C local/voice
-          python3 tools/shortwords.py
+      - run: python3 tools/recognition.py
