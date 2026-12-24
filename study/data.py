@@ -171,6 +171,12 @@ covers={k:[slug(x) for x in v] for k,*v in rows('covers')}
 # Points of a planning card, as on the real exam sheet
 for k,*items in rows('points'):by_id[k]['notes']=[x.rsplit(':',1) for x in items]
 assert all(len(a.get('notes',[]))==4 for a in all_topics if a['type']=='plan')
+# Simple question and answer to every question of a topic, in the order of lines() in talk.js
+for k,*body in ((p[0][0],*p[1:]) for p in sections('simple')):
+    assert all(len(x)==4 for x in body),k
+    by_id[k]['easy']=body
+assert all('easy' in a for a in all_topics if a['type']!='guide')
+bank=[[*p[0],p[1:]] for p in sections('bank')]
 # Dictionary: [German with article and second form, Russian, pattern of its forms]
 words=[]
 for part in re.split(r'^@\w+\n',Path('study/words.txt').read_text(),flags=re.M)[1:]:
@@ -185,6 +191,11 @@ for part in re.split(r'^@\w+\n',Path('study/words.txt').read_text(),flags=re.M)[
             assert len(f)==2,f
             words.append([f[0],f[1],f[0]+'(?:e[nrsm]?)?'])
 assert len(words)==len({w[0] for w in words})
+# All other words of the levels A1-B1 by theme: [title, picture, [[German, Russian, example, Russian]]]
+vocab=[[*p[0],p[1:]] for p in sections('vocabulary')]
+assert all(len(w)==4 for p in vocab for w in p[2])
+deck=[w[0] for w in words]+[w[0] for p in vocab for w in p[2]]
+assert len(deck)==len(set(deck)),[w for w in deck if deck.count(w)>1]
 art={f.stem for f in Path('study/art').glob('*.webp')}
 stages={k[6:] for k in art if k.startswith('stage-')};art={k for k in art if not k.startswith(('stage-','scene-'))}
 assert not [x for x in [r[0] for r in rules]+sum(covers.values(),[])+[slug(x[0]) for x in rows('ui')] if x not in art]
@@ -194,7 +205,7 @@ for a in all_topics:
     if a.pop('scene',None):a['pic']=uri('study/art/scene-'+a['id']+'.webp','image/webp')
 def build():
     html=Path('study/page.html').read_text().replace('/*STYLES*/',Path('study/style.css').read_text().replace('FONT_DATA',uri('src/www/manrope.ttf','font/ttf'))+''.join('.a-'+k+'{background-image:url('+uri('study/art/'+k+'.webp','image/webp')+')}\n' for k in sorted(art))+''.join('.sc-'+k+'{background-image:url('+uri('study/art/stage-'+k+'.webp','image/webp')+')}\n' for k in sorted(stages)))
-    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words)]:
+    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words),('BANK',bank),('VOCAB',vocab)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Manrope font')[-1]+'</template></body>')
     html=html.replace('/*TEXT*/',Path('study/text.js').read_text()).replace('/*TALK*/',Path('study/talk.js').read_text())

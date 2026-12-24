@@ -58,7 +58,9 @@ jobs:
       # The builds branch always holds one commit with the latest tested files.
       - name: Publish to the builds branch
         run: |
-          mkdir "$RUNNER_TEMP/out" && cp final/B1-Themen.apk final/B1-Themen.html "$RUNNER_TEMP/out/" && cd "$RUNNER_TEMP/out"
+          mkdir "$RUNNER_TEMP/out" && cp final/B1-Themen.html "$RUNNER_TEMP/out/"
+          # GitHub takes files up to 100 MB: cat B1-Themen.apk.* > B1-Themen.apk
+          split -b 90M final/B1-Themen.apk "$RUNNER_TEMP/out/B1-Themen.apk." && cd "$RUNNER_TEMP/out"
           git init -q -b builds && git add -A
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Сборка ${{ github.sha }}"
           git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" builds

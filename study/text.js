@@ -55,6 +55,7 @@ function allGerman(){
   const x=twoTexts(t);out.push(t.q,...(x?[x.title,x.text]:t.type==='guide'?[]:[t.de]));
   for(const v of [...t.c,...t.a])out.push(v[1],v[4],v[6]);
   for(const p of t.path||[])out.push(p[1]);
+  for(const e of t.easy||[])out.push(e[0],e[2]);
   for(const v of t.slides)out.push(v[1]);
   if(t.type==='talk')out.push(praise(t));
   if(t.better)out.push(t.better[1])
@@ -64,7 +65,7 @@ function allGerman(){
  for(const m of Object.values(moves).flat())out.push(...m[2]);
  for(const c of Object.values(checks).flat())out.push(c[1]);
  out.push(...Object.values(replies.sie).flat().map(x=>x[0]));
- out.push(...words.map(w=>w[0]));
+ out.push(...words.map(w=>w[0]),...bank.flatMap(g=>g[2]).map(x=>x[0]),...vocab.flatMap(g=>g[2]).flatMap(w=>[w[0],w[2]]));
  return out.filter(Boolean)
 }
 

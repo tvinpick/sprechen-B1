@@ -1,0 +1,48 @@
+@Спросить о жизни|red-question-mark
+Und Sie? Wie ist das bei Ihnen?|А вы? Как это у вас?
+Machen Sie das oft?|Вы часто это делаете?
+Seit wann machen Sie das?|С каких пор вы это делаете?
+Mit wem machen Sie das?|С кем вы это делаете?
+Wo war das?|Где это было?
+Wann war das?|Когда это было?
+Wie lange hat das gedauert?|Сколько это длилось?
+Was hat Ihnen am besten gefallen?|Что вам понравилось больше всего?
+Was kostet das ungefähr?|Сколько это примерно стоит?
+War das schwer für Sie?|Вам было трудно?
+@Спросить о мнении|thinking-face
+Was denken Sie?|Что вы думаете?
+Warum finden Sie das gut?|Почему вы считаете, что это хорошо?
+Was ist daran nicht so gut?|Что в этом не так хорошо?
+Ist das wichtig für Sie?|Это важно для вас?
+Finden Sie das richtig?|Вы считаете это правильным?
+Würden Sie das auch machen?|Вы бы тоже так сделали?
+Haben Sie ein Beispiel?|У вас есть пример?
+@Ответить коротко|speech-balloon
+Ja, sehr gern.|Да, с большим удовольствием.
+Ja, fast jeden Tag.|Да, почти каждый день.
+Nein, nicht so oft.|Нет, не так часто.
+Manchmal, wenn ich Zeit habe.|Иногда, когда есть время.
+Früher ja, heute nicht mehr.|Раньше да, сейчас уже нет.
+Zusammen mit meiner Familie.|Вместе с семьёй.
+Das ist sehr wichtig für mich.|Для меня это очень важно.
+Das hat mir Spaß gemacht.|Мне это понравилось.
+Das ist mir zu teuer.|Для меня это слишком дорого.
+Das weiß ich leider nicht.|Этого я, к сожалению, не знаю.
+@Согласиться и возразить|handshake
+Ja, das finde ich auch.|Да, я тоже так считаю.
+Da haben Sie recht.|Здесь вы правы.
+Das ist eine gute Idee.|Это хорошая идея.
+Ich bin nicht sicher.|Я не уверен.
+Das sehe ich anders.|Я вижу это иначе.
+Für mich ist das nicht so gut.|Для меня это не очень хорошо.
+@Планировать вдвоём|calendar
+Wann hast du Zeit?|Когда у тебя есть время?
+Passt dir Samstag?|Тебе подходит суббота?
+Ja, das passt mir gut.|Да, мне подходит.
+Nein, da kann ich leider nicht.|Нет, тогда я, к сожалению, не могу.
+Wo treffen wir uns?|Где встретимся?
+Wer kauft das Essen?|Кто купит еду?
+Das mache ich.|Это сделаю я.
+Kannst du das machen?|Ты можешь это сделать?
+Wie viel kostet das?|Сколько это стоит?
+Gut, dann bis Samstag!|Хорошо, тогда до субботы!

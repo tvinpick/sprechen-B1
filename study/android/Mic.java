@@ -5,28 +5,23 @@ import android.media.*;
 import android.util.Log;
 import java.io.*;
 import java.util.concurrent.*;
-import java.util.zip.*;
-import org.json.*;
-import org.vosk.Model;
-import org.vosk.Recognizer;
+import com.k2fsa.sherpa.onnx.*;
 
 /** Records one answer at a time and writes down the words on the phone itself. Keeps only the last recording. */
 final class Mic {
-    /** load, on, volume (0-100), partial, work (ms), then exactly one of text, sound (no recogniser) or error. */
+    /** on, volume (0-100), partial, work (ms), then exactly one of text, sound (no recogniser) or error. */
     interface Out{void tell(int token,String type,String data);}
-    private static final String TAG="NemeckijB1",MODEL="vosk-model-small-de-0.15/";
+    private static final String TAG="NemeckijB1";
     private static final int RATE=16000;
     private final Context context;
     private final Out out;
     private final ExecutorService decoder=Executors.newSingleThreadExecutor();
-    private Model model; // used on the decoder thread only
+    private OnlineRecognizer model; // used on the decoder thread only
     private Take current;
     private volatile File last;
-    private final File root,stamp;
 
     Mic(Context context,Out out){
         this.context=context;this.out=out;
-        root=new File(context.getNoBackupFilesDir(),"de015");stamp=new File(root,"complete");
         File[] old=context.getCacheDir().listFiles((d,n)->n.startsWith("take")&&n.endsWith(".wav"));
         if(old!=null)for(File f:old)f.delete();
     }
@@ -39,33 +34,27 @@ final class Mic {
     /** Drops a running recording. One that has already ended is still written down. */
     void forget(){if(current!=null&&!current.stop)current.cancelled=true;current=null;}
     File last(){return last;}
-    void rest(){decoder.execute(()->{if(model!=null)model.close();model=null;});}
+    void rest(){decoder.execute(()->{if(model!=null)model.release();model=null;});}
     void close(){forget();rest();decoder.shutdown();if(last!=null)last.delete();}
 
-    /** Unpacks the model once, that takes several seconds. */
-    private Model open(int token) throws IOException{
-        if(!stamp.exists()){
-            out.tell(token,"load","");
-            try(ZipInputStream zip=new ZipInputStream(new BufferedInputStream(context.getAssets().open("model.zip")))){
-                byte[] buf=new byte[65536];
-                for(ZipEntry e;(e=zip.getNextEntry())!=null;){
-                    if(e.isDirectory()||!e.getName().startsWith(MODEL))continue;
-                    File f=new File(root,e.getName().substring(MODEL.length()));
-                    if(!f.getCanonicalPath().startsWith(root.getCanonicalPath()+File.separator))throw new IOException("path");
-                    f.getParentFile().mkdirs();
-                    try(OutputStream o=new FileOutputStream(f)){for(int n;(n=zip.read(buf))>0;)o.write(buf,0,n);}
-                }
-            }
-            if(!stamp.createNewFile())throw new IOException("stamp");
-        }
-        return new Model(root.getAbsolutePath());
+    /** Opens the German model from the assets, that takes a second or two. */
+    private OnlineRecognizer open(){
+        OnlineTransducerModelConfig net=new OnlineTransducerModelConfig();
+        net.setEncoder("asr/encoder.onnx");net.setDecoder("asr/decoder.onnx");net.setJoiner("asr/joiner.onnx");
+        OnlineModelConfig m=new OnlineModelConfig();
+        m.setTransducer(net);m.setTokens("asr/tokens.txt");m.setNumThreads(2);m.setModelType("zipformer2");
+        // A pause ends a part of the text; a part may be as long as the speaker likes
+        EndpointConfig end=new EndpointConfig();
+        end.setRule3(new EndpointRule(false,0,600));
+        OnlineRecognizerConfig c=new OnlineRecognizerConfig();
+        c.setModelConfig(m);c.setEndpointConfig(end);c.setDecodingMethod("modified_beam_search");
+        return new OnlineRecognizer(context.getAssets(),c);
     }
 
     private final class Take implements Runnable {
         private final int token,pause,seconds;
         private final StringBuilder text=new StringBuilder();
-        private Recognizer rec;
-        private int parts;
+        private OnlineStream rec;
         private String shown="";
         volatile boolean stop,cancelled;
         private volatile boolean word;
@@ -75,32 +64,38 @@ final class Mic {
         private void prepare(){
             if(cancelled)return;
             try{
-                if(model==null)model=open(token);
-                rec=new Recognizer(model,RATE);
+                if(model==null)model=open();
+                rec=model.createStream("");
             }catch(Exception|LinkageError e){Log.w(TAG,"No recogniser",e);rec=null;}
         }
-        private void add(String json) throws JSONException{
-            String s=new JSONObject(json).optString("text").trim();
-            if(!s.isEmpty())text.append(text.length()>0?" ":"").append(s);
+        /** Decodes what has arrived. Returns the text of the part that is still open. */
+        private String decode(){
+            while(model.isReady(rec))model.decode(rec);
+            String part=model.getResult(rec).getText().trim();
+            if(!model.isEndpoint(rec))return part;
+            keep(part);model.reset(rec);
+            return "";
         }
+        private void keep(String part){if(!part.isEmpty())text.append(text.length()>0?" ":"").append(part);}
         private void accept(byte[] pcm,int n){
             if(rec==null||cancelled)return;
+            float[] x=new float[n/2];
+            for(int i=0;i<x.length;i++)x[i]=(short)((pcm[2*i+1]<<8)|(pcm[2*i]&255))/32768f;
             try{
-                boolean end=rec.acceptWaveForm(pcm,n);
-                if(end)add(rec.getResult());
-                if(!end&&++parts%4!=0)return;
-                String now=(text+" "+(end?"":new JSONObject(rec.getPartialResult()).optString("partial"))).trim();
+                rec.acceptWaveform(x,RATE);
+                String now=(text+" "+decode()).trim();
                 if(!now.isEmpty()&&!now.equals(shown)){shown=now;word=true;tell("partial",now);}
-            }catch(JSONException|RuntimeException e){Log.w(TAG,"Recogniser stopped",e);release();}
+            }catch(RuntimeException e){Log.w(TAG,"Recogniser stopped",e);release();}
         }
         private void finish(boolean recorded){
             boolean ready=rec!=null;
-            if(ready&&!cancelled)try{add(rec.getFinalResult());}catch(JSONException|RuntimeException e){ready=false;}
+            // Silence at the end brings out the last word
+            if(ready&&!cancelled)try{rec.acceptWaveform(new float[RATE*4/5],RATE);rec.inputFinished();keep(decode());}catch(RuntimeException e){ready=false;}
             release();
             if(!recorded)tell("error","");
             else tell(ready?"text":"sound",text.toString());
         }
-        private void release(){if(rec!=null){rec.close();rec=null;}}
+        private void release(){if(rec!=null){rec.release();rec=null;}}
 
         @Override public void run(){
             AudioRecord mic=null;
@@ -108,10 +103,8 @@ final class Mic {
             int total=0;
             File file=null;
             try{
-                Future<?> ready=decoder.submit(this::prepare);
-                // Later the first words are recorded while the model is still opening
-                if(!stamp.exists())ready.get();
-                if(cancelled)return;
+                // The first words are recorded while the model is still opening
+                decoder.execute(this::prepare);
                 int min=AudioRecord.getMinBufferSize(RATE,AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT);
                 if(min<0)throw new IOException("format");
                 mic=new AudioRecord(MediaRecorder.AudioSource.VOICE_RECOGNITION,RATE,AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT,Math.max(min*2,2*RATE));
@@ -145,7 +138,7 @@ final class Mic {
                     f.writeBytes("data");f.writeInt(Integer.reverseBytes(total));
                     ok=total>RATE/2;
                 }
-            }catch(IOException|RuntimeException|InterruptedException|ExecutionException e){Log.w(TAG,"No sound",e);}
+            }catch(IOException|RuntimeException e){Log.w(TAG,"No sound",e);}
             finally{if(mic!=null)mic.release();}
             if(ok&&!cancelled){
                 File before=last;last=file;

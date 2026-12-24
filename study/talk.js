@@ -7,13 +7,15 @@ function lines(t){
  const out=(t.path||t.c.map((_,i)=>['c.'+i])).map(([k,q,r])=>{used.add(k);const v=part(k);return {q:q||v[4],r:r||v[5],v}});
  t.a.forEach((v,i)=>{if(!used.has('a.'+i))out.push({q:v[4],r:v[5],v})});
  if(['talk','life'].includes(t.type)&&!t.short&&t.c[4])out.push({v:t.c[4]});
+ // Simple question and answer: [question, Russian, answer, Russian]
+ out.filter(x=>x.q).forEach((x,i)=>{x.e=t.easy?.[i]});
  return out
 }
 const partner=t=>['plan','discuss'].includes(t.type)||t.id.startsWith('meet')?'woman-student':'teacher';
 // A conversation with the phone. In some turns the learner asks and the phone answers.
 const examiner=t=>['photo','self','life'].includes(t.type)&&!t.id.startsWith('meet');
-function dialog(t){
- const rows=lines(t).filter(x=>x.q),n=rows.length;
+function dialog(t,easy){
+ const rows=lines(t).filter(x=>x.q).map(x=>easy?{...x,q:x.e[0],r:x.e[1],v:[x.v[0],x.e[2],x.e[3]],full:x}:x),n=rows.length;
  return rows.map((x,i)=>({...x,ask:['talk','plan'].includes(t.type)?i%3===2:t.type==='discuss'&&i===n-1}))
 }
 
@@ -48,11 +50,11 @@ const manners=t=>t.type==='plan'||t.id==='meet'?'du':'sie';
 const clean=s=>String(s||'').toLowerCase().replace(/ß/g,'ss').replace(/[^a-zäöü]+/g,' ').trim();
 const count=s=>clean(s)?clean(s).split(' ').length:0;
 // Decides what the partner says to an answer. The recogniser gives plain words without punctuation.
-function react(text,lost=0,more=0){
+function react(text,lost=0,more=0,easy=false){
  const s=' '+clean(text)+' ',has=r=>r.test(s);
  if(!s.trim())return lost<2?'lost':'ok';
  if(count(text)<10&&has(/ (wiederholen|nochmal|wie bitte|nicht verstanden|langsamer|was bedeutet|was heisst) | noch (ein)?mal (bitte |sagen )?$|^ noch einmal /))return 'again';
- if(count(text)<4&&!more&&!has(/ (ja|nein) .* /))return 'more';
+ if(count(text)<(easy?2:4)&&!more&&!has(/ (ja|nein) .* /))return 'more';
  if(has(/ (und (du|sie|ihnen|dir|euch)|einverstanden|was (meinst|denkst|hältst) du|was (meinen|denken|halten) sie|passt (das|dir|ihnen|es)|in ordnung|(okay|ok) für dich|oder was) (?:\S+ ){0,4}$/))return 'back';
  if(has(/ (weil|denn|deshalb|deswegen|darum|damit) /))return 'why';
  if(has(/ (zum beispiel|letzte[nrs]? (woche|jahr|monat|winter|sommer)|früher|als ich|vor .{3,12} (jahren|wochen|tagen)) /))return 'story';
@@ -115,6 +117,7 @@ function partnerGerman(){
   if(t.type==='guide'){for(const v of t.c)out.push(v[4]);continue}
   if(examiner(t))continue;
   for(const x of dialog(t)){out.push(x.q);if(x.ask)out.push(x.v[1])}
+  for(const x of dialog(t,true))out.push(x.ask?x.v[1]:x.q)
  }
  return out.filter(Boolean)
 }

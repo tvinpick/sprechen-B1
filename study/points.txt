@@ -1,7 +1,7 @@
 trip|Welcher Tag?:какой день|Womit fahren?:на чём ехать|Wo treffen?:где встретиться|Fahrkarten:билеты
 picnic|Wo?:где|Essen und Getränke:еда и напитки|Bei schlechtem Wetter?:если плохая погода|Wen einladen?:кого пригласить
 move|Wann?:когда|Transport:перевозка|Wer hilft?:кто поможет|Aufgaben:задачи
-gift|Was schenken?:что подарить|Wie teuer?:сколько потратить|Wer sammelt das Geld?:кто собирает деньги|Wann überreichen?:когда вручить
+gift|Was schenken?:что подарить|Wie teuer?:сколько потратить|Wer sammelt das Geld?:кто собирает деньги|Wann geben?:когда вручить
 study|Wann treffen?:когда встречаться|Wo lernen?:где заниматься|Was üben?:что тренировать|Material:материалы
 visit|Wann besuchen?:когда навестить|Was mitbringen?:что принести|Wie helfen?:чем помочь|Wer noch?:кто ещё поможет
 hike|Wann?:когда|Wie hinkommen?:как добраться|Wo schlafen?:где ночевать|Essen und Ausrüstung:еда и снаряжение

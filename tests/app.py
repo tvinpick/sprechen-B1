@@ -12,8 +12,8 @@ if apk.exists():
         assert set(clips)==set(speech) and all(i.compress_type==0 and i.file_size>600 for i in clips.values())
     info=subprocess.run(['local/android-15/aapt2','dump','badging',str(apk)],capture_output=True,text=True,check=True).stdout
     assert re.findall(r"uses-permission: name='([^']+)'",info)==['android.permission.RECORD_AUDIO']
-    with zipfile.ZipFile(apk) as z:assert {'lib/arm64-v8a/libvosk.so','lib/arm64-v8a/libjnidispatch.so','assets/model.zip'}<=set(z.namelist())
-    assert apk.stat().st_size<98e6,'GitHub does not take files over 100 MB'
+    with zipfile.ZipFile(apk) as z:assert {'lib/arm64-v8a/libsherpa-onnx-jni.so','assets/asr/encoder.onnx','assets/asr/tokens.txt'}<=set(z.namelist())
+    assert apk.stat().st_size<140e6
     print('APK',apk.stat().st_size,'recordings',len(clips),'only the microphone, no internet',flush=True)
 else:print('No APK, checking the page only')
 local=Path('local/headless')
@@ -46,25 +46,26 @@ with sync_playwright() as pw:
     views=0
     for w,size in WIDTHS:
         p=start({'scale':size},w,w!=412)
-        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","home();drillNew()","swap({won:true})","swap({i:10})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
+        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('easy')","open_('vocab')","findWord('aus')","home();drillNew(1)","swap({i:5})","swap({won:true})","swap({i:20,won:false})","swap({won:true})","swap({i:view.q.length})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
+        shots+=["open_('wordSet',{g:%d})"%g for g in range(p.evaluate('sets.length'))]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
         shots+=["open_('guide',{k:'%s',i:%d})"%(k,i) for k,n in p.evaluate("themes.filter(t=>t.type==='guide').map(t=>[t.id,t.c.length])") for i in range(n)]
         shots+=["open_('better',{i:%d,pick:%d})"%(i,j) for i in range(p.evaluate('mistakes().length')) for j in (0,1,2)]
         for js in shots:
             p.evaluate(js);bad=p.evaluate(check);assert not bad,(w,js,bad);views+=1
         n=p.evaluate("()=>{const check=%s,bad=[];let n=0;const see=k=>{n++;const x=check();if(x.length)bad.push([k,view.page,view.i,x])};"%check+"""
-          for(const t of ranked){home();openTheme(t.id);see(t.id);open_('whole',{k:t.id});see(t.id);
+          for(const t of ranked){home();openTheme(t.id);see(t.id);open_('whole',{k:t.id});see(t.id);open_('easy',{k:t.id});see(t.id);
            for(const [s] of steps(t)){home();openTheme(t.id);openStep(s);
             if(s==='speech'){for(let i=0;i<5;i++){swap({i});see(t.id)}open_('whole',{k:t.id,speech:1});see(t.id)}
             else if(s==='pair'){
              see(t.id);
              if(!examiner(t)){home();open_('pair',{k:t.id,i:0});for(let i=0;i<=10;i++){swap({i});for(const b of document.querySelectorAll('.tabs>.tabbar>.tab')){b.click();see(t.id)}}}
-             home();solo(t.id);see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}const n=dialog(t).length,answer=i=>({text:clean(dialog(t)[i].v[1]),sec:5});
+             for(const easy of [true,false]){st.easy=easy;home();solo(t.id);see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}const n=dialog(t).length,answer=i=>({text:clean(dialog(t,easy)[i].v[1]),sec:5});
              for(let i=0;i<n;i++){
               swap({i,said:null,reply:'',lost:0,more:0});see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}
               for(const h of [answer(i),{text:'',sec:0},{text:'ja',sec:1},{text:null,sec:3}]){swap({said:null,lost:0,more:0});dialog(t)[i].ask?soloAsked(h):soloSaid(h);see(t.id)}}
-             swap({i:n});see(t.id)}
+             swap({i:n});see(t.id)}}
             else if(s==='build')for(let i=0;i<tasks(t).length;i++){swap({i,won:false,put:[],no:[]});see(t.id);swap({won:true});see(t.id)}
             else for(let i=0;i<lines(t).length;i++){swap({i,show:s==='try'});see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}if(s==='try'){swap({show:false});see(t.id)}}}}
           for(const f of ['goethe','telc','dtz'])for(let j=0;j<12;j++){home();startExam();drawTicket(f);while(ex.i<ex.steps.length){see(f);if(ex.i>=0&&j%2)keep(ex.i,[{text:'heute spreche ich über mein thema weil es interessant ist',sec:20}]);examNext()}see(f);markPoint(1,0);for(const b of document.querySelectorAll('.tab')){b.click();see(f)}}
@@ -124,12 +125,12 @@ with sync_playwright() as pw:
     s=p.locator('.say .s').nth(1);text=s.inner_text();p.locator('.say').nth(1).locator('.art').first.click();c=p.evaluate('calls.at(-1)')
     assert speech[c[0]]==text and c[1] is False and p.locator('.s.on').count()==1 and p.locator('.hint').count()==0
     p.evaluate('spoken(calls.at(-1)[2],true)');assert p.locator('.s.on').count()==0
-    p.locator('.sounds .ear').first.click();total=p.locator('.say .s').count();heard=[]
+    p.locator('.sounds .ear').first.click();total=p.evaluate("[...document.querySelectorAll('.say .s')].filter(x=>!x.closest('.panel')).length");heard=[]
     while p.locator('.s.on').count():
         assert p.locator('.sounds .ear.on').count()==1
         c=p.evaluate('calls.at(-1)');heard.append(speech[c[0]]);assert p.locator('.s.on').inner_text()==heard[-1]
         p.evaluate('spoken(calls.at(-1)[2],true)')
-    assert len(heard)==total>1 and not p.locator('.ear.on').count()
+    assert len(heard)==total>1 and p.locator('.panel .s').count()>1 and not p.locator('.ear.on').count()
     p.locator('.sounds .slow').click();assert p.evaluate('calls.at(-1)[1]') is True
     p.locator('.sounds .slow').click();assert p.evaluate("calls.at(-1)==='hush'") and not p.locator('.s.on').count()
     p.locator('.ear').first.click();old=p.evaluate('calls.at(-1)[2]');p.evaluate('back()')
@@ -160,7 +161,7 @@ with sync_playwright() as pw:
     p.evaluate("home();openTheme('kita');openStep('learn')");assert p.locator('.talk.me .p-ru').is_visible()
     p.click('.talk.me .t-ru');p.click('.talk.me .t-ru');assert p.locator('.talk.me .p-ru').is_visible()
     # 6. Microphone: repeating a sample, a free answer, a talk with the phone, the exam with a review
-    p=start({'auto':False},mic=True);call="calls.filter(c=>c[0]==='listen').at(-1)"
+    p=start({'auto':False,'easy':False},mic=True);call="calls.filter(c=>c[0]==='listen').at(-1)"
     def speak(text,sec=4,kind='text'):
         no=p.evaluate(call+'[1]');p.evaluate(f"heard({no},'on','');heard({no},'volume','40');heard({no},'partial','ich')")
         assert p.locator('[data-state=on]').count()==1 and p.inner_text('.live')=='ich'
@@ -189,12 +190,25 @@ with sync_playwright() as pw:
     p.evaluate(f"heard({no},'work','90000');heard({no},'text','heute spreche ich über den kindergarten vielen dank')");p.click(big)
     assert p.evaluate('points(1)')==[True,False,False,True,False] and p.evaluate('points(2)')==[True,False,False,False,True]
     p.locator('.point').nth(1).click();assert p.evaluate('points(1)[1]') and '5 из 13' in p.inner_text('.score')
-    # Words: a mistake keeps the word in the deck, a right answer moves on
-    p.evaluate("home();drillNew()");w=p.evaluate('view.list');ok="(()=>{const w=wordRules.find(w=>w.de===view.list[view.i]);return wordTask(w).o.findIndex(o=>o.s===w.de)})()"
-    p.locator('.choice button').nth((p.evaluate(ok)+1)%3).click();p.locator('.choice button').nth(p.evaluate(ok)).click();p.click(big)
-    p.locator('.choice button').nth(p.evaluate(ok)).click();p.click(big);assert p.evaluate('([a,b])=>[st.words[a],st.words[b]]',w[:2])==[0,1]
-    same=p.evaluate("wordRules.filter(w=>{const o=wordTask(w).o;return o.length!==3||new Set(o.map(x=>x.r)).size!==3||o.filter(x=>x.s===w.de).length!==1}).map(w=>w.de)");assert not same,same
-    idle=p.evaluate("wordRules.filter(w=>!themes.some(t=>[...t.c,...t.a,...t.slides].some(v=>w.r.test(v[1])))).map(w=>w.de)");print('Words that occur nowhere',idle)
+    # The simple talk: short questions and answers, a short answer is enough
+    p.evaluate("home();solo('zoo')");p.locator('.seg button').first.click();assert p.evaluate('JSON.parse(box).easy===true');p.click(big)
+    assert 'Gehen Sie gern in den Zoo?' in p.inner_text('#root');p.click('.talkbtn');speak('ja mit meiner tochter');assert p.evaluate("view.reply")=='ok'
+    p.click('.t-how') if p.locator('.t-how').count() else None;p.click(big);p.evaluate('soloNext()');assert 'Вы любите фильмы о животных?' in p.inner_text('#root')
+    p.click('.t-how');assert 'Sehen Sie gern Filme über Tiere?' in p.inner_text('.p-how');p.click('.talkbtn');speak('sehen sie gern filme über tiere');assert 'im Zoo ist es schöner' in p.inner_text('#root')
+    # Words: new ones are shown first, a mistake asks the word again and leaves it unknown, the others come back later
+    p.evaluate("home();open_('vocab')");p.fill('.find','umzug');assert p.locator('.entry').count()>=1 and 'переезд' in p.inner_text('#found') and not p.locator('#sets').is_visible();p.fill('.find','')
+    assert p.locator('#sets').is_visible();p.evaluate('drillNew(3)');w=p.evaluate('view.list');assert len(w)==10 and p.evaluate('view.q.map(x=>x[0]).join()')==','.join((['card']*5+['mean']*5)*2+['back']*10)
+    right="choices(wordBy[view.q[view.i][1]],4).findIndex(o=>o.de===view.q[view.i][1])";wrong=False
+    while p.evaluate('view.i<view.q.length'):
+        if p.evaluate("view.q[view.i][0]")!='card':
+            k=p.evaluate(right);assert p.locator('.choice button').count()==4
+            if not wrong:p.locator('.choice button').nth((k+1)%4).click();assert not p.locator(big).count() and p.locator('.choice .wrong').count()==1;wrong=p.evaluate('view.q[view.i][1]')
+            p.locator('.choice button').nth(k).click();assert p.locator('.choice .good').count()==1
+        p.click(big)
+    assert p.evaluate('learned()')==9 and p.evaluate('w=>st.words[w]',wrong)==0 and p.evaluate('w=>st.wait[w]-today()',w[1])==1 and '9 слов' in p.inner_text('#root')
+    p.click(big);assert p.evaluate('view.list')[0]==wrong
+    p.evaluate("for(const k in st.wait)st.wait[k]=today();drillNew(4,1)");assert p.evaluate('view.list.filter(k=>knows(wordBy[k])).length')==6
+    same=p.evaluate("deck.filter(w=>[3,4].some(n=>{const o=choices(w,n);return o.length!==n||new Set(o.map(x=>x.ru)).size!==n||o.filter(x=>x.de===w.de).length!==1})).map(w=>w.de)");assert not same,same[:20]
     bare=p.evaluate("ranked.filter(t=>wordsIn(lines(t).map(x=>x.v[1]).join(' '),14).length<4).map(t=>t.id)");print('Topics with few words',bare)
     p.evaluate("home();open_('pair',{k:'street',i:0})");p.locator('.notes .point').nth(1).click();p.click(big);assert p.locator('.notes .on').count()==1 and p.locator('.notes .point').nth(1).get_attribute('aria-pressed')=='true'
     p.evaluate("home();solo('street')");assert not p.locator('.notes .on').count()

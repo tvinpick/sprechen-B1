@@ -1,0 +1,882 @@
+@lernen
+Lernen Sie jeden Tag Deutsch?|Вы учите немецкий каждый день?|Ja, jeden Abend zehn Minuten.|Да, каждый вечер по десять минут.
+Warum lernen Sie am Abend?|Почему вы учитесь вечером?|Am Abend schlafen die Kinder.|Вечером дети спят.
+Was lernen Sie heute?|Что вы учите сегодня?|Heute lerne ich neue Wörter.|Сегодня учу новые слова.
+Lernen Sie allein?|Вы учитесь один?|Ja, aber sprechen möchte ich mit anderen.|Да, но говорить хочу с другими.
+Mit wem sprechen Sie Deutsch?|С кем вы говорите по-немецки?|Zu Hause spreche ich laut mit mir selbst.|Дома говорю вслух сам с собой.
+Machen Sie einen Kurs?|Вы ходите на курс?|Nein, ich habe im Moment keine Zeit.|Нет, сейчас нет времени.
+Sind zehn Minuten genug?|Десяти минут достаточно?|Für neue Wörter ja.|Для новых слов да.
+@shopping
+Kaufen Sie gern im Internet ein?|Вам нравится покупать в интернете?|Ja, Bücher kaufe ich oft im Internet.|Да, книги часто покупаю в интернете.
+Warum ist das gut?|Чем это хорошо?|Ich kann auch am Abend einkaufen.|Можно покупать и вечером.
+Was haben Sie zuletzt gekauft?|Что вы купили в последний раз?|Ein deutsches Buch.|Немецкую книгу.
+Kaufen Sie auch Schuhe im Internet?|Обувь вы тоже покупаете в интернете?|Nein, Schuhe kaufe ich im Geschäft.|Нет, обувь покупаю в магазине.
+Und wenn Sie es sofort brauchen?|А если нужно срочно?|Dann gehe ich in ein Geschäft.|Тогда иду в магазин.
+Ist das billiger?|Это дешевле?|Manchmal ja, aber nicht immer.|Иногда да, но не всегда.
+Und wenn etwas kaputt ist?|А если вещь сломана?|Dann schicke ich es zurück.|Тогда отправляю обратно.
+@car
+Haben Sie ein Auto?|У вас есть машина?|Nein, ich fahre mit dem Bus.|Нет, я езжу на автобусе.
+Wie geht das ohne Auto?|Как вы обходитесь без машины?|Ich gehe viel zu Fuß.|Много хожу пешком.
+Wie lange brauchen Sie zur Arbeit?|Сколько вы добираетесь до работы?|Nur zehn Minuten.|Всего десять минут.
+Wann brauchen Sie ein Auto?|Когда вам нужна машина?|Am Wochenende, da fahren wenige Busse.|В выходные, автобусов тогда мало.
+Was ist in Ihrer Stadt nicht gut?|Что в вашем городе не так?|Am Abend fahren zu wenige Busse.|Вечером ходит слишком мало автобусов.
+Und bei Regen?|А в дождь?|Dann nehme ich den Bus.|Тогда еду на автобусе.
+Braucht man auf dem Land ein Auto?|В деревне нужна машина?|Ja, dort fährt oft kein Bus.|Да, автобус там часто не ходит.
+@office
+Arbeiten Sie gern zu Hause?|Вам нравится работать дома?|Ja, zwei Tage pro Woche.|Да, два дня в неделю.
+Was ist zu Hause besser?|Чем дома лучше?|Ich muss nicht mit dem Bus fahren.|Не нужно ехать на автобусе.
+Ist Ihr Weg zur Arbeit lang?|До работы вам далеко?|Ja, fast eine Stunde.|Да, почти час.
+Was ist im Büro besser?|Чем лучше в офисе?|Dort helfen mir die Kollegen.|Там мне помогают коллеги.
+Wie sprechen Sie mit den Kollegen?|Как вы общаетесь с коллегами?|Wir telefonieren jeden Morgen.|Мы созваниваемся каждое утро.
+Ist es bei Ihnen zu Hause ruhig?|У вас дома тихо?|Nicht immer, ich habe Kinder.|Не всегда, у меня дети.
+Sind Sie zu Hause nicht allein?|Вам дома не одиноко?|Manchmal schon.|Иногда бывает.
+@sports
+Machen Sie Sport?|Вы занимаетесь спортом?|Ja, ich laufe mit einem Freund.|Да, бегаю с другом.
+Warum laufen Sie zusammen?|Почему вы бегаете вместе?|Zusammen macht es mehr Spaß.|Вместе веселее.
+Wann waren Sie zuletzt laufen?|Когда вы бегали в последний раз?|Am Sonntag, eine halbe Stunde.|В воскресенье, полчаса.
+Laufen Sie auch allein?|А один вы бегаете?|Ja, dann kann ich immer laufen.|Да, тогда можно бегать в любое время.
+Und wenn Ihr Freund keine Zeit hat?|А если у друга нет времени?|Dann laufe ich allein.|Тогда бегу один.
+Kostet das viel?|Это дорого?|Nein, im Park kostet es nichts.|Нет, в парке бесплатно.
+Was ist für Anfänger gut?|Что подходит начинающим?|Am Anfang kurz spazieren gehen.|Для начала короткие прогулки.
+@kids
+Hat Ihr Kind ein Handy?|У вашего ребёнка есть телефон?|Ja, für den Weg zur Schule.|Да, для дороги в школу.
+Wann braucht ein Kind ein Handy?|Когда ребёнку нужен телефон?|Wenn der Bus nicht kommt.|Когда автобус не приходит.
+Hat das schon einmal geholfen?|Это когда-нибудь помогло?|Ja, das Kind konnte den Vater anrufen.|Да, ребёнок смог позвонить отцу.
+Wann muss das Handy weg?|Когда телефон надо убрать?|Beim Essen und in der Nacht.|За едой и ночью.
+Darf man es in der Schule benutzen?|Можно им пользоваться в школе?|Nur, wenn der Lehrer es sagt.|Только если разрешит учитель.
+Ab wann ist ein Handy gut?|С какого возраста телефон уместен?|Ich denke, ab zehn Jahren.|Думаю, с десяти лет.
+Und wenn alle Freunde eins haben?|А если он есть у всех друзей?|Dann sprechen wir zuerst darüber.|Тогда сначала поговорим об этом.
+@living
+Möchten Sie in der Stadt oder auf dem Land wohnen?|Вы хотели бы жить в городе или в деревне?|In einer kleinen Stadt.|В небольшом городе.
+Was ist dort gut?|Что там хорошего?|Es ist ruhig, und alles ist nah.|Тихо, и всё рядом.
+Mögen Sie es ruhig?|Вы любите тишину?|Ja, ich schlafe dann besser.|Да, тогда лучше сплю.
+Was ist in einer großen Stadt besser?|Чем лучше большой город?|Dort gibt es mehr Arbeit.|Там больше работы.
+Möchten Sie einmal umziehen?|Вы хотели бы когда-нибудь переехать?|Ja, wenn die Arbeit gut ist.|Да, если работа хорошая.
+Was fehlt auf dem Land?|Чего не хватает в деревне?|Dort gibt es kein Kino.|Там нет кино.
+Was brauchen Kinder?|Что нужно детям?|Einen Garten und Platz zum Spielen.|Сад и место для игр.
+@food
+Kochen Sie gern?|Вы любите готовить?|Ja, ich koche fast jeden Tag.|Да, готовлю почти каждый день.
+Warum ist das gut?|Чем это хорошо?|Es ist billiger und schmeckt besser.|Дешевле и вкуснее.
+Kochen Sie auch für zwei Tage?|Вы готовите и на два дня?|Ja, am Sonntag koche ich viel Suppe.|Да, в воскресенье варю много супа.
+Bestellen Sie manchmal Pizza?|Вы иногда заказываете пиццу?|Ja, wenn ich müde bin.|Да, когда устаю.
+Ist Kochen billiger?|Готовить дешевле?|Für eine Familie ja.|Для семьи да.
+Was kochen Sie für Gäste?|Что вы готовите для гостей?|Ein Gericht aus meiner Heimat.|Блюдо с моей родины.
+Wer kocht bei Ihnen?|Кто у вас готовит?|Heute ich, morgen meine Frau.|Сегодня я, завтра жена.
+@reisen
+Was machen Sie im Urlaub?|Что вы делаете в отпуске?|Ich fahre gern in eine andere Stadt.|Люблю ездить в другой город.
+Warum gefällt Ihnen das?|Почему вам это нравится?|Ich sehe immer etwas Neues.|Всегда вижу что-то новое.
+Wo waren Sie im letzten Sommer?|Где вы были прошлым летом?|Wir waren in Bamberg.|Мы были в Бамберге.
+Möchten Sie auch ans Meer?|А на море хотите?|Ja, aber das ist teuer.|Да, но это дорого.
+Wie sparen Sie im Urlaub?|Как вы экономите в отпуске?|Wir nehmen Essen mit.|Берём еду с собой.
+Und bei Regen?|А если дождь?|Dann gehen wir ins Museum.|Тогда идём в музей.
+Mit wem fahren Sie?|С кем вы ездите?|Mit meiner Familie.|С семьёй.
+@animals
+Haben Sie ein Tier?|У вас есть животное?|Nein, aber ich mag Katzen.|Нет, но я люблю кошек.
+Was braucht ein Tier?|Что нужно животному?|Zeit und gutes Futter.|Время и хороший корм.
+Haben Sie schon mal ein Tier gefüttert?|Вы когда-нибудь кормили чужое животное?|Ja, die Katze von den Nachbarn.|Да, кошку соседей.
+Möchten Sie einen Hund?|Вы хотели бы собаку?|Nein, ich habe zu wenig Zeit.|Нет, у меня слишком мало времени.
+Können Kinder helfen?|Дети могут помогать?|Ja, sie können das Tier füttern.|Да, они могут кормить животное.
+Wer hilft im Urlaub?|Кто помогает во время отпуска?|Ich frage meine Nachbarn.|Прошу соседей.
+Ist ein Tier teuer?|Животное обходится дорого?|Ja, besonders der Tierarzt.|Да, особенно ветеринар.
+@roots
+Woher kommen Sie?|Откуда вы?|Ich komme aus Kasachstan.|Я из Казахстана.
+War Ihre Kindheit schön?|Детство у вас было хорошее?|Ja, ich war oft bei den Großeltern.|Да, я часто бывал у бабушки с дедушкой.
+Was haben Sie am Sonntag gemacht?|Что вы делали по воскресеньям?|Wir haben zusammen gekocht.|Мы вместе готовили.
+Telefonieren Sie oft?|Вы часто созваниваетесь?|Ja, jede Woche.|Да, каждую неделю.
+Was sprechen Sie zu Hause?|На каком языке вы говорите дома?|Zu Hause sprechen wir Russisch.|Дома мы говорим по-русски.
+In welchem Land sind Sie geboren?|В какой стране вы родились?|In Kasachstan.|В Казахстане.
+Was ist heute anders?|Что сейчас по-другому?|Wir sehen uns nicht so oft.|Мы видимся не так часто.
+Wie war Ihre Stadt?|Каким был ваш город?|Klein und ruhig.|Маленьким и спокойным.
+Wer spricht bei Ihnen Deutsch?|Кто у вас говорит по-немецки?|Ich lerne es, meine Eltern sprechen Russisch.|Я учу, родители говорят по-русски.
+Was machen Sie am Wochenende?|Что вы делаете в выходные?|Wir kochen und gehen spazieren.|Готовим и гуляем.
+@papers
+Woher kommen Ihre Großeltern?|Откуда ваши бабушка и дедушка?|Das weiß ich von meinen Eltern.|Об этом я знаю от родителей.
+Interessiert Sie das Thema?|Вам интересна эта тема?|Ja, sehr. Es ist meine Familie.|Да, очень. Это моя семья.
+Haben Sie Papiere gesucht?|Вы искали документы?|Ja, ich habe an ein Amt geschrieben.|Да, я писал в ведомство.
+Haben Sie eine Antwort?|Вам ответили?|Nein, ich warte noch.|Нет, ещё жду.
+Wann war das?|Когда это было?|Das genaue Jahr weiß ich nicht.|Точного года не знаю.
+Wer hat Ihnen das erzählt?|Кто вам это рассказал?|Meine Mutter.|Мама.
+Wo haben die Großeltern gewohnt?|Где жили бабушка с дедушкой?|In einem Dorf in Kasachstan.|В деревне в Казахстане.
+Welche Papiere haben Sie?|Какие у вас есть документы?|Ich habe eine alte Urkunde.|Есть старое свидетельство.
+@settle
+Warum Deutschland?|Почему Германия?|Meine Familie wohnt dort.|Там живёт моя семья.
+Sehen Sie Ihre Familie oft?|Вы часто видите семью?|Nein, leider zu selten.|Нет, к сожалению, слишком редко.
+Was machen Sie dann zusammen?|Что вы тогда будете делать вместе?|Wir besuchen uns und helfen uns.|Будем ходить в гости и помогать друг другу.
+Was machen Sie vor dem Umzug?|Что вы делаете перед переездом?|Ich lerne jeden Tag Deutsch.|Каждый день учу немецкий.
+Womit lernen Sie?|С помощью чего вы учитесь?|Mit kurzen Texten.|С короткими текстами.
+Was machen Sie zuerst?|Что вы сделаете сначала?|Zuerst suche ich einen Deutschkurs.|Сначала поищу курс немецкого.
+Was ist schwer für Sie?|Что вам трудно?|Am Telefon verstehe ich nicht alles.|По телефону понимаю не всё.
+Was möchten Sie in Deutschland machen?|Что вы хотите делать в Германии?|Ich möchte dort arbeiten und leben.|Хочу там работать и жить.
+Wie fragen Sie nach dem Weg?|Как вы спросите дорогу?|Entschuldigung, wo ist der Bahnhof?|Извините, где вокзал?
+@kita
+Geht Ihr Kind in den Kindergarten?|Ваш ребёнок ходит в детский сад?|Ja, und es geht gern hin.|Да, и ходит с удовольствием.
+Was ist dort gut?|Что там хорошего?|Die Kinder spielen zusammen.|Дети играют вместе.
+Waren Sie auch im Kindergarten?|А вы ходили в детский сад?|Ja, mit vier Jahren.|Да, с четырёх лет.
+Ist das auch für Babys gut?|А для малышей это хорошо?|Nein, Babys brauchen ihre Eltern.|Нет, малышам нужны родители.
+Und wenn das Kind weint?|А если ребёнок плачет?|Dann bleibt es am Anfang nur kurz.|Тогда вначале он остаётся ненадолго.
+Ist es zu Hause nicht besser?|Разве дома не лучше?|Zu Hause fehlen andere Kinder.|Дома нет других детей.
+Was spielen die Kinder gern?|Во что любят играть дети?|Sie spielen gern draußen.|Любят играть на улице.
+@dinner
+Essen Sie abends zusammen?|Вы ужинаете вместе?|Ja, fast jeden Tag.|Да, почти каждый день.
+Warum am Abend?|Почему вечером?|Dann sind alle zu Hause.|Тогда все дома.
+Haben Sie beim Essen das Handy?|За едой вы с телефоном?|Nein, wir sprechen miteinander.|Нет, мы разговариваем.
+Geht das jeden Tag?|Так получается каждый день?|Nein, manchmal arbeite ich lange.|Нет, иногда я долго работаю.
+Haben Familien heute Zeit dafür?|У семей сейчас есть на это время?|Nicht jeden Tag, aber am Wochenende.|Не каждый день, но в выходные да.
+Läuft bei Ihnen der Fernseher?|Телевизор у вас при этом включён?|Nur am Freitag.|Только в пятницу.
+Kochen Sie oder Ihre Frau?|Готовите вы или жена?|Meistens meine Frau, ich wasche ab.|Обычно жена, а я мою посуду.
+@smoke
+Darf man im Restaurant rauchen?|В ресторане можно курить?|Nein, und das finde ich gut.|Нет, и я считаю, это хорошо.
+Was stört Sie?|Что вам мешает?|Der Rauch ist nicht gesund.|Дым вреден.
+Sind Sie schon einmal gegangen?|Вы когда-нибудь из-за этого уходили?|Ja, nach zehn Minuten.|Да, через десять минут.
+Wo sollen die Leute rauchen?|Где людям курить?|Draußen vor der Tür.|На улице за дверью.
+Kommen dann weniger Gäste?|Гостей тогда меньше?|Nein, Familien kommen lieber.|Нет, семьи приходят охотнее.
+Rauchen Sie?|Вы курите?|Nein, ich rauche nicht.|Нет, не курю.
+Ist es schwer aufzuhören?|Бросить трудно?|Ja, Freunde können helfen.|Да, друзья могут помочь.
+@veggie
+Essen Sie Fleisch?|Вы едите мясо?|Ja, aber nicht jeden Tag.|Да, но не каждый день.
+Warum essen Sie wenig Fleisch?|Почему вы едите мало мяса?|Zu viel Fleisch ist nicht gesund.|Слишком много мяса вредно.
+Kochen Sie manchmal ohne Fleisch?|Вы иногда готовите без мяса?|Ja, zum Beispiel Gemüsesuppe.|Да, например овощной суп.
+Ist das gesund?|Это полезно?|Ja, wenn man viel Gemüse isst.|Да, если есть много овощей.
+Was essen Gäste ohne Fleisch?|Что едят гости, которые не едят мяса?|Ich mache Nudeln mit Käse.|Готовлю макароны с сыром.
+Sollen Kinder Fleisch essen?|Детям нужно есть мясо?|Ein bisschen, denke ich.|Немного, я думаю.
+Ist ein Tag ohne Fleisch gut?|День без мяса – это хорошо?|Ja, das finde ich gut.|Да, по-моему, хорошо.
+@mama
+Wohnen Sie bei Ihren Eltern?|Вы живёте с родителями?|Nein, nicht mehr.|Нет, уже нет.
+Warum wohnen junge Leute zu Hause?|Почему молодые живут дома?|Die Wohnungen sind zu teuer.|Квартиры слишком дорогие.
+Wann haben Sie eine Wohnung gehabt?|Когда у вас появилась своя квартира?|Mit zweiundzwanzig Jahren.|В двадцать два года.
+Was ist nicht gut?|Что плохо?|Man lernt nicht alles selbst.|Не учишься делать всё сам.
+Gibt es oft Streit?|Часто ли ссорятся?|Manchmal, zum Beispiel über die Küche.|Иногда, например из-за кухни.
+Sollen die Kinder etwas bezahlen?|Дети должны что-то платить?|Ja, einen kleinen Teil.|Да, небольшую часть.
+Sind die Eltern froh?|Родители рады?|Ja, sie sind nicht allein.|Да, они не одни.
+@nap
+Schlafen Sie am Mittag?|Вы спите днём?|Nein, aber ich finde es gut.|Нет, но считаю, что это хорошо.
+Warum ist das gut?|Чем это хорошо?|Danach ist man nicht so müde.|После этого не так устаёшь.
+Haben Sie das schon gemacht?|Вы уже так делали?|Ja, zehn Minuten im Auto.|Да, десять минут в машине.
+Kann das jeder machen?|Все могут так делать?|Nein, ein Verkäufer kann das nicht.|Нет, продавец не может.
+Wo kann man schlafen?|Где можно поспать?|In einem ruhigen Raum.|В тихой комнате.
+Kostet das die Firma Geld?|Фирме это стоит денег?|Nein, es ist die normale Pause.|Нет, это обычный перерыв.
+Was denken die Kollegen?|Что думают коллеги?|Am Anfang lachen sie.|Сначала смеются.
+@chores
+Wer putzt bei Ihnen?|Кто у вас убирает?|Wir putzen alle zusammen.|Мы убираем все вместе.
+Warum alle?|Почему все?|Für eine Person ist es zu viel.|Для одного человека это слишком много.
+Was machen Sie zu Hause?|Что вы делаете по дому?|Ich koche am Wochenende.|Готовлю в выходные.
+Helfen Ihre Kinder?|Ваши дети помогают?|Ja, aber es dauert länger.|Да, но выходит дольше.
+Bekommen die Kinder Geld dafür?|Дети получают за это деньги?|Nein, nur für extra Arbeit.|Нет, только за дополнительную работу.
+Und wenn einer nicht hilft?|А если кто-то не помогает?|Dann sprechen wir darüber.|Тогда говорим об этом.
+Haben Sie eine Hilfe zum Putzen?|У вас есть помощница по уборке?|Nein, das ist mir zu teuer.|Нет, для меня это дорого.
+@infonet
+Lesen Sie Nachrichten im Internet?|Вы читаете новости в интернете?|Ja, aber ich glaube nicht alles.|Да, но верю не всему.
+Warum glauben Sie nicht alles?|Почему вы верите не всему?|Jeder kann dort schreiben.|Писать там может каждый.
+War schon einmal etwas falsch?|Что-нибудь уже оказывалось неправдой?|Ja, eine Nachricht über den Bus.|Да, новость об автобусе.
+Was ist am Internet gut?|Чем хорош интернет?|Man findet schnell eine Antwort.|Быстро находишь ответ.
+Lesen Sie auch Zeitung?|Газеты вы тоже читаете?|Ja, manchmal am Wochenende.|Да, иногда в выходные.
+Fragen Sie das Internet oder den Arzt?|Вы спрашиваете интернет или врача?|Ich gehe lieber zum Arzt.|Лучше иду к врачу.
+Wer hilft den Kindern?|Кто помогает детям?|Die Eltern und die Lehrer.|Родители и учителя.
+@fastfood
+Essen Sie gern Fast Food?|Вы любите фастфуд?|Ja, aber nur einmal im Monat.|Да, но только раз в месяц.
+Warum so selten?|Почему так редко?|Es ist nicht gesund.|Это вредно.
+Was war das letzte Mal?|Что было в последний раз?|Eine Pizza aus dem Ofen.|Пицца из духовки.
+Warum essen viele Leute das?|Почему многие это едят?|Sie haben wenig Zeit.|У них мало времени.
+Ist Obst teuer?|Фрукты дорогие?|Nein, Äpfel sind billig.|Нет, яблоки дешёвые.
+Soll es mehr kosten?|Это должно стоить дороже?|Nein, Obst soll billiger sein.|Нет, фрукты должны стать дешевле.
+Mögen Ihre Kinder das?|Вашим детям это нравится?|Ja, am Samstag machen wir es selbst.|Да, по субботам готовим это сами.
+@dream
+Welchen Sport möchten Sie lernen?|Какой спорт вы хотите освоить?|Ich möchte klettern.|Хочу заниматься скалолазанием.
+Ist das schwer?|Это трудно?|Ja, man braucht viel Kraft.|Да, нужно много силы.
+Haben Sie schon mal zugesehen?|Вы уже смотрели, как это делают?|Ja, im Sommer in einer Halle.|Да, летом в зале.
+Möchten Sie damit Geld verdienen?|Вы хотели бы этим зарабатывать?|Nein, nur in der Freizeit.|Нет, только в свободное время.
+Mögen Sie gefährlichen Sport?|Вам нравится опасный спорт?|Nein, ich habe zu viel Angst.|Нет, слишком страшно.
+Bekommen Sportler viel Geld?|Спортсмены получают много денег?|Nur ein paar Fußballspieler.|Только некоторые футболисты.
+Wie fängt man an?|Как начать?|Langsam und mit Freunden.|Постепенно и с друзьями.
+@feste
+Feiern Sie gern?|Вы любите праздники?|Ja, am liebsten zu Hause.|Да, больше всего дома.
+Warum zu Hause?|Почему дома?|Es ist gemütlich und nicht teuer.|Уютно и недорого.
+Wie viele Gäste hatten Sie?|Сколько у вас было гостей?|Zwölf Leute waren da.|Было двенадцать человек.
+Wer hilft Ihnen?|Кто вам помогает?|Jeder bringt etwas zu essen mit.|Каждый приносит что-то поесть.
+Kennen Sie ein deutsches Fest?|Вы знаете какой-нибудь немецкий праздник?|Ja, ich mag Weihnachten.|Да, люблю Рождество.
+Schenken Sie viel?|Вы много дарите?|Nein, lieber etwas Kleines.|Нет, лучше что-то небольшое.
+Und wenn Sie arbeiten müssen?|А если вам надо работать?|Dann feiern wir am Wochenende.|Тогда празднуем в выходные.
+@studium
+Haben Sie studiert?|Вы учились в вузе?|Nein, ich habe einen Beruf gelernt.|Нет, я получил профессию.
+Warum ist ein Beruf wichtig?|Почему важна профессия?|Man findet leichter Arbeit.|Легче найти работу.
+Haben Ihre Freunde studiert?|Ваши друзья учились в вузе?|Einige ja, andere nicht.|Одни да, другие нет.
+Was ist gut an Arbeit?|Чем хорошо сразу работать?|Man hat früher eigenes Geld.|Раньше появляются свои деньги.
+Kann man mit vierzig noch lernen?|Можно учиться и в сорок?|Ja, man kann immer lernen.|Да, учиться можно всегда.
+Findet man danach Arbeit?|Работу потом находят?|Mit einem Praktikum ist es leichter.|С практикой легче.
+Soll man dafür bezahlen?|Нужно ли за это платить?|Nein, das soll nichts kosten.|Нет, это должно быть бесплатно.
+@pcschool
+Haben die Schulen Computer?|В школах есть компьютеры?|Ja, aber nicht in jeder Klasse.|Да, но не в каждом классе.
+Wozu braucht man sie?|Для чего они нужны?|Später braucht man sie im Beruf.|Потом они нужны в профессии.
+Arbeitet Ihr Kind am Computer?|Ваш ребёнок работает за компьютером?|Ja, manchmal für die Schule.|Да, иногда для школы.
+Was ist nicht gut?|Что плохо?|Einige Kinder spielen nur.|Некоторые дети только играют.
+Schreiben die Kinder noch mit der Hand?|Дети ещё пишут от руки?|Ja, und das ist wichtig.|Да, и это важно.
+Wer kauft die Computer?|Кто покупает компьютеры?|Die Schule soll sie kaufen.|Покупать их должна школа.
+Brauchen wir noch Lehrer?|Нужны ли ещё учителя?|Natürlich, ein Computer ist kein Lehrer.|Конечно, компьютер не учитель.
+@fremd
+Welche Sprachen sprechen Sie?|На каких языках вы говорите?|Russisch und ein bisschen Deutsch.|По-русски и немного по-немецки.
+Warum lernen Sie eine Sprache?|Зачем вы учите язык?|Ich finde dann leichter Arbeit.|Так легче найти работу.
+Was war schön beim Lernen?|Что было приятного в учёбе?|Ich habe ein deutsches Lied verstanden.|Я понял немецкую песню.
+Haben Sie genug Zeit?|Вам хватает времени?|Nein, ich arbeite viel.|Нет, много работаю.
+Was ist im Deutschen schwer?|Что трудно в немецком?|Die Artikel sind schwer.|Артикли трудные.
+Wann sollen Kinder anfangen?|Когда детям начинать?|In der ersten Klasse.|В первом классе.
+Hilft das Handy?|Телефон помогает?|Ja, im Urlaub hilft es.|Да, в отпуске помогает.
+@clothes
+Kauft Ihr Kind selbst Kleidung?|Ваш ребёнок сам покупает одежду?|Nein, wir gehen zusammen.|Нет, мы ходим вместе.
+Warum darf es wählen?|Почему ему можно выбирать?|Dann trägt es die Sachen gern.|Тогда он носит вещи с удовольствием.
+Gab es schon einmal Streit?|Уже бывали ссоры?|Ja, im Winter wollte sie ein Kleid.|Да, зимой она хотела платье.
+Was entscheiden die Eltern?|Что решают родители?|Den Preis.|Цену.
+Kaufen Sie teure Sachen?|Вы покупаете дорогие вещи?|Nein, das ist mir zu viel Geld.|Нет, для меня это слишком дорого.
+Ist Mode für junge Leute wichtig?|Мода важна для молодых?|Ja, sehr.|Да, очень.
+Ab wann kauft ein Kind allein ein?|Когда ребёнок покупает сам?|Ich denke, mit vierzehn.|Думаю, в четырнадцать.
+@coed
+Waren in Ihrer Klasse Jungen und Mädchen?|В вашем классе были и мальчики, и девочки?|Ja, wir haben zusammen gelernt.|Да, мы учились вместе.
+Warum ist das gut?|Чем это хорошо?|Später arbeitet man auch zusammen.|Потом ведь и работают вместе.
+Wie viele Kinder waren in der Klasse?|Сколько детей было в классе?|Ungefähr zwanzig.|Около двадцати.
+Und beim Sport?|А на физкультуре?|Da sind zwei Gruppen besser.|Там лучше две группы.
+Gibt es viel Streit?|Много ссор?|Ein bisschen, das ist normal.|Немного, это нормально.
+Wer lernt besser?|Кто учится лучше?|Jedes Kind ist anders.|Все дети разные.
+Mögen Sie Schulen nur für Mädchen?|Вам нравятся школы только для девочек?|Nein, ich mag gemischte Klassen.|Нет, мне нравятся смешанные классы.
+@music
+Macht Ihr Kind einen Kurs?|Ваш ребёнок ходит на занятия?|Ja, einmal pro Woche.|Да, раз в неделю.
+Was ist daran gut?|Что в этом хорошего?|Die Kinder haben Spaß.|Детям весело.
+Spielen Sie Musik?|Вы на чём-нибудь играете?|Ja, ein bisschen Gitarre.|Да, немного на гитаре.
+Wie viele Kurse sind gut?|Сколько занятий хорошо?|Zwei sind genug.|Двух достаточно.
+Und wenn das Kind nicht mehr will?|А если ребёнок больше не хочет?|Dann frage ich, warum.|Тогда спрашиваю почему.
+Kosten die Kurse viel?|Занятия дорогие?|Ein Sportverein ist nicht teuer.|Спортивный клуб недорогой.
+Wer wählt den Kurs?|Кто выбирает занятие?|Das Kind darf wählen.|Выбирать можно ребёнку.
+@dating
+Wo lernt man Leute kennen?|Где знакомятся с людьми?|Im Internet oder bei der Arbeit.|В интернете или на работе.
+Warum im Internet?|Почему в интернете?|Man hat sonst wenig Zeit.|Иначе мало времени.
+Kennen Sie so eine Familie?|Вы знаете такую семью?|Ja, meine Cousine und ihr Mann.|Да, двоюродная сестра и её муж.
+Haben Sie Angst davor?|Вы этого боитесь?|Ein bisschen. Man muss vorsichtig sein.|Немного. Нужно быть осторожным.
+Wo trifft man sich zuerst?|Где встретиться в первый раз?|In einem Café.|В кафе.
+Geht Liebe auch weit weg?|Возможна ли любовь на расстоянии?|Ja, aber es ist schwer.|Да, но это трудно.
+Sagen alle die Wahrheit?|Все говорят правду?|Nein, leider nicht.|Нет, к сожалению.
+@trip
+Hast du am Samstag Zeit?|У тебя есть время в субботу?|Ja, am Samstag kann ich.|Да, в субботу могу.
+Fahren wir mit dem Zug?|Поедем на поезде?|Ja, der Zug ist gut.|Да, поезд подходит.
+Wo treffen wir uns?|Где встретимся?|Um neun am Bahnhof.|В девять на вокзале.
+Kaufst du die Karten?|Ты купишь билеты?|Ja, und du kaufst das Essen.|Да, а ты купишь еду.
+Der Zug kommt nicht. Was jetzt?|Поезд не придёт. Что теперь?|Wir nehmen den nächsten Zug.|Поедем на следующем.
+Wann hast du Zeit?|Когда у тебя есть время?|Nächste Woche am Samstag.|На следующей неделе в субботу.
+Wo wartest du?|Где ты ждёшь?|Vor dem Bahnhof.|Перед вокзалом.
+@picnic
+Gehen wir in den Park?|Пойдём в парк?|Ja, der Park ist schön.|Да, парк красивый.
+Was bringst du mit?|Что ты принесёшь?|Ich mache einen Salat.|Я сделаю салат.
+Und wenn es regnet?|А если дождь?|Dann essen wir bei mir.|Тогда поедим у меня.
+Wer schreibt den anderen?|Кто напишет остальным?|Ich schreibe heute Abend.|Я напишу сегодня вечером.
+Kommen alle?|Все придут?|Drei Leute sagen es morgen.|Трое скажут завтра.
+Wohin gehen wir dann?|Куда тогда пойдём?|An den See am Bahnhof.|К озеру у вокзала.
+Was essen die zwei ohne Fleisch?|Что едят двое, кто без мяса?|Für sie gibt es Käse und Brot.|Для них будет сыр и хлеб.
+@move
+Fangen wir um acht an?|Начнём в восемь?|Ja, acht Uhr ist gut.|Да, в восемь хорошо.
+Haben wir ein großes Auto?|У нас есть большая машина?|Mein Kollege hat eins.|Есть у моего коллеги.
+Ist das Sofa schwer?|Диван тяжёлый?|Ja, wir brauchen vier Leute.|Да, нужно четыре человека.
+Was machst du?|Что сделаешь ты?|Ich packe die Bücher ein.|Я упакую книги.
+Haben wir genug Kisten?|У нас хватает коробок?|Nein, ich frage im Supermarkt.|Нет, спрошу в супермаркете.
+Was kostet das Auto?|Сколько стоит машина?|Hundert Euro, das ist teuer.|Сто евро, это дорого.
+Wer hilft uns noch?|Кто ещё нам поможет?|Ich frage die Nachbarn.|Спрошу соседей.
+@gift
+Was mag er?|Что он любит?|Er kocht gern.|Он любит готовить.
+Wie viel Geld geben wir?|Сколько денег даём?|Zehn Euro pro Person.|По десять евро с человека.
+Wer nimmt das Geld?|Кто собирает деньги?|Das mache ich.|Я.
+Wann bekommt er das Geschenk?|Когда он получит подарок?|Am Freitag in der Pause.|В пятницу в перерыв.
+Ist er am Freitag da?|Он будет в пятницу?|Nein, wir warten bis Montag.|Нет, подождём до понедельника.
+Kaufen wir ein Buch?|Купим книгу?|Lieber einen Kochkurs.|Лучше кулинарный курс.
+Haben alle bezahlt?|Все заплатили?|Nein, zwei Leute noch nicht.|Нет, двое ещё нет.
+@study
+Hast du abends Zeit?|У тебя есть время вечером?|Ja, am Mittwoch um sechs.|Да, в среду в шесть.
+Wo lernen wir?|Где будем заниматься?|In der Bibliothek ist es ruhig.|В библиотеке тихо.
+Was üben wir zuerst?|Что тренируем сначала?|Zuerst das Sprechen.|Сначала разговор.
+Was bringst du mit?|Что ты принесёшь?|Ein Buch und ein Heft.|Книгу и тетрадь.
+Hast du heute kurz Zeit?|У тебя есть сегодня немного времени?|Ja, zwanzig Minuten.|Да, двадцать минут.
+Ist noch ein Raum frei?|Есть свободная комната?|Nein, komm bitte zu mir.|Нет, приходи ко мне.
+Soll ich deine Fehler sagen?|Говорить тебе об ошибках?|Ja, aber erst am Ende.|Да, но только в конце.
+@visit
+Wann besuchen wir ihn?|Когда мы его навестим?|Morgen Nachmittag.|Завтра после обеда.
+Was bringen wir mit?|Что принесём?|Obst und ein Buch.|Фрукты и книгу.
+Wie lange bleiben wir?|Сколько мы пробудем?|Nur eine halbe Stunde.|Всего полчаса.
+Wie können wir helfen?|Чем мы можем помочь?|Ich kaufe für ihn ein.|Я схожу для него в магазин.
+Kannst du am Mittwoch?|Ты можешь в среду?|Nein, am Mittwoch arbeite ich.|Нет, в среду я работаю.
+Geht es ihm gut?|Он хорошо себя чувствует?|Nein, er ist sehr müde.|Нет, он очень устал.
+Was braucht er noch?|Что ему ещё нужно?|Vielleicht Hilfe beim Putzen.|Может быть, помощь с уборкой.
+@about
+Wie heißen Sie?|Как вас зовут?|Ich heiße Alexander.|Меня зовут Александр.
+Gefällt Ihnen Ihre Stadt?|Вам нравится ваш город?|Ja, sie ist schön und ruhig.|Да, он красивый и спокойный.
+Wo sprechen Sie Deutsch?|Где вы говорите по-немецки?|Bei der Arbeit und im Geschäft.|На работе и в магазине.
+Verstehen Sie mich am Telefon?|Вы понимаете меня по телефону?|Nicht alles. Sprechen Sie bitte langsam.|Не всё. Говорите, пожалуйста, медленно.
+Was arbeiten Sie?|Кем вы работаете?|Ich arbeite in einem Hotel.|Я работаю в гостинице.
+Was fehlt Ihnen hier?|Чего вам здесь не хватает?|Meine Freunde fehlen mir.|Мне не хватает друзей.
+@about2
+Woher kommen Sie?|Откуда вы?|Ich komme aus Kasachstan.|Я из Казахстана.
+Wann stehen Sie auf?|Когда вы встаёте?|Um sechs Uhr.|В шесть часов.
+Was haben Sie am Sonntag gemacht?|Что вы делали в воскресенье?|Ich war mit der Familie im Park.|Был с семьёй в парке.
+Was machen Sie am Samstag?|Что вы делаете в субботу?|Ich besuche meine Tante.|Еду в гости к тёте.
+Ist der Kurs weit?|До курса далеко?|Nein, zwanzig Minuten mit dem Bus.|Нет, двадцать минут на автобусе.
+Was lesen Sie gern?|Что вы любите читать?|Kurze Geschichten.|Короткие рассказы.
+@meet
+Wie heißt du?|Как тебя зовут?|Ich heiße Alexander. Und du?|Меня зовут Александр. А тебя?
+Wohnst du hier?|Ты живёшь здесь?|Ja, seit zwei Jahren.|Да, уже два года.
+Was machst du gern?|Что ты любишь делать?|Ich gehe gern spazieren.|Люблю гулять.
+Machst du gern Fotos?|Ты любишь фотографировать?|Ja, am liebsten Tiere.|Да, больше всего животных.
+Kennst du die anderen?|Ты знаешь остальных?|Zwei kenne ich aus dem Kurs.|Двоих знаю по курсу.
+Gehen wir morgen spazieren?|Погуляем завтра?|Ja, gern, nach der Arbeit.|Да, с удовольствием, после работы.
+@meet2
+Wo wohnen Sie?|Где вы живёте?|Ich wohne in Bayreuth.|Я живу в Байройте.
+Sprechen Sie Englisch?|Вы говорите по-английски?|Nur ein bisschen.|Совсем немного.
+Brauchen Sie Deutsch für die Arbeit?|Вам нужен немецкий для работы?|Ja, und auch beim Arzt.|Да, и ещё у врача.
+Lernen Sie schon lange Deutsch?|Вы давно учите немецкий?|Seit einem Jahr.|Год.
+Waren Sie schon in Bamberg?|Вы уже были в Бамберге?|Ja, einmal. Es war sehr schön.|Да, один раз. Было очень красиво.
+Wollen wir Du sagen?|Перейдём на «ты»?|Ja, gern. Ich bin Alexander.|Да, с удовольствием. Я Александр.
+@shop
+Wo sind die Leute?|Где эти люди?|Sie sind im Supermarkt.|Они в супермаркете.
+Was machen sie?|Что они делают?|Sie kaufen Gemüse.|Они покупают овощи.
+Wo kaufen Sie ein?|Где вы делаете покупки?|Im Supermarkt, das ist nah.|В супермаркете, это близко.
+Was ist beim Obst wichtig?|Что важно при выборе фруктов?|Es soll frisch sein.|Они должны быть свежими.
+Gehen Sie auf den Markt?|Вы ходите на рынок?|Ja, manchmal am Samstag.|Да, иногда по субботам.
+@boxes
+Was machen die Leute?|Что делают эти люди?|Sie ziehen in eine neue Wohnung.|Они переезжают в новую квартиру.
+Was steht im Zimmer?|Что стоит в комнате?|Dort stehen viele Kisten.|Там много коробок.
+Sind Sie schon umgezogen?|Вы уже переезжали?|Ja, zweimal. Es war viel Arbeit.|Да, дважды. Было много работы.
+Was packen Sie zuerst aus?|Что вы распаковываете сначала?|Zuerst das Bett.|Сначала кровать.
+Was hilft beim Umzug?|Что помогает при переезде?|Gute Freunde.|Хорошие друзья.
+@home
+Was macht die Frau?|Что делает женщина?|Sie arbeitet am Laptop.|Она работает за ноутбуком.
+Arbeitet sie oder lernt sie?|Она работает или учится?|Vielleicht lernt sie Deutsch.|Может быть, учит немецкий.
+Arbeiten Sie gern zu Hause?|Вы любите работать дома?|Ja, aber dort ist es oft laut.|Да, но там часто шумно.
+Was stört Sie zu Hause?|Что вам мешает дома?|Der Fernseher.|Телевизор.
+Was brauchen Sie zum Lernen?|Что вам нужно для учёбы?|Einen Tisch und viel Licht.|Стол и много света.
+@rail
+Wo sind die Leute?|Где эти люди?|Sie sind am Bahnhof.|Они на вокзале.
+Was machen sie jetzt?|Что они сейчас делают?|Sie warten auf den Zug.|Ждут поезд.
+Und wenn der Zug zu spät kommt?|А если поезд опаздывает?|Dann rufe ich zu Hause an.|Тогда звоню домой.
+Wie fragen Sie nach dem Zug?|Как вы спросите о поезде?|Wann fährt der nächste Zug?|Когда идёт следующий поезд?
+Was machen Sie im Zug?|Что вы делаете в поезде?|Ich lese oder schlafe.|Читаю или сплю.
+@cycle
+Was machen die Leute?|Что делают эти люди?|Sie fahren Fahrrad.|Едут на велосипеде.
+Wo fahren sie?|Где они едут?|An einem See mit vielen Bäumen.|У озера, где много деревьев.
+Fahren Sie oft Fahrrad?|Вы часто ездите на велосипеде?|Ja, im Sommer jeden Tag.|Да, летом каждый день.
+Was nehmen Sie mit?|Что вы берёте с собой?|Wasser und eine Jacke.|Воду и куртку.
+Fahren Sie allein?|Вы ездите один?|Nein, lieber mit Freunden.|Нет, лучше с друзьями.
+@out
+Was machen die Leute?|Что делают эти люди?|Sie essen zusammen im Garten.|Едят вместе в саду.
+Ist das ein Geburtstag?|Это день рождения?|Vielleicht. Alle sind froh.|Возможно. Все радостные.
+Feiern Sie Ihren Geburtstag?|Вы отмечаете свой день рождения?|Ja, mit Familie und Freunden.|Да, с семьёй и друзьями.
+Wer macht das Essen?|Кто готовит еду?|Ich koche, die Gäste bringen Kuchen.|Готовлю я, гости приносят пирог.
+Und bei Regen?|А в дождь?|Dann essen wir im Zimmer.|Тогда едим в комнате.
+@course
+Was machen die Leute?|Что делают эти люди?|Sie lernen zusammen.|Они вместе учатся.
+Sind sie Freunde?|Они друзья?|Ich glaube, sie sind im gleichen Kurs.|Думаю, они на одном курсе.
+Lernen Sie gern allein?|Вы любите учиться в одиночку?|Nein, lieber in der Gruppe.|Нет, лучше в группе.
+Was sagen Sie, wenn es schwer ist?|Что вы говорите, когда трудно?|Kannst du mir bitte helfen?|Можешь мне помочь?
+Was machen Sie vor der Prüfung?|Что вы делаете перед экзаменом?|Ich gehe früh ins Bett.|Рано ложусь спать.
+@fruit
+Was kaufen die Leute?|Что покупают эти люди?|Sie kaufen Obst.|Они покупают фрукты.
+Was sagen sie vielleicht?|Что они, возможно, говорят?|Vielleicht: Wie viel kostet das?|Может быть: сколько это стоит?
+Schreiben Sie einen Zettel?|Вы пишете список?|Ja, auf dem Handy.|Да, в телефоне.
+Und wenn das Handy leer ist?|А если телефон разрядился?|Dann kaufe ich nur Brot und Milch.|Тогда куплю только хлеб и молоко.
+Kaufen Sie zu viel?|Вы покупаете слишком много?|Ja, wenn ich Hunger habe.|Да, когда голоден.
+@dnet
+Was sagt Ihre Person?|Что говорит ваш человек?|Sie kauft gern im Internet.|Любит покупать в интернете.
+Sehen Sie die Sachen gern vorher?|Вы любите сначала посмотреть вещь?|Ja, besonders Kleidung.|Да, особенно одежду.
+Ist der Preis für Sie wichtig?|Цена для вас важна?|Ja, sehr. Aber Schuhe probiere ich an.|Да, очень. Но обувь я примеряю.
+Was kaufen Sie im Internet?|Что вы покупаете в интернете?|Bücher und Spielzeug.|Книги и игрушки.
+Haben Sie schon etwas zurückgeschickt?|Вы уже что-то отправляли обратно?|Ja, das war ganz einfach.|Да, это было совсем просто.
+@doffice
+Was sagt Ihre Person?|Что говорит ваш человек?|Sie arbeitet gern zu Hause.|Любит работать дома.
+Fehlen Ihnen die Kollegen?|Вам не хватает коллег?|Ja, zu Hause ist es zu ruhig.|Да, дома слишком тихо.
+Wie oft möchten Sie ins Büro?|Как часто вы хотели бы ездить в офис?|Zweimal pro Woche.|Два раза в неделю.
+Sind Sie gern allein?|Вы любите быть один?|Nicht immer.|Не всегда.
+Und wenn das Internet nicht geht?|А если нет интернета?|Dann fahre ich ins Büro.|Тогда еду в офис.
+@dsports
+Was sagt Ihre Person?|Что говорит ваш человек?|Sie macht Sport in der Gruppe.|Занимается спортом в группе.
+Und Sie, allein oder zusammen?|А вы, один или вместе?|Zusammen macht es mehr Spaß.|Вместе веселее.
+Sind Sie schnell?|Вы быстрый?|Nein, ich brauche oft eine Pause.|Нет, мне часто нужен перерыв.
+Wann machen Sie Sport?|Когда вы занимаетесь спортом?|Morgens nach dem Frühstück.|Утром после завтрака.
+Was ist am Anfang gut?|Что хорошо для начала?|Jeden Tag ein bisschen gehen.|Каждый день немного ходить.
+@dtraffic
+Was sagt Ihre Person?|Что говорит ваш человек?|Sie lebt ohne Auto.|Живёт без машины.
+Brauchen Sie ein Auto?|Вам нужна машина?|In der Stadt nicht.|В городе нет.
+Und auf dem Land?|А в деревне?|Dort fahre ich mit den Nachbarn.|Там езжу с соседями.
+Sparen Sie Geld?|Вы экономите деньги?|Ja, ich bezahle kein Benzin.|Да, не плачу за бензин.
+Wie kaufen Sie große Sachen?|Как вы покупаете большие вещи?|Das Geschäft bringt sie nach Hause.|Магазин привозит их домой.
+@tv
+Sieht Ihr Kind viel fern?|Ваш ребёнок много смотрит телевизор?|Nein, eine Stunde am Tag.|Нет, час в день.
+Was ist nicht gut für Kinder?|Что не подходит детям?|Filme, die Angst machen.|Фильмы, которые пугают.
+Was macht Ihr Kind lieber?|Что ваш ребёнок делает охотнее?|Es spielt gern draußen.|Любит играть на улице.
+Was haben Sie als Kind gesehen?|Что вы смотрели в детстве?|Nur am Sonntag einen Film.|Только фильм по воскресеньям.
+@cash
+Wie bezahlen Sie?|Как вы платите?|Meistens mit dem Handy.|Обычно телефоном.
+Haben Sie immer Geld dabei?|У вас всегда есть с собой деньги?|Ja, zwanzig Euro.|Да, двадцать евро.
+Bekommt Ihr Kind Geld?|Ваш ребёнок получает деньги?|Ja, jede Woche ein bisschen.|Да, каждую неделю понемногу.
+Bezahlen Ihre Eltern mit Karte?|Ваши родители платят картой?|Nein, sie bezahlen lieber bar.|Нет, лучше наличными.
+@used
+Kaufen Sie alte Sachen?|Вы покупаете подержанные вещи?|Ja, Möbel kaufe ich gern alt.|Да, мебель люблю покупать подержанную.
+Wo kaufen Sie sie?|Где вы их покупаете?|Auf dem Flohmarkt.|На блошином рынке.
+Ist Ihr Handy neu?|Ваш телефон новый?|Ja, ich möchte eine Garantie.|Да, мне нужна гарантия.
+Verkaufen Sie etwas?|Вы что-нибудь продаёте?|Ja, das alte Fahrrad.|Да, старый велосипед.
+@social
+Sind Sie oft am Handy?|Вы часто сидите в телефоне?|Ja, ich schreibe mit der Familie.|Да, переписываюсь с семьёй.
+Darf Ihr Kind das auch?|Вашему ребёнку тоже можно?|Nein, erst ab vierzehn.|Нет, только с четырнадцати.
+Zeigen Sie dort Fotos?|Вы показываете там фотографии?|Nur meinen Freunden.|Только друзьям.
+Können Sie ohne Handy leben?|Вы можете жить без телефона?|Im Urlaub ja.|В отпуске да.
+@plastic
+Was machen Sie für die Natur?|Что вы делаете для природы?|Ich nehme eine eigene Tasche mit.|Беру с собой свою сумку.
+Haben Sie zwei Mülleimer?|У вас два мусорных ведра?|Ja, einen für Papier.|Да, одно для бумаги.
+Ist das teuer?|Это дорого?|Nein, man spart sogar Geld.|Нет, даже экономишь.
+Was macht Ihr Kind?|Что делает ваш ребёнок?|Es macht das Licht aus.|Выключает свет.
+@bus
+Fahren Sie mit dem Bus?|Вы ездите на автобусе?|Ja, jeden Tag.|Да, каждый день.
+Ist die Karte teuer?|Билет дорогой?|Ja, sie soll billiger sein.|Да, он должен быть дешевле.
+Wer soll nichts bezahlen?|Кто не должен платить?|Schüler und alte Leute.|Школьники и пожилые люди.
+Was ist im Bus nicht gut?|Что в автобусе плохо?|Die Leute telefonieren laut.|Люди громко говорят по телефону.
+@abroad
+Möchten Sie in einem anderen Land leben?|Вы хотели бы жить в другой стране?|Ja, in Deutschland.|Да, в Германии.
+Wer fehlt Ihnen dann?|Кого вам тогда будет не хватать?|Meine Freunde.|Друзей.
+Was ist schwer?|Что трудно?|Die Sprache ist schwer.|Язык трудный.
+Wo findet man neue Freunde?|Где найти новых друзей?|Im Kurs und bei der Arbeit.|На курсе и на работе.
+@wg
+Haben Sie schon mit Freunden gewohnt?|Вы уже жили с друзьями?|Ja, als Student.|Да, когда был студентом.
+Was ist dort wichtig?|Что там важно?|Alle müssen putzen.|Убирать должны все.
+Wer passt nicht zu Ihnen?|Кто вам не подходит?|Leute, die rauchen.|Люди, которые курят.
+Ist das gut für alte Leute?|Это хорошо для пожилых?|Ja, sie sind dann nicht allein.|Да, тогда они не одни.
+@volunteer
+Helfen Sie manchmal ohne Geld?|Вы иногда помогаете бесплатно?|Ja, ich helfe den Nachbarn.|Да, помогаю соседям.
+Wem möchten Sie helfen?|Кому вы хотели бы помогать?|Kindern beim Sport.|Детям в спорте.
+Sollen Schüler auch helfen?|Школьники тоже должны помогать?|Ja, einmal im Jahr.|Да, раз в год.
+Bekommt man Geld dafür?|За это получают деньги?|Nein, aber es macht Freude.|Нет, но это приносит радость.
+@ebooks
+Lesen Sie gern?|Вы любите читать?|Ja, am Abend im Bett.|Да, вечером в кровати.
+Welches Buch lesen Sie?|Какую книгу вы читаете?|Kurze Geschichten auf Deutsch.|Короткие рассказы на немецком.
+Liest Ihr Kind?|Ваш ребёнок читает?|Ja, aber es sieht lieber Videos.|Да, но больше любит видео.
+Gehen Sie in die Bibliothek?|Вы ходите в библиотеку?|Ja, dort ist es ruhig.|Да, там тихо.
+@sidejob
+Haben Sie als Schüler gearbeitet?|Вы работали, когда были школьником?|Ja, in den Ferien in einem Laden.|Да, на каникулах в магазине.
+Was können Schüler machen?|Что могут делать школьники?|Auf kleine Kinder aufpassen.|Присматривать за маленькими детьми.
+Was macht man mit dem Geld?|Что делать с деньгами?|Man kann sparen.|Можно копить.
+Ist die Schule wichtiger?|Школа важнее?|Ja, die Schule kommt zuerst.|Да, школа на первом месте.
+@online
+Machen Sie einen Kurs am Computer?|Вы учитесь на онлайн-курсе?|Ja, seit drei Monaten.|Да, три месяца.
+Wie lernen Sie zu Hause?|Как вы учитесь дома?|Ich mache die Tür zu.|Закрываю дверь.
+Ist das gut für Kinder?|Это хорошо для детей?|Nein, Kinder brauchen Freunde.|Нет, детям нужны друзья.
+Was fehlt Ihnen?|Чего вам не хватает?|Die Pausen mit den anderen.|Перерывов с остальными.
+@open24
+Kaufen Sie am Abend ein?|Вы ходите за покупками вечером?|Ja, ich arbeite bis acht.|Да, я работаю до восьми.
+Wann gehen Sie in den Supermarkt?|Когда вы ходите в супермаркет?|Am Samstag früh.|В субботу утром.
+Und wenn am Sonntag Milch fehlt?|А если в воскресенье нет молока?|Dann frage ich die Nachbarin.|Тогда спрашиваю соседку.
+Arbeiten Sie manchmal in der Nacht?|Вы иногда работаете ночью?|Nein, das ist mir zu schwer.|Нет, для меня это слишком тяжело.
+@schoolsport
+Mag Ihr Kind Sport?|Ваш ребёнок любит спорт?|Ja, es spielt gern Fußball.|Да, любит играть в футбол.
+Und Sie als Kind?|А вы в детстве?|Ich habe gern Volleyball gespielt.|Я любил играть в волейбол.
+Was können andere Kinder machen?|Что могут делать другие дети?|Sie können tanzen.|Могут танцевать.
+Was machen Sie heute?|Чем вы занимаетесь сейчас?|Ich gehe schwimmen.|Хожу плавать.
+@uniform
+Trägt Ihr Kind eine Uniform?|Ваш ребёнок носит форму?|Nein, in Deutschland nicht.|Нет, в Германии нет.
+Kostet sie viel?|Она дорогая?|Ja, man braucht jedes Jahr eine neue.|Да, каждый год нужна новая.
+Lachen Kinder über Kleidung?|Дети смеются над одеждой?|Manchmal ja, leider.|Иногда да, к сожалению.
+Was tragen Sie bei der Arbeit?|Что вы носите на работе?|Eine Hose und feste Schuhe.|Брюки и прочную обувь.
+@zoo
+Gehen Sie gern in den Zoo?|Вы любите ходить в зоопарк?|Ja, mit meiner Tochter.|Да, с дочкой.
+Welches Tier mögen Sie?|Какое животное вам нравится?|Ich mag Affen.|Мне нравятся обезьяны.
+Sehen Sie gern Filme über Tiere?|Вы любите фильмы о животных?|Ja, aber im Zoo ist es schöner.|Да, но в зоопарке лучше.
+Mögen Sie Tiere im Zirkus?|Вам нравятся животные в цирке?|Nein, das ist nicht gut für sie.|Нет, им это вредно.
+@breakfast
+Frühstücken Sie jeden Tag?|Вы завтракаете каждый день?|Ja, ich esse Brot und trinke Tee.|Да, ем хлеб и пью чай.
+Was essen Sie am Sonntag?|Что вы едите в воскресенье?|Eier und frisches Brot.|Яйца и свежий хлеб.
+Was isst Ihr Kind am Morgen?|Что ваш ребёнок ест утром?|Brot mit Käse und einen Apfel.|Хлеб с сыром и яблоко.
+Und wenn man keinen Hunger hat?|А если нет аппетита?|Dann nimmt man eine Banane mit.|Тогда берут с собой банан.
+@generations
+Wohnen Ihre Eltern bei Ihnen?|Ваши родители живут с вами?|Nein, aber ganz in der Nähe.|Нет, но совсем рядом.
+Hilft die Oma?|Бабушка помогает?|Ja, sie spielt mit den Kindern.|Да, играет с детьми.
+Warum gibt es Streit?|Почему бывают ссоры?|Es ist oft zu laut.|Часто слишком шумно.
+Wer hilft den alten Eltern?|Кто помогает пожилым родителям?|Die Kinder und ein Arzt.|Дети и врач.
+@bikework
+Haben Sie ein Fahrrad?|У вас есть велосипед?|Ja, ich fahre oft damit.|Да, часто на нём езжу.
+Ist das gefährlich?|Это опасно?|Ein bisschen, ich fahre langsam.|Немного, я езжу медленно.
+Gibt es bei Ihnen gute Wege?|У вас есть хорошие дорожки?|Ja, aber nicht überall.|Да, но не везде.
+Fahren Sie auch im Winter?|Зимой вы тоже ездите?|Nein, dann nehme ich den Bus.|Нет, тогда еду на автобусе.
+@cookclass
+Kann Ihr Kind kochen?|Ваш ребёнок умеет готовить?|Ja, es kann Nudeln kochen.|Да, умеет варить макароны.
+Wer hat Ihnen geholfen?|Кто вам помогал?|Meine Mutter.|Мама.
+Ist eine Küche gefährlich?|Кухня опасна?|Nein, wenn der Lehrer hilft.|Нет, если помогает учитель.
+Was kocht man zuerst?|Что готовят сначала?|Eine Suppe oder Nudeln.|Суп или макароны.
+@homework
+Hat Ihr Kind viele Hausaufgaben?|У вашего ребёнка много уроков?|Ja, manchmal zu viele.|Да, иногда слишком много.
+Helfen Sie dabei?|Вы помогаете?|Ja, in Mathematik.|Да, с математикой.
+Wer kann noch helfen?|Кто ещё может помочь?|Ein Lehrer am Nachmittag.|Учитель после обеда.
+Haben Sie als Kind gern gelernt?|Вы в детстве любили учиться?|Nicht immer.|Не всегда.
+@camping
+Schlafen Sie gern im Zelt?|Вы любите спать в палатке?|Ja, im Sommer ist das schön.|Да, летом это здорово.
+Was nehmen Sie mit?|Что вы берёте с собой?|Eine Lampe und warme Socken.|Лампу и тёплые носки.
+Gehen Sie auch ins Hotel?|В гостиницу вы тоже ездите?|Ja, dort ist das Bett besser.|Да, там кровать лучше.
+Und im Winter?|А зимой?|Nein, das ist mir zu kalt.|Нет, для меня это холодно.
+@siblings
+Haben Sie Geschwister?|У вас есть братья или сёстры?|Ja, einen Bruder.|Да, брат.
+Hatten Sie oft Streit?|Вы часто ссорились?|Ja, über Spielzeug.|Да, из-за игрушек.
+Ist ein Kind allein glücklich?|Счастлив ли один ребёнок?|Ja, wenn es Freunde hat.|Да, если у него есть друзья.
+Wie viele Kinder sind schön?|Сколько детей хорошо?|Zwei oder drei.|Двое или трое.
+@fathers
+Waren Sie mit dem Baby zu Hause?|Вы сидели дома с малышом?|Ja, zwei Monate.|Да, два месяца.
+Was sagt Ihr Chef?|Что говорит ваш начальник?|Er findet das gut.|Он считает, что это хорошо.
+Können Väter das auch?|Отцы тоже так могут?|Natürlich, sie lernen es schnell.|Конечно, они быстро учатся.
+Wer war zu Hause, als Sie klein waren?|Кто был дома, когда вы были маленьким?|Meine Oma.|Бабушка.
+@phoneschool
+Hat Ihr Kind das Handy in der Schule?|У вашего ребёнка телефон с собой в школе?|Ja, aber es ist aus.|Да, но он выключен.
+Wie rufen Sie Ihr Kind an?|Как вы звоните ребёнку?|Ich rufe in der Schule an.|Звоню в школу.
+Lernt Ihr Kind mit dem Handy?|Ваш ребёнок учится с телефоном?|Ja, neue Wörter.|Да, новые слова.
+Sind Sie oft am Handy?|Вы часто сидите в телефоне?|Ja, leider zu oft.|Да, к сожалению, слишком часто.
+@moneygift
+Schenken Sie Geld?|Вы дарите деньги?|Ja, mit einer schönen Karte.|Да, с красивой открыткой.
+Was hat Ihnen gefallen?|Что вам понравилось?|Fotos von meinen Freunden.|Фотографии от друзей.
+Sind zehn Euro genug?|Десяти евро достаточно?|Für einen Kollegen ja.|Для коллеги да.
+Was schenken Sie Ihren Eltern?|Что вы дарите родителям?|Wir gehen zusammen essen.|Мы вместе идём в ресторан.
+@sweets
+Isst Ihr Kind viel Schokolade?|Ваш ребёнок ест много шоколада?|Nein, nur am Freitag.|Нет, только по пятницам.
+Was ist besser für Kinder?|Что лучше для детей?|Obst ist besser.|Фрукты лучше.
+Und wenn das Kind weint?|А если ребёнок плачет?|Dann sage ich ruhig Nein.|Тогда спокойно говорю «нет».
+Mögen Sie Süßes?|Вы любите сладкое?|Ja, ich liebe Kuchen.|Да, обожаю пироги.
+@stress
+Haben Sie viel Stress?|У вас много стресса?|Ja, im Moment schon.|Да, сейчас много.
+Was macht Ihnen Stress?|Что вызывает у вас стресс?|Zu viel Arbeit.|Слишком много работы.
+Was hilft Ihnen?|Что вам помогает?|Ich gehe jeden Abend spazieren.|Гуляю каждый вечер.
+Hilft Ihnen Ihr Chef?|Начальник вам помогает?|Ja, ich kann immer fragen.|Да, всегда могу спросить.
+@wedding
+Mögen Sie große Feste?|Вы любите большие праздники?|Nein, lieber kleine.|Нет, лучше маленькие.
+Wer bezahlt das Fest?|Кто платит за праздник?|Die Familie hilft.|Семья помогает.
+Was ist wichtig?|Что важно?|Gute Musik und gutes Essen.|Хорошая музыка и вкусная еда.
+Sind Sie verheiratet?|Вы женаты?|Ja, seit acht Jahren.|Да, восемь лет.
+@ki
+Benutzen Sie solche Programme?|Вы пользуетесь такими программами?|Ja, zum Übersetzen.|Да, для перевода.
+Benutzt Ihr Kind sie auch?|Ваш ребёнок тоже?|Ja, aber nur zum Üben.|Да, но только для тренировки.
+Braucht man Sie noch bei der Arbeit?|Вы ещё нужны на работе?|Ja, ein Computer kann nicht alles.|Да, компьютер умеет не всё.
+Fragen Sie den Computer oder den Arzt?|Вы спросите компьютер или врача?|Lieber den Arzt.|Лучше врача.
+@fly
+Fliegen Sie oft?|Вы часто летаете?|Nein, einmal im Jahr.|Нет, раз в год.
+Ist der Zug teuer?|Поезд дорогой?|Ja, aber früh kaufen hilft.|Да, но помогает покупка заранее.
+Wie fahren Sie zu Ihrer Familie?|Как вы добираетесь к семье?|Ich muss fliegen, es ist weit.|Приходится лететь, это далеко.
+Was machen Sie noch?|Что вы ещё делаете?|Ich fahre viel Fahrrad.|Много езжу на велосипеде.
+@garden
+Haben Sie einen Garten?|У вас есть сад?|Nein, nur einen Balkon.|Нет, только балкон.
+Was wächst bei Ihnen?|Что у вас растёт?|Tomaten und Salat.|Помидоры и салат.
+Wer hilft Ihnen im Urlaub?|Кто помогает вам во время отпуска?|Mein Nachbar.|Сосед.
+Hilft Ihr Kind gern?|Ваш ребёнок помогает охотно?|Ja, es mag die Tomaten.|Да, ему нравятся помидоры.
+@hike
+Hast du im Juni Zeit?|У тебя есть время в июне?|Ja, am ersten Wochenende.|Да, в первые выходные.
+Wo schlafen wir?|Где будем спать?|In einem kleinen Hotel.|В маленькой гостинице.
+Was brauchen wir?|Что нам нужно?|Gute Schuhe und eine Jacke.|Хорошая обувь и куртка.
+Ist jetzt alles klar?|Теперь всё понятно?|Ja, Samstag um sieben.|Да, в субботу в семь.
+Und bei Regen?|А в дождь?|Dann fahren wir eine Woche später.|Тогда поедем на неделю позже.
+Ist der Weg schwer?|Дорога трудная?|Nein, wir machen viele Pausen.|Нет, будем часто отдыхать.
+Ist das teuer?|Это дорого?|Ungefähr sechzig Euro.|Примерно шестьдесят евро.
+@reunion
+Wann treffen wir uns?|Когда встретимся?|Im September.|В сентябре.
+Hast du alle Adressen?|У тебя есть все адреса?|Nein, nur fünf.|Нет, только пять.
+Wo feiern wir?|Где отпразднуем?|Im Restaurant.|В ресторане.
+Was machst du zuerst?|Что ты сделаешь сначала?|Ich rufe in der Schule an.|Позвоню в школу.
+Kommt die Lehrerin auch?|Учительница тоже придёт?|Ja, ich lade sie ein.|Да, я её приглашу.
+Was machen wir an dem Abend?|Что будем делать в тот вечер?|Wir sehen alte Fotos an.|Посмотрим старые фотографии.
+Wo können die Gäste schlafen?|Где гости могут переночевать?|Zwei Leute schlafen bei mir.|Двое переночуют у меня.
+@party
+Feiern wir im Büro?|Празднуем в офисе?|Ja, das kostet nichts.|Да, это бесплатно.
+Um wie viel Uhr?|Во сколько?|Um fünf, nach der Arbeit.|В пять, после работы.
+Wer macht den Kuchen?|Кто сделает пирог?|Ich mache einen Kuchen.|Я сделаю пирог.
+Was schenken wir?|Что подарим?|Ein Buch und eine Karte.|Книгу и открытку.
+Weiß sie es schon?|Она уже знает?|Nein, sag ihr bitte nichts.|Нет, не говори ей, пожалуйста.
+Was darf Marta nicht essen?|Что нельзя есть Марте?|Sie darf keine Nüsse essen.|Ей нельзя орехи.
+Wer hilft beim Aufräumen?|Кто поможет убирать?|Wir machen das zusammen.|Сделаем это вместе.
+@baby
+Wann gehen wir hin?|Когда пойдём?|Am Samstag um drei.|В субботу в три.
+Was braucht das Baby?|Что нужно малышу?|Ein kleines Spielzeug.|Маленькая игрушка.
+Können wir für sie kochen?|Мы можем для неё приготовить?|Ja, wir bringen eine Suppe mit.|Да, принесём суп.
+Bleiben wir lange?|Мы останемся надолго?|Nein, nur eine Stunde.|Нет, только на час.
+Bist du krank?|Ты болеешь?|Ja, dann komme ich später.|Да, тогда приду позже.
+Was bekommt der große Bruder?|Что получит старший брат?|Ein kleines Auto.|Маленькую машинку.
+Sind dreißig Euro gut?|Тридцать евро подойдёт?|Ja, das ist in Ordnung.|Да, нормально.
+@museum
+Was möchtest du sehen?|Что ты хочешь посмотреть?|Ich mag alte Autos.|Мне нравятся старые машины.
+Magst du Bilder?|Ты любишь картины?|Ja, dann gehen wir zuerst dorthin.|Да, тогда сначала пойдём туда.
+Fahren wir mit dem Bus?|Поедем на автобусе?|Ja, ich kaufe die Karten.|Да, я куплю билеты.
+Wann treffen wir uns?|Когда встретимся?|Um halb sieben.|В полседьмого.
+Kommen die Kinder mit?|Дети пойдут с нами?|Ja, bis neun Uhr.|Да, до девяти.
+Und wenn viele Leute da sind?|А если будет много людей?|Dann gehen wir ins kleine Museum.|Тогда пойдём в маленький музей.
+Wer kommt noch mit?|Кто ещё пойдёт?|Ich frage Paul.|Спрошу Пауля.
+@flea
+Was hast du zu Hause?|Что у тебя есть дома?|Viele Bücher und Spielzeug.|Много книг и игрушек.
+Was kostet ein Buch?|Сколько стоит книга?|Ein Euro.|Один евро.
+Hast du ein Auto?|У тебя есть машина?|Nein, ich frage meinen Nachbarn.|Нет, спрошу соседа.
+Was machst du?|Что делаешь ты?|Ich schreibe die Preise.|Я пишу цены.
+Wohin mit dem Rest?|Куда деть остальное?|Den Rest schenken wir weiter.|Остальное отдадим.
+Wer bekommt das Geld?|Кто получит деньги?|Jeder für seine Sachen.|Каждый за свои вещи.
+Fragen wir noch jemanden?|Спросим ещё кого-нибудь?|Ja, vielleicht hilft Lena.|Да, может быть, поможет Лена.
+@cat
+Wann kannst du kommen?|Когда ты можешь приходить?|Am Wochenende.|В выходные.
+Wo ist der Schlüssel?|Где ключ?|Bei der Nachbarin.|У соседки.
+Was müssen wir machen?|Что нам нужно делать?|Die Katze braucht Futter.|Кошке нужен корм.
+Und wenn sie krank ist?|А если она заболеет?|Dann rufen wir den Tierarzt an.|Тогда позвоним ветеринару.
+Kannst du am Donnerstag?|Ты можешь в четверг?|Nein, da arbeite ich lange.|Нет, в этот день я долго работаю.
+Magst du Katzen?|Ты любишь кошек?|Ja, aber sie machen mich krank.|Да, но мне от них плохо.
+Kaufen wir etwas für sie?|Купим что-нибудь для неё?|Ja, Brot und Milch.|Да, хлеб и молоко.
+@flood
+Wo schläft er heute?|Где он сегодня ночует?|Er kann bei mir schlafen.|Он может поспать у меня.
+Wer kann am Samstag helfen?|Кто может помочь в субботу?|Ich und drei Freunde.|Я и трое друзей.
+Was ist kaputt?|Что сломано?|Das Bett und der Tisch.|Кровать и стол.
+Wen muss er anrufen?|Кому ему нужно позвонить?|Seine Versicherung.|В свою страховую.
+Braucht er Geld?|Ему нужны деньги?|Ja, jeder gibt zehn Euro.|Да, каждый даст десять евро.
+Wann kannst du kommen?|Когда ты можешь прийти?|Am Freitag nach der Arbeit.|В пятницу после работы.
+Wie geht es ihm?|Как он?|Nicht gut. Wir besuchen ihn heute.|Плохо. Мы навестим его сегодня.
+@movie
+Kannst du am Samstag?|Ты можешь в субботу?|Ja, am Samstag habe ich frei.|Да, в субботу я свободен.
+Welchen Film sehen wir?|Какой фильм посмотрим?|Etwas Lustiges.|Что-нибудь смешное.
+Was essen wir?|Что будем есть?|Ich mache Pizza.|Я сделаю пиццу.
+Wann soll ich kommen?|Когда мне прийти?|Um sieben.|В семь.
+Wer kommt noch?|Кто ещё придёт?|Vielleicht zwei Freunde.|Может быть, двое друзей.
+Auf Deutsch oder Russisch?|На немецком или на русском?|Auf Deutsch, wir müssen üben.|На немецком, нам надо тренироваться.
+Und ohne Internet?|А без интернета?|Dann spielen wir Karten.|Тогда поиграем в карты.
+@fit
+Gehen wir schwimmen?|Пойдём плавать?|Ja, das ist gut für den Rücken.|Да, это полезно для спины.
+Wann hast du Zeit?|Когда у тебя есть время?|Am Dienstag und Donnerstag.|Во вторник и четверг.
+Was kostet das?|Сколько это стоит?|Fünf Euro, glaube ich.|Пять евро, кажется.
+Wann treffen wir uns?|Когда встретимся?|Am Dienstag um sechs.|Во вторник в шесть.
+Bist du abends müde?|Ты вечером устаёшь?|Ja, aber zu zweit geht es.|Да, но вдвоём получится.
+Tut dir etwas weh?|У тебя что-то болит?|Ja, mein Knie.|Да, колено.
+Was machen wir im August?|Что делаем в августе?|Dann laufen wir im Park.|Тогда бегаем в парке.
+@advice
+Was kann er gut?|Что он хорошо умеет?|Er repariert gern Fahrräder.|Он любит чинить велосипеды.
+Wen kann er fragen?|Кого он может спросить?|Das Arbeitsamt.|Службу занятости.
+Hat er alle Papiere?|У него есть все документы?|Nein, wir helfen ihm.|Нет, мы ему поможем.
+Wann sprechen wir mit ihm?|Когда мы с ним поговорим?|Am Sonntag bei mir.|В воскресенье у меня.
+Spricht er gut Deutsch?|Он хорошо говорит по-немецки?|Noch nicht, er braucht einen Kurs.|Ещё нет, ему нужен курс.
+Kann er es zuerst probieren?|Может ли он сначала попробовать?|Ja, zwei Wochen Praktikum.|Да, две недели практики.
+Wie alt ist er?|Сколько ему лет?|Fünfunddreißig. Das ist kein Problem.|Тридцать пять. Это не проблема.
+@farewell
+Wann feiern wir?|Когда празднуем?|Am letzten Tag nach dem Kurs.|В последний день после курса.
+Wo feiern wir?|Где празднуем?|Hier im Kurs, das ist billig.|Здесь, на курсе, это дёшево.
+Was mag die Lehrerin?|Что любит учительница?|Sie mag Bücher und Blumen.|Она любит книги и цветы.
+Was machst du?|Что делаешь ты?|Ich kaufe das Geschenk.|Я куплю подарок.
+Weiß sie es schon?|Она уже знает?|Nein, wir sagen nichts.|Нет, мы ничего не говорим.
+Was bezahlt jeder?|Сколько платит каждый?|Fünf Euro.|Пять евро.
+Singst du gern?|Ты любишь петь?|Ja, aber nicht allein.|Да, но не один.
+@street
+Hast du im Juli Zeit?|У тебя есть время в июле?|Ja, an einem Samstag.|Да, в какую-нибудь субботу.
+Wer bringt das Essen mit?|Кто принесёт еду?|Jede Familie bringt etwas mit.|Каждая семья что-то принесёт.
+Was spielen die Kinder?|Во что поиграют дети?|Sie spielen Fußball.|Сыграют в футбол.
+Wie laden wir die Leute ein?|Как мы пригласим людей?|Ich schreibe einen Zettel.|Я напишу объявление.
+Wie lange spielt die Musik?|До скольки будет музыка?|Bis zehn Uhr.|До десяти.
+Müssen wir die Stadt fragen?|Нужно спрашивать у города?|Ja, ich rufe morgen an.|Да, завтра позвоню.
+Und bei Regen?|А в дождь?|Dann feiern wir in der Garage.|Тогда празднуем в гараже.
+@bikes
+Wohin fahren wir?|Куда поедем?|An einen Fluss.|К реке.
+Wie weit fahren wir?|Как далеко поедем?|Fünfzig Kilometer am Tag.|Пятьдесят километров в день.
+Hast du ein Zelt?|У тебя есть палатка?|Ja, ein großes.|Да, большая.
+Wann geht es los?|Когда выезжаем?|Am Freitag um neun.|В пятницу в девять.
+Und wenn das Fahrrad kaputt ist?|А если велосипед сломается?|Ich kann es reparieren.|Я смогу починить.
+Was nehmen wir mit?|Что возьмём?|Nur eine kleine Tasche.|Только маленькую сумку.
+Kommt deine Schwester mit?|Твоя сестра поедет?|Ja, sie mietet ein Fahrrad.|Да, она возьмёт велосипед напрокат.
+@laptop
+Was macht sie am Laptop?|Что она делает на ноутбуке?|Sie schreibt Texte.|Пишет тексты.
+Was darf er kosten?|Сколько он может стоить?|Fünfhundert Euro.|Пятьсот евро.
+Wo kaufen wir ihn?|Где мы его купим?|Im Geschäft, dort kann man fragen.|В магазине, там можно спросить.
+Wann gehen wir?|Когда пойдём?|Am Samstag um elf.|В субботу в одиннадцать.
+Hat sie viele Fotos?|У неё много фотографий?|Ja, wir kopieren sie.|Да, мы их скопируем.
+Wann braucht sie ihn?|Когда он ей нужен?|Schon am Montag.|Уже в понедельник.
+Kannst du ihr helfen?|Ты можешь ей помочь?|Ja, nächste Woche.|Да, на следующей неделе.
+@kidsday
+Gibt es dort ein Zimmer für Kinder?|Там есть комната для детей?|Ja, neben dem großen Raum.|Да, рядом с залом.
+Was spielen wir mit ihnen?|Во что мы с ними играем?|Wir malen und sehen einen Film.|Рисуем и смотрим фильм.
+Was essen die Kinder?|Что едят дети?|Nudeln, das mögen alle.|Макароны, их любят все.
+Wann bist du dran?|Когда твоя очередь?|Ich komme um acht.|Приду в восемь.
+Wo schlafen die Kinder?|Где дети спят?|Wir haben zwei kleine Betten.|У нас две маленькие кровати.
+Und wenn ein Kind weint?|А если ребёнок плачет?|Dann holen wir die Mutter.|Тогда позовём маму.
+Wer hilft uns noch?|Кто ещё нам поможет?|Meine Schwester.|Моя сестра.
+@grandma
+Fährt sie gern Zug?|Она любит ездить на поезде?|Ja, der Zug ist bequem.|Да, поезд удобный.
+Wer fährt mit ihr?|Кто поедет с ней?|Ich fahre mit ihr.|Я поеду с ней.
+Hat sie ihre Tabletten?|Таблетки у неё с собой?|Ja, sie sind in der Tasche.|Да, они в сумке.
+Wann fährt sie ab?|Когда она уезжает?|Am Freitag um zehn.|В пятницу в десять.
+Hat sie genug Zeit am Bahnhof?|Ей хватит времени на вокзале?|Nein, wir nehmen einen anderen Zug.|Нет, поедем другим поездом.
+Was macht sie bei Regen?|Что она делает в дождь?|Sie liest ein Buch.|Читает книгу.
+Ruft sie uns an?|Она нам позвонит?|Ja, jeden Abend.|Да, каждый вечер.
+@vienna
+Hast du im Mai Zeit?|У тебя есть время в мае?|Ja, am ersten Mai.|Да, первого мая.
+Wie fahren wir?|Как поедем?|Mit dem Zug in der Nacht.|Ночным поездом.
+Hat er ein Bett für uns?|У него есть для нас кровать?|Nein, wir nehmen ein Hotel.|Нет, возьмём гостиницу.
+Weiß er es schon?|Он уже знает?|Ich rufe ihn heute an.|Я позвоню ему сегодня.
+Was sehen wir in Wien an?|Что посмотрим в Вене?|Ein Schloss und die Altstadt.|Замок и старый город.
+Was schenken wir ihm?|Что ему подарим?|Etwas zu essen von zu Hause.|Что-нибудь вкусное из дома.
+Ist er am Freitag zu Hause?|Он дома в пятницу?|Nein, er arbeitet bis fünf.|Нет, работает до пяти.
+@classroom
+Was fehlt im Raum?|Чего не хватает в комнате?|Pflanzen und Bilder.|Растений и картин.
+Welche Farbe nehmen wir?|Какой цвет возьмём?|Gelb ist schön.|Жёлтый красивый.
+Was kostet die Farbe?|Сколько стоит краска?|Ich frage im Geschäft.|Я спрошу в магазине.
+Wann hast du Zeit?|Когда у тебя есть время?|Am Samstag um zehn.|В субботу в десять.
+Wer kommt noch?|Кто ещё придёт?|Drei Leute aus dem Kurs.|Три человека с курса.
+Wer gibt den Pflanzen Wasser?|Кто поливает растения?|Jede Woche ein anderer.|Каждую неделю кто-то другой.
+Ist bis Montag alles fertig?|Всё будет готово к понедельнику?|Ja, bestimmt.|Да, наверняка.
+@pharmacy
+Wo sind die Leute?|Где эти люди?|Sie sind in einer Apotheke.|Они в аптеке.
+Sind Sie oft krank?|Вы часто болеете?|Nein, nur im Winter.|Нет, только зимой.
+Was hilft Ihnen dann?|Что вам тогда помогает?|Tee und viel Schlaf.|Чай и долгий сон.
+Gibt es bei Ihnen viele Apotheken?|У вас много аптек?|Ja, in der Stadt schon.|Да, в городе много.
+Was machen Sie für die Gesundheit?|Что вы делаете для здоровья?|Ich gehe viel zu Fuß.|Много хожу пешком.
+@sick
+Was hat der Junge?|Что с мальчиком?|Er ist krank und liegt im Bett.|Он болеет и лежит в кровати.
+Wer bleibt bei Ihnen zu Hause?|Кто у вас остаётся дома?|Meine Frau oder ich.|Жена или я.
+Was machen Sie für Ihr Kind?|Что вы делаете для ребёнка?|Ich lese ihm etwas vor.|Читаю ему вслух.
+Was hat Ihre Mutter gemacht?|Что делала ваша мама?|Sie hat mir Tee gekocht.|Она заваривала мне чай.
+Wann gehen Sie zum Arzt?|Когда вы идёте к врачу?|Wenn das Fieber hoch ist.|Когда температура высокая.
+@road
+Was macht das Kind?|Что делает ребёнок?|Es wartet an der Straße.|Ждёт у дороги.
+Geht Ihr Kind allein zur Schule?|Ваш ребёнок ходит в школу один?|Ja, der Weg ist kurz.|Да, дорога короткая.
+Wer hat Ihnen den Weg gezeigt?|Кто показал вам дорогу?|Meine Mutter.|Мама.
+Fahren Sie langsam?|Вы ездите медленно?|Ja, vor der Schule immer.|Да, возле школы всегда.
+Was hilft den Kindern?|Что помогает детям?|Eine Ampel hilft.|Помогает светофор.
+@atm
+Was macht die Frau?|Что делает женщина?|Sie holt Geld von der Bank.|Она снимает деньги в банке.
+Haben Sie Ihre Karte schon einmal verloren?|Вы уже теряли карту?|Ja, ich habe die Bank angerufen.|Да, я позвонил в банк.
+Wie oft holen Sie Geld?|Как часто вы снимаете деньги?|Nur einmal im Monat.|Только раз в месяц.
+Bezahlen Sie mit Karte?|Вы платите картой?|Ja, das geht schnell.|Да, это быстро.
+Sparen Sie Geld?|Вы копите деньги?|Ja, für eine neue Wohnung.|Да, на новую квартиру.
+@family
+Was macht die Familie?|Что делает семья?|Sie kocht zusammen.|Готовит вместе.
+Was essen Sie gern?|Что вы любите есть?|Reis mit Fleisch.|Рис с мясом.
+Kochen Sie zusammen?|Вы готовите вместе?|Ja, jeden Sonntag.|Да, каждое воскресенье.
+Wer kocht bei Ihnen am besten?|Кто у вас готовит лучше всех?|Meine Oma.|Бабушка.
+Kocht Ihr Kind gern?|Ваш ребёнок любит готовить?|Ja, es macht den Salat.|Да, делает салат.
+@office_party
+Was feiern die Leute?|Что отмечают эти люди?|Eine Kollegin hat Geburtstag.|У коллеги день рождения.
+Feiern Sie bei der Arbeit?|Вы празднуете на работе?|Ja, kurz in der Pause.|Да, недолго в перерыв.
+Was bringen Sie mit?|Что вы приносите?|Ich bringe einen Kuchen mit.|Приношу пирог.
+Schenken Sie den Kollegen etwas?|Вы дарите что-то коллегам?|Ja, oft ein Buch.|Да, часто книгу.
+Sind Ihre Kollegen nett?|Ваши коллеги приятные?|Ja, sehr nett.|Да, очень приятные.
+@market
+Was kauft die Frau?|Что покупает женщина?|Sie kauft Gemüse.|Она покупает овощи.
+Ist es im Supermarkt billiger?|В супермаркете дешевле?|Ja, aber hier ist alles frisch.|Да, но здесь всё свежее.
+Gehen Sie oft auf den Markt?|Вы часто ходите на рынок?|Ja, jeden Samstag.|Да, каждую субботу.
+Ist der Markt bei Ihnen groß?|Рынок у вас большой?|Ja, groß und laut.|Да, большой и шумный.
+Wie bezahlen Sie dort?|Как вы там платите?|Ich nehme Geld mit.|Беру с собой деньги.
+@doctor
+Wo ist der Mann?|Где мужчина?|Er ist beim Arzt.|Он у врача.
+Bekommen Sie schnell einen Termin?|Вы быстро получаете приём?|Ja, nach zwei Tagen.|Да, через два дня.
+Was hat Ihnen einmal wehgetan?|Что у вас когда-то болело?|Mein Rücken.|Спина.
+Ist Ihr Arzt gut?|У вас хороший врач?|Ja, er erklärt alles.|Да, он всё объясняет.
+Was machen Sie jeden Tag?|Что вы делаете каждый день?|Ich mache morgens Sport.|Утром делаю зарядку.
+@playground
+Was machen die Kinder?|Что делают дети?|Sie spielen mit einem Ball.|Играют с мячом.
+Was haben Sie als Kind gespielt?|Во что вы играли в детстве?|Fußball mit den Nachbarn.|В футбол с соседями.
+Gehen Sie mit Ihrem Kind hin?|Вы ходите туда с ребёнком?|Ja, fast jeden Tag.|Да, почти каждый день.
+Spielt Ihr Kind gern draußen?|Ваш ребёнок любит играть на улице?|Ja, besonders im Sommer.|Да, особенно летом.
+Gibt es bei Ihnen einen Spielplatz?|У вас есть детская площадка?|Ja, direkt vor dem Haus.|Да, прямо перед домом.
+@restaurant
+Wo sind die Leute?|Где эти люди?|Sie sind im Restaurant.|Они в ресторане.
+Gehen Sie oft essen?|Вы часто ходите в ресторан?|Nein, es ist teuer.|Нет, это дорого.
+Wann gehen Sie essen?|Когда вы ходите в ресторан?|Wenn wir etwas feiern.|Когда что-то празднуем.
+Geben Sie extra Geld?|Вы даёте чаевые?|Ja, ein oder zwei Euro.|Да, один-два евро.
+Und wenn es nicht schmeckt?|А если невкусно?|Dann sage ich es freundlich.|Тогда вежливо скажу об этом.
+@busstop
+Was machen die Leute?|Что делают эти люди?|Sie warten auf den Bus.|Ждут автобус.
+Was machen Sie beim Warten?|Что вы делаете, пока ждёте?|Ich lerne neue Wörter.|Учу новые слова.
+Kommt der Bus immer pünktlich?|Автобус всегда приходит вовремя?|Nein, im Winter oft zu spät.|Нет, зимой часто опаздывает.
+Fahren Sie lieber Auto?|Вы больше любите ездить на машине?|Nein, der Bus ist billiger.|Нет, автобус дешевле.
+Gibt es bei Ihnen viele Autos?|У вас много машин?|Ja, in der Stadt sehr viele.|Да, в городе очень много.
+@meeting
+Was machen die Leute?|Что делают эти люди?|Sie arbeiten zusammen.|Работают вместе.
+Arbeiten Sie gern mit anderen?|Вы любите работать с другими?|Ja, wir helfen uns.|Да, мы помогаем друг другу.
+Sprechen Sie dort oft?|Вы часто там выступаете?|Am Anfang nicht, jetzt schon.|Сначала нет, теперь да.
+Wie lange dauert das?|Сколько это длится?|Nur eine halbe Stunde.|Всего полчаса.
+Ist Ihr Chef nett?|Ваш начальник приятный?|Ja, ich kann ihn alles fragen.|Да, его можно спросить обо всём.
+@lesson
+Was sehen Sie im Zimmer?|Что вы видите в комнате?|Einen Lehrer und zwei Schüler.|Учителя и двух учеников.
+Wie war Ihr Lehrer?|Каким был ваш учитель?|Er war lustig und nett.|Он был весёлым и приятным.
+Was haben Sie gern gelernt?|Что вы любили учить?|Geschichte und Sport.|Историю и физкультуру.
+Wie viele Kinder waren in der Klasse?|Сколько детей было в классе?|Dreißig Kinder.|Тридцать детей.
+Wann lernen Sie heute?|Когда вы учитесь сейчас?|Jeden Tag zehn Minuten.|Каждый день по десять минут.
+@cleaning
+Was macht die Familie?|Что делает семья?|Alle putzen zusammen.|Все вместе убирают.
+Was machen Sie nicht gern?|Что вы не любите делать?|Ich putze nicht gern das Bad.|Не люблю мыть ванную.
+Wann putzen Sie?|Когда вы убираете?|Am Samstag mit Musik.|В субботу под музыку.
+Hilft Ihr Kind?|Ваш ребёнок помогает?|Ja, es räumt das Zimmer auf.|Да, убирает комнату.
+Hilft Ihr Mann oder Ihre Frau?|Муж или жена помогает?|Ja, wir teilen die Arbeit.|Да, мы делим работу.
+@pkita
+Was sagt Olga?|Что говорит Ольга?|Sie findet den Kindergarten gut.|Она считает, что детский сад – это хорошо.
+Bleiben Sie zu Hause oder arbeiten Sie?|Вы сидите дома или работаете?|Ich arbeite.|Я работаю.
+Ist Ihr Kind oft krank?|Ваш ребёнок часто болеет?|Nur im Winter.|Только зимой.
+Hilft bei Ihnen die Oma?|Бабушка у вас помогает?|Ja, sehr oft.|Да, очень часто.
+Was sagen wir zusammen?|Что мы скажем вместе?|Mit drei Jahren ist es gut.|С трёх лет это хорошо.
+@pdinner
+Was macht Murat?|Что делает Мурат?|Er isst mit der Familie.|Он ест с семьёй.
+Essen Sie oft allein?|Вы часто едите один?|Nur am Mittag.|Только в обед.
+Ist das für Sie wichtig?|Для вас это важно?|Ja, wir sprechen dann.|Да, мы тогда разговариваем.
+Was essen Sie am Sonntag?|Что вы едите в воскресенье?|Reis mit Fleisch.|Рис с мясом.
+Ist einmal pro Woche genug?|Раза в неделю достаточно?|Ja, das ist gut.|Да, это хорошо.
+@psmoke
+Was möchte Elena?|Чего хочет Елена?|Sie möchte keinen Rauch im Restaurant.|Она не хочет дыма в ресторане.
+Was denken Sie?|Что думаете вы?|Ich finde das auch.|Я тоже так считаю.
+Wo sollen Raucher sitzen?|Где сидеть курящим?|Draußen, das ist kein Problem.|На улице, это не проблема.
+Ist es bei Ihnen kalt?|У вас холодно?|Ja, im Winter sehr.|Да, зимой очень.
+Sind wir der gleichen Meinung?|Мы одного мнения?|Ja, nur draußen rauchen.|Да, курить только на улице.
+@pveggie
+Was isst Tim nicht?|Чего не ест Тим?|Er isst kein Fleisch.|Он не ест мясо.
+Und Sie?|А вы?|Ich esse dreimal pro Woche Fleisch.|Я ем мясо три раза в неделю.
+Haben Sie dann keinen Hunger?|Вы тогда не голодны?|Nein, Gemüse macht auch satt.|Нет, овощами тоже можно наесться.
+Essen Ihre Freunde Fleisch?|Ваши друзья едят мясо?|Ja, fast alle.|Да, почти все.
+Was sagen wir zusammen?|Что мы скажем вместе?|Ein bisschen weniger Fleisch ist gut.|Чуть меньше мяса – это хорошо.
+@pmama
+Wo wohnt Lukas?|Где живёт Лукас?|Er wohnt bei seinen Eltern.|Он живёт с родителями.
+Ist das gut?|Это хорошо?|Ja, er spart Geld.|Да, он экономит.
+Hilft er zu Hause?|Он помогает по дому?|Das weiß ich nicht, aber er soll.|Не знаю, но должен.
+Seit wann wohnen Sie allein?|С каких пор вы живёте отдельно?|Seit ich zweiundzwanzig bin.|С двадцати двух лет.
+Was ist wichtig?|Что важно?|Man soll zu Hause helfen.|Нужно помогать по дому.
+@pchores
+Was ist das Problem von Sabine?|В чём проблема Сабины?|Sie putzt fast immer allein.|Она почти всегда убирает одна.
+Haben Sie eine Hilfe?|У вас есть помощница?|Nein, wir machen alles selbst.|Нет, мы всё делаем сами.
+Sind Sie abends müde?|Вы вечером устаёте?|Ja, deshalb putzen wir am Samstag.|Да, поэтому убираем в субботу.
+Hat Ihr Vater geholfen?|Ваш отец помогал?|Nein, aber ich helfe.|Нет, но я помогаю.
+Was hilft allen?|Что помогает всем?|Ein Plan für jede Woche.|План на каждую неделю.
+@pphone
+Wie alt ist die Tochter von Karin?|Сколько лет дочери Карин?|Sie ist acht und hat ein Handy.|Ей восемь, и у неё есть телефон.
+Ist acht zu früh?|Восемь лет – это рано?|Zum Telefonieren ist es gut.|Для звонков нормально.
+Wo liegt das Handy abends?|Где телефон лежит вечером?|In der Küche.|На кухне.
+Hatten Sie als Kind ein Handy?|У вас в детстве был телефон?|Nein, das gab es noch nicht.|Нет, их ещё не было.
+Was raten Sie?|Что вы посоветуете?|Ein einfaches Handy und klare Regeln.|Простой телефон и понятные правила.
+@pstudium
+Was ist Emre von Beruf?|Кто Эмре по профессии?|Er repariert Lampen und Strom.|Он чинит лампы и электричество.
+Ist Studieren besser?|Учиться в вузе лучше?|Nicht für jeden.|Не для каждого.
+Wer verdient mehr?|Кто зарабатывает больше?|Das hängt vom Beruf ab.|Зависит от профессии.
+Was möchten Ihre Eltern?|Чего хотят ваши родители?|Sie möchten, dass ich studiere.|Они хотят, чтобы я учился.
+Was ist am wichtigsten?|Что важнее всего?|Der Beruf muss Spaß machen.|Профессия должна нравиться.
+@pholiday
+Wohin fährt Petra?|Куда едет Петра?|Sie bleibt zu Hause.|Она остаётся дома.
+Fliegen Sie gern ans Meer?|Вы любите летать на море?|Nein, lieber in die Berge.|Нет, лучше в горы.
+Mögen Ihre Kinder das?|Вашим детям это нравится?|Ja, sie schlafen gern im Zelt.|Да, они любят спать в палатке.
+Wo ist es bei Ihnen schön?|Где у вас красиво?|An den Seen und in den Bergen.|На озёрах и в горах.
+Ist Urlaub teuer?|Отпуск дорогой?|Nein, ein Tag am See kostet nichts.|Нет, день на озере бесплатный.
+@pcity
+Wo wohnt Heike?|Где живёт Хайке?|Sie wohnt auf dem Land.|Она живёт в деревне.
+Mögen Sie die Großstadt?|Вы любите большой город?|Nein, sie ist mir zu laut.|Нет, для меня там шумно.
+Ist die Miete dort billig?|Аренда там дешёвая?|Ja, aber man braucht ein Auto.|Да, но нужна машина.
+Wie groß war Ihr Ort?|Каким большим было ваше место?|Ganz klein, jeder kannte jeden.|Совсем маленьким, все всех знали.
+Was sagen wir zusammen?|Что мы скажем вместе?|Mit Kindern ist das Land schön.|С детьми в деревне хорошо.
+@phomework
+Was sagt Birgit?|Что говорит Биргит?|Sie findet Hausaufgaben gut.|Она за домашние задания.
+Sind Sie auch dafür?|Вы тоже за?|Ja, aber nur eine halbe Stunde.|Да, но только полчаса.
+Wer hilft dem Kind?|Кто помогает ребёнку?|Die Lehrerin.|Учительница.
+Hatten Sie viele Hausaufgaben?|Вам много задавали?|Ja, jeden Tag.|Да, каждый день.
+Was sagen wir zusammen?|Что мы скажем вместе?|Am Wochenende keine Hausaufgaben.|В выходные никаких уроков.
+@pcamping
+Was macht Stefan im Sommer?|Что Штефан делает летом?|Er schläft im Zelt.|Он спит в палатке.
+Kochen Sie im Urlaub?|Вы готовите в отпуске?|Nein, ich möchte Pause machen.|Нет, хочу отдохнуть.
+Treffen Sie im Hotel Leute?|Вы знакомитесь с людьми в гостинице?|Ja, beim Frühstück.|Да, за завтраком.
+Wohin fahren Ihre Freunde?|Куда ездят ваши друзья?|Sie fahren an einen See.|Они ездят на озеро.
+Was ist besser?|Что лучше?|Beides ist schön.|Хорошо и то, и другое.
+@pki
+Wie lernt Leyla?|Как учится Лейла?|Sie lernt mit dem Handy.|Она учится с телефоном.
+Ist ein Kurs besser?|Курс лучше?|Zum Sprechen ja.|Для разговора да.
+Lernen Sie jeden Tag?|Вы учитесь каждый день?|Ja, jeden Abend um acht.|Да, каждый вечер в восемь.
+Lernt Ihre Mutter so?|Ваша мама так учится?|Nein, sie liest ein Buch.|Нет, она читает книгу.
+Was sagen wir am Schluss?|Что мы скажем в конце?|Beides zusammen hilft.|Вместе помогает и то, и другое.
+@pstress
+Wie arbeitet Martin?|Как работает Мартин?|Er arbeitet vier Tage pro Woche.|Он работает четыре дня в неделю.
+Arbeiten Sie viel?|Вы много работаете?|Ja, manchmal zu viel.|Да, иногда слишком много.
+Brauchen Sie viel Geld?|Вам нужно много денег?|Nein, genug für Miete und Essen.|Нет, лишь бы хватало на жильё и еду.
+Wann haben Sie frei?|Когда у вас выходной?|Am Sonntag.|В воскресенье.
+Was ist wichtiger, Geld oder Zeit?|Что важнее, деньги или время?|Die Familie ist am wichtigsten.|Важнее всего семья.
