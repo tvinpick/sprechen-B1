@@ -62,6 +62,9 @@ function allGerman(){
  }
  for(const p of phrases)out.push(p[2],(p[5]||'').split('~')[0]);
  for(const b of better)out.push(b[1]);
+ for(const e of Object.values(xp.exams))for(const x of e.say)out.push(x[1]);
+ for(const x of xp.phrases)out.push(x[1]);
+ for(const x of [...xp.level,...xp.grammar])out.push(x[2]);
  for(const m of Object.values(moves).flat())out.push(...m[2]);
  for(const c of Object.values(checks).flat())out.push(c[1]);
  out.push(...Object.values(replies.sie).flat().map(x=>x[0]));

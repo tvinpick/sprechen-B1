@@ -46,7 +46,7 @@ with sync_playwright() as pw:
     views=0
     for w,size in WIDTHS:
         p=start({'scale':size},w,w!=412)
-        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","open_('easy')","open_('vocab')","findWord('aus')","home();drillNew(1)","swap({i:5})","swap({won:true})","swap({i:20,won:false})","swap({won:true})","swap({i:view.q.length})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
+        shots=["home()","open_('xmain')",*(f"home();open_('xstories');swap({{f:'{f}'}})" for f in ('all','no','goethe','telc','dtz')),*(f"home();st.kind='{k}';open_('xscores')" for k in ('goethe','telc','dtz')),*(f"home();open_('{x}')" for x in ('xphrases','xlevel','xdont','xtopics','xplan')),"home();open_('themes')","open_('pairStart')","open_('phrases')","open_('easy')","open_('vocab')","findWord('aus')","home();drillNew(1)","swap({i:5})","swap({won:true})","swap({i:20,won:false})","swap({won:true})","swap({i:view.q.length})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
         shots+=["open_('wordSet',{g:%d})"%g for g in range(p.evaluate('sets.length'))]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
@@ -106,6 +106,14 @@ with sync_playwright() as pw:
     assert 'Следующая тема' in p.inner_text(big) and p.evaluate("JSON.parse(box).done.kita===1")
     p.click(big);assert p.inner_text('h1')!='Детский сад или дом'
     assert p.evaluate("back()&&view.page==='home'") and p.evaluate('back()')==False
+    # Every drawing opens, and the section with experience leads to topics and exercises
+    blank=p.evaluate("Promise.all([...Object.keys(pics),...themes.map(t=>t.id)].map(async k=>{const i=new Image;i.src=by[k]?.pic||drawn(k);await i.decode().catch(()=>{});return i.naturalWidth>100?'':k})).then(x=>x.filter(Boolean))");assert not blank,blank
+    p.click('.row3');p.click('.tile:has-text("Истории с экзамена")');n=p.evaluate('xp.stories.length');assert p.locator('.story').count()==n>=27
+    p.click('.filter button:has-text("Не сдали")');assert p.locator('.story').count()==p.locator('.r-no').count()==6
+    p.click('.filter button:has-text("telc")');p.locator('.links .pill').last.click();assert p.evaluate('view.page')=='topic' and p.evaluate("back()&&view.page==='xstories'&&view.f==='telc'")
+    p.evaluate("home();open_('xscores')");p.click('.filter button:has-text("DTZ")');assert '1 ноября 2026' in p.inner_text('#root') and p.evaluate("JSON.parse(box).kind==='dtz'");p.click(big);assert p.evaluate("view.page==='exam'&&ex.f==='dtz'")
+    p.evaluate("home();open_('xplan')");p.locator('.tick').nth(1).click();assert p.locator('.day.done').count()==1 and p.evaluate("JSON.parse(box).plan14[1]")
+    for i in range(p.locator('.day .pill').count()):p.evaluate("home();open_('xplan')");p.locator('.day .pill').nth(i).click();assert p.evaluate("view.page!=='xplan'")
     # Every topic has exercises whose three pictures differ
     odd=p.evaluate("ranked.filter(t=>tasks(t).some(x=>x.kind==='hear'&&(x.o.length!==3||new Set(x.o.map(o=>o.p.join())).size!==3||!x.o.includes(x.o.find(o=>o.s===x.s))))).map(t=>t.id)");assert not odd,odd
     lost=p.evaluate("()=>{const all=Object.values(areas).flatMap(a=>a[2].split(' '));return [themes.filter(t=>t.type==='talk'&&all.filter(k=>k===t.id).length!==1).map(t=>t.id),all.filter(k=>by[k]?.type!=='talk')]}");assert lost==[[],[]],lost

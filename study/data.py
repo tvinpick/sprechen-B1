@@ -199,12 +199,26 @@ assert len(deck)==len(set(deck)),[w for w in deck if deck.count(w)>1]
 signs={f.stem for f in Path('study/signs').glob('*.svg')}
 assert not [x for x in [r[0] for r in rules]+sum(covers.values(),[])+[slug(x[0]) for x in rows('ui')] if x not in signs]
 assert set(covers)==set(by_id),set(covers)^set(by_id)
-for a in all_topics:
-    if a.pop('scene',None):a['pic']=uri('study/scenes/'+a['id']+'.svg','image/svg+xml')
+for a in all_topics:a.pop('scene',None)
+# Experience of those who took the exam
+xp={'exams':{}}
+for part in Path('study/experience.txt').read_text().strip().split('@')[1:]:
+    top,*body=part.strip().split('\n');top=top.split('|');body=[l.split('|') for l in body]
+    if len(top)>1:
+        e=xp['exams'][top[0]]={'title':top[1]}
+        for k,*v in body:e.setdefault(k,[]).append(v)
+        assert sum(int(p[1]) for p in e['part'])==int(top[2].split()[-1]),top
+    else:xp[top[0]]=body
+xp['sources']=dict(xp['sources'])
+assert all(len(x)==8 and x[1] in xp['exams'] and x[3] in('ok','no','wait') and x[6] in xp['sources'] for x in xp['stories'])
+assert not [k for x in [*(s[7] for s in xp['stories']),*(t[2] for t in xp['topics']),*(t[1] for t in xp['ideas'])] for k in x.split() if k not in by_id]
+# Drawings without their first and last tag, which are the same in all of them
+pics={f.stem:re.sub(r'^<svg[^>]*>|</svg>$','',f.read_text()) for f in sorted(Path('study/scenes').glob('*.svg'))}
+assert not [a['id'] for a in all_topics if 'pic' not in a and a['id'] not in pics]
 def build():
     css=Path('study/style.css').read_text().replace('HEAD_DATA',uri('src/www/head.woff','font/woff')).replace('TEXT_DATA',uri('src/www/text.woff','font/woff'))
     html=Path('study/page.html').read_text().replace('/*STYLES*/',css+''.join('.a-'+k+'{--i:url('+uri('study/signs/'+k+'.svg','image/svg+xml')+')}\n' for k in sorted(signs)))
-    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words),('BANK',bank),('VOCAB',vocab)]:
+    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words),('BANK',bank),('VOCAB',vocab),('XP',xp),('PICS',pics)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Sofia Sans')[-1]+'</template></body>')
     html=html.replace('/*TEXT*/',Path('study/text.js').read_text()).replace('/*TALK*/',Path('study/talk.js').read_text())
