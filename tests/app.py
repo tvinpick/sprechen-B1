@@ -37,7 +37,8 @@ check="""()=>{const h=document.querySelector('#root').textContent,bad=[];
  for(const s of document.querySelectorAll('.s'))seen.add(clip(s.textContent,s.closest('[data-voice]')?.dataset.voice)+'|'+voiced(s.textContent));
  return bad}"""
 with sync_playwright() as pw:
-    b=pw.chromium.launch(executable_path=str(local) if local.exists() else None,args=['--no-sandbox'])
+    # Letters of a phone are not fitted to pixels, a desktop may do it and makes words up to 14 percent wider
+    b=pw.chromium.launch(executable_path=str(local) if local.exists() else None,args=['--no-sandbox','--font-render-hinting=none'])
     def start(state={},w=393,mic=False):
         p=b.new_page(viewport={'width':w,'height':800},is_mobile=True,has_touch=True)
         p.on('pageerror',lambda e:errors.append(str(e)));p.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
