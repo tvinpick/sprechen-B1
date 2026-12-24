@@ -9,8 +9,7 @@ const manyDo='feiern finden denken glauben machen gehen fahren wohnen arbeiten b
 const often=new Set(list_(manyDo));
 const pron=new Set(list_('ich du er sie es wir ihr man das')),det=new Set(list_('der die das ein eine mein meine dein deine sein seine ihr ihre unser unsere viele alle diese dieser dieses manche'));
 const stops=new Set(list_('. , ! ? und oder aber denn weil dass wenn ob obwohl sondern damit als deshalb deswegen trotzdem dann bevor nachdem während'));
-const heads={fem:'frau mutter tochter schwester oma tante familie wohnung freundin meinung stadt schule idee prüfung',masc:'mann vater sohn bruder opa onkel beruf chef hund urlaub',
- neuter:'problem kind auto buch beispiel thema haus geld wetter handy geschenk foto fahrrad'};
+const neuter='problem kind auto buch beispiel thema haus geld wetter handy geschenk foto fahrrad';
 const cap=w=>w&&w[0].toUpperCase()+w.slice(1),low=w=>w&&w[0].toLowerCase()+w.slice(1);
 const swapFirst=w=>[w[0],...w.slice(1)];
 // Puts the verb at the end of the clause. w: words of the clause from the conjunction on, v: place of the verb
@@ -51,20 +50,14 @@ const slips=[
  {id:'nach',t:'В страну — nach',why:'В страну или город без артикля — nach: nach Deutschland.',eg:'Ich möchte nach Deutschland umziehen.',ru:'Я хочу переехать в Германию.',r:` (?:möchte|möchten|will|wollen|muss|müssen|werde|werden|kann|können) (?:(?!${oneOf('und oder')} )[^ .,!?]+ ){0,5}(?:in|zu) ${oneOf(lands)} (?:fahren|umziehen|ziehen|gehen|fliegen)${E_}`,fix:w=>[...w.slice(0,-3),'nach',...w.slice(-2)]},
  {id:'from',t:'Откуда — aus',why:'Откуда родом — aus: ich komme aus Kasachstan.',eg:'Ich komme aus Kasachstan.',ru:'Я из Казахстана.',r:` (?:komme|kommen|kommt) (?:ich |wir |er |sie )?von (?:kasachstan|russland|kirgistan|usbekistan|deutschland) `,fix:w=>[...w.slice(0,-2),'aus',w.at(-1)]},
  {id:'week',t:'Как часто',why:'Как часто — pro Woche или in der Woche.',eg:'Ich mache zweimal pro Woche Sport.',ru:'Я занимаюсь спортом дважды в неделю.',r:' (?:[^ .,!?]*mal|stunden|tage) in (?:woche|monat|jahr|tag) ',fix:w=>[w[0],'pro',w[2]]},
- {id:'viele',t:'viele',why:'То, что можно посчитать, — viele: viele Leute, viele Kinder.',eg:'In der Stadt gibt es viele Leute.',ru:'В городе много людей.',r:` viel ${oneOf('leute kinder menschen freunde probleme sachen autos bücher wörter geschäfte')} `,fix:w=>['viele',w[1]]},
  {id:'viel',t:'viel',why:'То, что не считают, — viel: viel Zeit, viel Geld.',eg:'Ich habe heute viel Zeit.',ru:'У меня сегодня много времени.',r:`(?<!${oneOf('die das meine deine so')})(?<= )viele ${oneOf('geld zeit stress spaß wasser obst gemüse sport fleisch')} `,fix:w=>['viel',w[1]]},
  {id:'cold',t:'Мне холодно',why:'Ощущения говорят через mir: mir ist kalt, mir ist warm.',eg:'Mir ist kalt.',ru:'Мне холодно.',r:` ich bin (?:sehr |so )?(?:kalt|warm|heiß)${E_}`,fix:w=>['mir','ist',...w.slice(2)]},
  {id:'twice',t:'Лишнее bin',why:'Один глагол, а не два: ich arbeite, без bin.',eg:'Ich arbeite in einer Schule.',ru:'Я работаю в школе.',r:` ich bin ${oneOf('arbeite wohne lerne gehe mache habe komme lebe spreche finde denke fahre spiele')} `,fix:w=>[w[0],w[2]]},
  {id:'zu',t:'Лишнее zu',why:'После möchte, kann, muss, will частица zu не нужна.',eg:'Ich möchte heute nach Hause gehen.',ru:'Я хочу сегодня пойти домой.',r:` (?:ich|wir|man|er) (?:möchte|möchten|kann|können|muss|müssen|will|wollen|soll|sollen|darf|dürfen) (?:(?![^ ]+en )[^ .,!?]+ ){0,4}zu ${oneOf(manyDo)}${E_}`,fix:w=>[...w.slice(0,-2),w.at(-1)]},
  {id:'long',t:'Сколько времени — seit',why:'Действие ещё идёт — seit и дательный: seit zwei Jahren.',eg:'Ich lerne seit zwei Jahren Deutsch.',ru:'Я учу немецкий два года.',r:` ich (?:lerne|arbeite|wohne|lebe) (?:deutsch |hier |dort |schon ){0,2}(?:${numbers}) (?:jahre|monate)${E_}`,fix:w=>[...w.slice(0,-2),'seit',w.at(-2),w.at(-1)+'n']},
- {id:'meine',t:'mein или meine',why:'Слово женского рода — meine: meine Frau, meine Familie.',eg:'Meine Frau arbeitet im Krankenhaus.',ru:'Моя жена работает в больнице.',r:` mein ${oneOf(heads.fem)} `,fix:w=>[(w[0][0]==='M'?'M':'m')+'eine',w[1]]},
- {id:'mein',as:'meine',why:'Слово мужского рода — mein: mein Mann, mein Vater.',r:` meine ${oneOf(heads.masc)} `,fix:w=>[w[0].slice(0,-1),w[1]]},
- {id:'mit',t:'mit и дательный',why:'После mit всегда дательный: mit meiner Familie, mit meinem Mann, mit meinen Kindern.',eg:'Ich feiere mit meiner Familie.',ru:'Я праздную со своей семьёй.',
-  r:` mit (?:mein ${oneOf(heads.masc+' '+heads.neuter)}|meine ${oneOf(heads.fem+' kinder kindern eltern freunde freunden kollegen')}) `,fix:(w,l)=>[w[0],l[1]==='mein'?'meinem':heads.fem.split(' ').includes(l[2])?'meiner':'meinen',{kinder:'Kindern',freunde:'Freunden'}[l[2]]||w[2]]},
  {id:'dem',t:'Транспорт — mit dem',why:'Транспорт — mit dem: mit dem Bus, mit dem Zug, mit dem Auto.',eg:'Ich fahre mit dem Bus.',ru:'Я еду на автобусе.',r:` mit (?:der|die|das) ${oneOf('bus zug auto fahrrad flugzeug taxi')} `,fix:w=>[w[0],'dem',w[2]]},
- {id:'das',t:'Слова с das',why:'Это слово среднего рода: das Problem, das Kind, das Auto.',eg:'Das Problem ist die Zeit.',ru:'Проблема — время.',r:`(?<!${oneOf('in mit an auf von')} )(?<= )(?:der|die) ${oneOf(heads.neuter)} `,fix:w=>[w[0][0]==='D'?'Das':'das',w[1]]},
- {id:'ein',t:'ein, а не eine',why:'Перед словом среднего рода — ein: ein Problem, ein Beispiel.',eg:'Das ist ein gutes Beispiel.',ru:'Это хороший пример.',r:` eine ${oneOf(heads.neuter)} `,fix:w=>[w[0].slice(0,-1),w[1]]},
- {id:'eine',t:'eine, а не ein',why:'Перед словом женского рода — eine: eine Idee, eine Frage.',eg:'Das ist eine gute Idee.',ru:'Это хорошая идея.',r:` ein ${oneOf('idee frage frau woche stadt wohnung familie möglichkeit meinung reise prüfung stunde')} `,fix:w=>[w[0]+'e',w[1]]}
+ {id:'das',t:'Слова с das',why:'Это слово среднего рода: das Problem, das Kind, das Auto.',eg:'Das Problem ist die Zeit.',ru:'Проблема — время.',r:`(?<!${oneOf('in mit an auf von')} )(?<= )(?:der|die) ${oneOf(neuter)} `,fix:w=>[w[0][0]==='D'?'Das':'das',w[1]]},
+ {id:'ein',t:'ein, а не eine',why:'Перед словом среднего рода — ein: ein Problem, ein Beispiel.',eg:'Das ist ein gutes Beispiel.',ru:'Это хороший пример.',r:` eine ${oneOf(neuter)} `,fix:w=>[w[0].slice(0,-1),w[1]]}
 ];
 const slipBy=Object.fromEntries(slips.map(s=>[s.id,s]));for(const s of slips)if(s.r)s.r=new RegExp(s.r,'g');
 const openers=['deshalb','deswegen','darum','trotzdem','außerdem','dann','danach','später','heute','morgen','gestern','manchmal','vielleicht','zuerst','jetzt','leider','früher','abends','morgens','meiner meinung nach','in meinem land','in meinem heimatland','in meiner heimat','in meiner stadt','in kasachstan','in deutschland','in russland','bei uns',
@@ -90,8 +83,9 @@ function slipsIn(text,most=9){
   }
   const opener=openers.find(o=>o.every((y,k)=>l[i+k]===y));
   if(opener&&(startAt(i)||l[i-1]==='und'&&(i===1||startAt(i-1)||l[i-2]===','))){
-   const s=i+opener.length,n=l[s]==='sie'||l[s]==='das'||l[s]==='ihr'?0:subject(s,1)||+(['kinder','alle','leute','viele'].includes(l[s])&&verb_(l[s+1],1));
-   if(n)add('second',i,s+n+1,[...w.slice(i,s),low(w[s+n]),low(w[s]),...w.slice(s+1,s+n)])
+   // The recogniser often hears the wrong order as a comma: «Am Montag, ich arbeite»
+   const s=i+opener.length+(l[i+opener.length]===','),n=l[s]==='sie'||l[s]==='das'||l[s]==='ihr'?0:subject(s,1)||+(['kinder','alle','leute','viele'].includes(l[s])&&verb_(l[s+1],1));
+   if(n)add('second',i,s+n+1,[...w.slice(i,i+opener.length),low(w[s+n]),low(w[s]),...w.slice(s+1,s+n)])
   }
   // Wenn …, ich gehe …
   if(['wenn','als','weil','obwohl'].includes(x)&&startAt(i)){

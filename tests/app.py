@@ -48,7 +48,7 @@ with sync_playwright() as pw:
     views=0
     for w,size in WIDTHS:
         p=start({'scale':size},w,w!=412)
-        shots=["home()","open_('xmain')",*(f"home();open_('xstories');swap({{f:'{f}'}})" for f in ('all','no','goethe','telc','dtz')),*(f"home();st.kind='{k}';open_('xscores')" for k in ('goethe','telc','dtz')),*(f"home();open_('{x}')" for x in ('xphrases','xlevel','xdont','xtopics','xplan','xwhich','me','ears','hard')),"home();open_('themes')","open_('pairStart')","open_('phrases')","open_('easy')","open_('vocab')","findWord('aus')","home();drillNew(1)","swap({i:5})","swap({won:true})","swap({i:20,won:false})","swap({won:true})","swap({i:view.q.length})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
+        shots=["home()","open_('xmain')",*(f"home();open_('xstories');swap({{f:'{f}'}})" for f in ('all','no','goethe','telc','dtz')),*(f"home();st.kind='{k}';open_('xscores')" for k in ('goethe','telc','dtz')),*(f"home();open_('{x}')" for x in ('xphrases','xlevel','xdont','xtopics','xplan','xwhich','me','ears','hard','model')),*(f"home();open_('modelPart',{{m:{m}}})" for m in range(-1,6)),*(f"home();view={{page:'modelRole',m:{m},w:'{w}',i:{i},said:{s}}};render()" for m,w in ((1,'t'),(3,'a'),(4,'a')) for i in (0,1) for s in ('null',"{text:'Ja, gern.',sec:2}",'{}')),"home();st.slips={last:[2,'weil ich habe keine Zeit','weil ich keine Zeit habe'],twice:[1,'Ich bin arbeite','Ich arbeite']};open_('slips')","home();open_('better',{i:0})","st.slips={};home();open_('slips')","home();open_('themes')","open_('pairStart')","open_('phrases')","open_('easy')","open_('vocab')","findWord('aus')","home();drillNew(1)","swap({i:5})","swap({won:true})","swap({i:20,won:false})","swap({won:true})","swap({i:view.q.length})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
         shots+=["open_('wordSet',{g:%d})"%g for g in range(p.evaluate('sets.length'))]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
@@ -146,6 +146,22 @@ with sync_playwright() as pw:
     p.evaluate("st.name='';st.me={};home();open_('vocab');findWord('aus')");assert p.locator('#found .s').first.text_content().startswith('aus')
     note=lambda said,sample:p.evaluate("([a,b])=>freeBox({text:a,sec:3},b).includes('class=\"note\"')",[said,sample])
     assert note('ja gut','Ja, weil es dort ruhig ist und alles nah liegt.') and not note('ja das passt','Ja, das passt.') and not note('wann kommst du',None)
+    # Mistakes in a spoken answer: shown with the repair, counted once, listed among one's own mistakes, gone after a tap
+    p.evaluate("()=>{home();st.slips={};st.easy=false;solo('kita');swap({i:0,said:{text:'Ich finde das gut, weil die Kinder sind dort zusammen.',sec:9},reply:'why'});render()}")
+    assert p.locator('.slip').count()==1 and 'weil die Kinder dort zusammen sind' in p.locator('.slip b').text_content() and p.evaluate("st.slips.last[0]")==1
+    p.evaluate("()=>{swap({said:{text:'Ich finde das gut, weil die Kinder dort zusammen sind.',sec:9}})}");assert not p.locator('.slip').count() and p.evaluate("Object.keys(st.slips).join()")=='last'
+    p.evaluate("home();open_('better',{i:0})");p.locator('.again.top').click();assert p.evaluate("view.page")=='slips' and p.locator('.slip').count()==1
+    p.locator('.card>.pill').click();assert not p.locator('.slip').count() and p.evaluate("Object.keys(st.slips).length")==0;p.evaluate("st.easy=true")
+    # The sample exam: every part can be heard and played, each speaker has a voice of his own
+    for m in range(p.evaluate("model.length")):
+        p.evaluate("m=>{home();open_('model');open_('modelPart',{m})}",m);kinds=p.evaluate("[...new Set([...document.querySelectorAll('.talk .s')].map(e=>e.closest('[data-voice]').dataset.voice))].sort().join()")
+        assert kinds==',p,x' or kinds=='p,x' or kinds==',x',kinds
+        for who in p.evaluate("m=>['t','a'].filter(w=>model[m][4].some(x=>x[0]===w))",m):
+            p.evaluate("([m,w])=>{home();open_('model');open_('modelPart',{m});modelPlay(w)}",[m,who]);turns=0
+            while p.locator('.cue').count():
+                assert p.locator('.bottom,#bottom').first.is_visible();p.evaluate("swap({said:{text:'Ja, gern.',sec:2}})");assert p.locator('.same').count()==1 and p.locator('.talk.me').count()==1;p.evaluate("modelNext()");turns+=1
+            assert turns==p.evaluate("([m,w])=>model[m][4].filter(x=>x[0]===w).length",[m,who]) and 'Роль сыграна' in p.locator('#root').text_content()
+        p.locator('#bottom .main').click();assert p.evaluate("view.page")==('model' if m==p.evaluate("model.length")-1 else 'modelPart')
     # A talk from memory shows the picture and the first words, keeps silent and opens a sentence on a tap (reported by the user: no pictures there)
     p.evaluate("home();openTheme('kita');openStep('speech')");p.click('.pill.wide');n=p.evaluate('calls.length')
     assert p.locator('.slide>.stage').is_visible() and p.locator('.recall .start').count()==p.locator('.recall .say').count()>3 and not p.locator('.recall .de:visible').count()

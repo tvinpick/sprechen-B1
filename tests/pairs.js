@@ -1,7 +1,7 @@
 // Every German text and its Russian translation as the page shows them. Run after study/data.py.
 const fs=require('fs'),vm=require('vm');
 const page=fs.readFileSync('final/B1-Themen.html','utf8'),data=/const themes=.*;\n/.exec(page)[0];
-const [P,talks]=JSON.parse(vm.runInNewContext("'use strict';"+data+fs.readFileSync('study/text.js','utf8')+fs.readFileSync('study/talk.js','utf8')+`
+const [P,talks]=JSON.parse(vm.runInNewContext("'use strict';"+data+fs.readFileSync('study/text.js','utf8')+fs.readFileSync('study/talk.js','utf8')+fs.readFileSync('study/grammar.js','utf8')+`
 ;const P=[],add=(w,d,r)=>{if(d)P.push([w,d,r||''])};
 for(const t of themes){const x=twoTexts(t),w=t.type+'/'+t.id;
  if(t.type!=='guide'){add(w,t.q,t.r);if(x){add(w,x.title,translations[x.title]);add(w,x.text,translations[x.text])}else add(w,t.de,translations[t.de])}
@@ -15,6 +15,7 @@ for(const e of Object.values(xp.exams))for(const x of e.say)add('xp',x[1],x[2]);
 for(const x of [...xp.phrases,...xp.call])add('xp',x[1],x[2]);for(const x of [...xp.level,...xp.grammar])add('xp',x[2],x[3]);
 for(const m of training.me)for(const x of m[3])add('me',x[0],x[1]);for(const x of training.follow){add('follow',x[0],x[1]);add('follow',x[2],x[3])}
 for(const g of training.sound){add('sound',g[2],g[3]);for(const x of g[4]){add('sound',x[0],x[1]);add('sound',x[2],x[3])}}
+for(const s of slips)if(s.eg)add('slip',s.eg,s.ru);for(const m of model)for(const x of m[4])if(x[0]!=='+')add('model/'+m[0],x[1],x[2]);
 for(const h of training.hard)for(const x of h[5]){add('hard',x[0],x[1]);add('hard',x[3],x[4])}
 for(const how of Object.values(replies))for(const l of Object.values(how))for(const x of l)add('reply',x[0],x[1]);
 for(const g of bank)for(const x of g[2])add('bank',x[0],x[1]);

@@ -219,6 +219,29 @@ Stoff|der|Stoffe|материал
 Bruder|der|Brüder|брат
 Zahn|der|Zähne|зуб
 Weltkarte|die|Weltkarten|карта мира
+Zeitung|die|Zeitungen|газета
+Kleidung|die||одежда
+Krankenhaus|das|Krankenhäuser|больница
+Restaurant|das|Restaurants|ресторан
+Quelle|die|Quellen|источник
+Strand|der|Strände|пляж
+Meer|das|Meere|море
+Marke|die|Marken|марка, бренд
+Turnschuh|der|Turnschuhe|кроссовок
+Treppenhaus|das|Treppenhäuser|лестница в подъезде
+Belohnung|die|Belohnungen|награда
+Kunde|der|Kunden|клиент, покупатель
+Supermarkt|der|Supermärkte|супермаркет
+Basar|der|Basare|базар
+Besuch|der|Besuche|визит, посещение
+Grundschule|die|Grundschulen|начальная школа
+Hälfte|die|Hälften|половина
+Computerspiel|das|Computerspiele|компьютерная игра
+Ferienwohnung|die|Ferienwohnungen|квартира на время отпуска
+Tisch|der|Tische|стол
+Titel|der|Titel|заголовок, название
+Gruppe|die|Gruppen|группа
+Pullover|der|Pullover|свитер
 @verbs
 helfen|hat geholfen|помогать|hilf\w*|helf\w*|geholfen
 sich treffen|hat sich getroffen|встречаться|triff\w*|treff\w*|getroffen

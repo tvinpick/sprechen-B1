@@ -15,3 +15,4 @@ f14|deutsch-vorbereitung.com, темы и баллы за планировани
 f15|certium.ai, частые ошибки на устной части|certium.ai/de/guide/common-mistakes-german-b1-sprechen
 f16|heylama.com, за что теряют баллы в планировании|heylama.com/blog/b1-sprechen-gemeinsam-planen-telc-goethe
 f17|getpapagei.app, 24 темы планирования|getpapagei.app/blog/gemeinsam-etwas-planen-b1
+f18|thelanguageoffice.com, темы для докладов Goethe B1|thelanguageoffice.com/goethe-zertikfikat-b1-themen-fur-sprechen-teil-2

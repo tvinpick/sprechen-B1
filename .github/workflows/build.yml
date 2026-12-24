@@ -32,7 +32,7 @@ jobs:
             echo "Signed with the permanent key $found"
           else echo "::warning::No KEYP12: this build cannot update an installed app"; fi
       - name: Page and list of sentences
-        run: python3 study/data.py && node study/speech.js && node tests/talk.js && node tests/pairs.js
+        run: python3 study/data.py && node study/speech.js && node tests/talk.js && node tests/grammar.js && node tests/pairs.js
       # Recordings live in the voice branch, so only new sentences are recorded.
       - name: Restore recordings
         run: |
@@ -83,7 +83,7 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q websocket-client grpcio-tools
+          pip install -q websocket-client grpcio-tools pillow
       - uses: reactivecircus/android-emulator-runner@v2
         timeout-minutes: 15
         with:
