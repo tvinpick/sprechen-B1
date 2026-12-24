@@ -168,6 +168,9 @@ def slug(n):return n.lower().replace(' ','-')
 def rows(name):return [l.split('|') for l in Path('study/'+name+'.txt').read_text().strip().splitlines()]
 rules=[[slug(k),'|'.join(words),int(p)] for k,*words,p in rows('pictures')]
 covers={k:[slug(x) for x in v] for k,*v in rows('covers')}
+# Points of a planning card, as on the real exam sheet
+for k,*items in rows('points'):by_id[k]['notes']=[x.rsplit(':',1) for x in items]
+assert all(len(a.get('notes',[]))==4 for a in all_topics if a['type']=='plan')
 # Dictionary: [German with article and second form, Russian, pattern of its forms]
 words=[]
 for part in re.split(r'^@\w+\n',Path('study/words.txt').read_text(),flags=re.M)[1:]:

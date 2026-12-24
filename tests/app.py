@@ -46,7 +46,7 @@ with sync_playwright() as pw:
     views=0
     for w,size in WIDTHS:
         p=start({'scale':size},w,w!=412)
-        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","home();drillNew()","swap({won:true})","swap({i:10})","open_('secrets')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
+        shots=["home()","open_('themes')","open_('pairStart')","open_('phrases')","home();drillNew()","swap({won:true})","swap({i:10})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
         shots+=["open_('guide',{k:'%s',i:%d})"%(k,i) for k,n in p.evaluate("themes.filter(t=>t.type==='guide').map(t=>[t.id,t.c.length])") for i in range(n)]
@@ -196,6 +196,8 @@ with sync_playwright() as pw:
     same=p.evaluate("wordRules.filter(w=>{const o=wordTask(w).o;return o.length!==3||new Set(o.map(x=>x.r)).size!==3||o.filter(x=>x.s===w.de).length!==1}).map(w=>w.de)");assert not same,same
     idle=p.evaluate("wordRules.filter(w=>!themes.some(t=>[...t.c,...t.a,...t.slides].some(v=>w.r.test(v[1])))).map(w=>w.de)");print('Words that occur nowhere',idle)
     bare=p.evaluate("ranked.filter(t=>wordsIn(lines(t).map(x=>x.v[1]).join(' '),14).length<4).map(t=>t.id)");print('Topics with few words',bare)
+    p.evaluate("home();open_('pair',{k:'street',i:0})");p.locator('.notes .point').nth(1).click();p.click(big);assert p.locator('.notes .on').count()==1 and p.locator('.notes .point').nth(1).get_attribute('aria-pressed')=='true'
+    p.evaluate("home();solo('street')");assert not p.locator('.notes .on').count()
     # 7. Plan: a finished topic comes back the next day, then after three days
     p=start({});p.evaluate("for(const s of ['learn','build','try','speech'])finishStep(by.kita,s)");assert p.evaluate("st.due.kita[0]-today()")==1 and p.evaluate('st.day[1]')==1
     p.evaluate("st.due.kita[0]=today();home()");p.click('.again');assert p.evaluate("view.s==='try'&&view.k==='kita'")

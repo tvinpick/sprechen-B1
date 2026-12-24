@@ -1,0 +1,25 @@
+trip|Welcher Tag?:какой день|Womit fahren?:на чём ехать|Wo treffen?:где встретиться|Fahrkarten:билеты
+picnic|Wo?:где|Essen und Getränke:еда и напитки|Bei schlechtem Wetter?:если плохая погода|Wen einladen?:кого пригласить
+move|Wann?:когда|Transport:перевозка|Wer hilft?:кто поможет|Aufgaben:задачи
+gift|Was schenken?:что подарить|Wie teuer?:сколько потратить|Wer sammelt das Geld?:кто собирает деньги|Wann überreichen?:когда вручить
+study|Wann treffen?:когда встречаться|Wo lernen?:где заниматься|Was üben?:что тренировать|Material:материалы
+visit|Wann besuchen?:когда навестить|Was mitbringen?:что принести|Wie helfen?:чем помочь|Wer noch?:кто ещё поможет
+hike|Wann?:когда|Wie hinkommen?:как добраться|Wo schlafen?:где ночевать|Essen und Ausrüstung:еда и снаряжение
+reunion|Termin:дата|Ort:место|Wie einladen?:как пригласить|Essen und Programm:еда и программа
+party|Wo feiern?:где праздновать|Wann?:когда|Was essen?:что есть|Was schenken?:что подарить
+baby|Wann besuchen?:когда навестить|Was mitbringen?:что принести|Wie helfen?:чем помочь|Wie lange bleiben?:сколько пробыть
+museum|Welche Museen?:какие музеи|Wann und wo treffen?:когда и где встретиться|Karten:билеты|Danach?:что потом
+flea|Wann?:когда|Was verkaufen?:что продавать|Preise:цены|Transport:перевозка
+cat|Wer kommt wann?:кто когда приходит|Schlüssel:ключи|Blumen und Post:цветы и почта|Im Notfall?:если что-то случится
+flood|Was zuerst tun?:что делать сначала|Wo schläft er?:где ему ночевать|Möbel:мебель|Wer hilft noch?:кто ещё поможет
+movie|Wann?:когда|Welcher Film?:какой фильм|Wen einladen?:кого пригласить|Was essen?:что есть
+fit|Welcher Sport?:какой спорт|Wie oft?:как часто|Wo?:где|Kosten:расходы
+advice|Was passt zu ihm?:что ему подходит|Wo informieren?:где узнать|Welche Papiere?:какие документы|Was zuerst?:что сначала
+farewell|Wann und wo?:когда и где|Was schenken?:что подарить|Essen:еда|Musik:музыка
+street|Welcher Tag?:какой день|Essen:еда|Was machen die Kinder?:чем занять детей|Wie einladen?:как пригласить
+bikes|Welche Strecke?:какой маршрут|Wo schlafen?:где ночевать|Gepäck:багаж|Bei einer Panne?:если поломка
+laptop|Was braucht sie?:что ей нужно|Preis:цена|Wo kaufen?:где купить|Wer hilft danach?:кто поможет потом
+kidsday|Wo spielen?:где играть|Welche Spiele?:чем занять|Essen:еда|Wer passt wann auf?:кто когда присматривает
+grandma|Zug oder Bus?:поезд или автобус|Wer fährt mit?:кто поедет с ней|Gepäck:багаж|Wo wohnt sie dort?:где она там живёт
+vienna|Wann und wie lange?:когда и на сколько|Wie hinfahren?:как ехать|Wo schlafen?:где ночевать|Was ansehen?:что посмотреть
+classroom|Welche Ideen?:какие идеи|Was besorgen?:что достать|Wer bezahlt?:кто платит|Wann und mit wem?:когда и с кем
