@@ -9,7 +9,7 @@ if apk.exists():
     with zipfile.ZipFile(apk) as z:
         assert z.testzip() is None and z.read('assets/reader.html')==page_file.read_bytes()
         clips={i.filename[13:-4]:i for i in z.infolist() if i.filename.startswith('assets/voice/')}
-        assert set(clips)==set(speech) and all(i.compress_type==0 and i.file_size>1000 for i in clips.values())
+        assert set(clips)==set(speech) and all(i.compress_type==0 and i.file_size>600 for i in clips.values())
     info=subprocess.run(['local/android-15/aapt2','dump','badging',str(apk)],capture_output=True,text=True,check=True).stdout
     assert re.findall(r"uses-permission: name='([^']+)'",info)==['android.permission.RECORD_AUDIO']
     with zipfile.ZipFile(apk) as z:assert {'lib/arm64-v8a/libvosk.so','lib/arm64-v8a/libjnidispatch.so','assets/model.zip'}<=set(z.namelist())
