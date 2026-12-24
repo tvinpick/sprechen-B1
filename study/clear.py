@@ -17,7 +17,7 @@ def warm():
     global on,off,np
     import numpy as np,sherpa_onnx as so
     voice.warm()
-    def net(d):return {'tokens':str(M/d/'tokens.txt'),**{k:str(next((M/d).glob(k+'*.onnx'))) for k in ('encoder','decoder','joiner')},'num_threads':1}
+    def net(d):return {'num_threads':1,**{k:str(next((M/d).rglob(k+'*'))) for k in ('tokens','encoder','decoder','joiner')}}
     on=so.OnlineRecognizer.from_transducer(**net('online'),decoding_method='modified_beam_search')
     off=so.OfflineRecognizer.from_transducer(**net('offline'),model_type='nemo_transducer')
 def errors(file,text):
