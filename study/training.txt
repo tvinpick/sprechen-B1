@@ -39,12 +39,12 @@ Ich arbeite in einer Fabrik, manchmal auch in der Nacht.|Я работаю на 
 Ich arbeite im Lager und packe Pakete.|Я работаю на складе и собираю посылки.
 Ich arbeite auf dem Bau.|Я работаю на стройке.
 Ich arbeite im Büro.|Я работаю в офисе.
-Ich arbeite in der Pflege und helfe alten Menschen.|Я работаю в уходе и помогаю пожилым.
+Ich arbeite in der Pflege und helfe alten Menschen.|Я работаю в службе ухода и помогаю пожилым.
 Ich arbeite in einem Geschäft und berate Kunden.|Я работаю в магазине и консультирую покупателей.
 Ich arbeite in einer Küche.|Я работаю на кухне.
 Ich fahre einen Lieferwagen und bringe Waren zu den Kunden.|Я вожу фургон и доставляю товары клиентам.
 Im Moment suche ich Arbeit.|Сейчас я ищу работу.
-Ich mache gerade eine Ausbildung.|Я сейчас учусь на профессию.
+Ich mache gerade eine Ausbildung.|Я сейчас получаю профессию.
 Ich bin zu Hause und kümmere mich um die Kinder.|Я дома и занимаюсь детьми.
 @me|german|Где учишь немецкий|open-book
 Deutsch lerne ich seit einem Jahr in einem Kurs.|Немецкий я год учу на курсах.
@@ -73,7 +73,7 @@ Zweimal pro Woche mache ich Sport.|Два раза в неделю я заним
 Ich möchte mit meiner Familie nach Deutschland ziehen.|Я хочу переехать с семьёй в Германию.|k
 Meine Verwandten leben schon in Deutschland, und ich möchte auch dorthin.|Мои родственники уже живут в Германии, и я тоже хочу туда.|k
 Das Zertifikat brauche ich für meine Arbeit.|Сертификат нужен мне для работы.
-Mit dem Zertifikat möchte ich eine Ausbildung anfangen.|С сертификатом я хочу пойти учиться на профессию.
+Mit dem Zertifikat möchte ich eine Ausbildung anfangen.|С сертификатом я хочу начать учиться профессии.
 Das Zertifikat brauche ich für die Einbürgerung.|Сертификат нужен мне для гражданства.|d
 Ich möchte besser mit den Lehrern von meinem Kind sprechen.|Я хочу лучше говорить с учителями моего ребёнка.|d
 @follow
@@ -97,7 +97,7 @@ Was möchten Sie dort arbeiten?|Кем вы хотите там работать
 Wer spricht in Ihrer Familie Deutsch?|Кто в вашей семье говорит по-немецки?|Meine Großmutter spricht gut Deutsch. Meine Kinder lernen es jetzt auch.|Моя бабушка хорошо говорит по-немецки. Теперь и мои дети его учат.|k
 @sound|Staat или Stadt|Перед одной согласной гласный обычно долгий, перед двумя короткий. Тяни первый и обрывай второй.|Ich bleibe zu Hause, denn den Film kenne ich schon.|Я останусь дома, потому что этот фильм я уже знаю.
 Staat|государство|Stadt|город
-den|этого|denn|потому что
+den|этого (кого?)|denn|потому что
 wen|кого|wenn|если
 Beet|грядка|Bett|кровать
 @sound|Miete или Mitte|Долгое ie тянется, короткое i звучит быстро и чуть ближе к «э». То же с o, ö и ü.|In der Mitte vom Monat bezahle ich die Miete.|В середине месяца я плачу за квартиру.
@@ -142,7 +142,7 @@ Fichte|ель|fischte|ловил рыбу
 Löcher|дыры|Löscher|огнетушитель
 Männchen|человечек|Menschen|люди
 @sound|singen или sinken|Ng — один звук в нос, без «г» в конце. Nk звучит с чётким «к».|Wir stehen in einer langen Schlange und singen.|Мы стоим в длинной очереди и поём.
-singen|петь|sinken|падать
+singen|петь|sinken|опускаться
 Schlange|очередь|schlanke|стройная
 lange|долго|Lande|приземлись
 enge|узкая|Ende|конец

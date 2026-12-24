@@ -201,3 +201,6 @@ Sie möchten für Ihre Freunde einen Spieleabend machen. Besprechen Sie Tag, Ort
 Sie möchten zusammen ein Konzert besuchen. Besprechen Sie Musik, Termin, Karten, Weg und den Abend danach.|Вы хотите вместе сходить на концерт. Обсудите музыку, дату, билеты, дорогу и вечер после концерта.
 In Ihrer Firma soll es eine Weihnachtsfeier geben. Besprechen Sie Termin, Ort, Essen, Programm und Kosten.|В вашей фирме планируют рождественский праздник. Обсудите дату, место, еду, программу и расходы.
 Ihr Deutschkurs möchte einen Abend mit Essen aus verschiedenen Ländern machen. Besprechen Sie Termin, Raum, Gerichte, Einkauf und Abwasch.|Ваша группа немецкого хочет устроить вечер с блюдами разных стран. Обсудите дату, помещение, блюда, покупки и мытьё посуды.
+Meine Familie und meine Kindheit|Моя семья и моё детство
+Die Geschichte meiner Familie|История моей семьи
+Ein neuer Alltag in Deutschland|Новая жизнь в Германии

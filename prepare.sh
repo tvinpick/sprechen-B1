@@ -5,7 +5,7 @@ mkdir -p local
 cd local
 fetch(){
   if [ ! -f "$1" ]; then
-    curl -fsSL --retry 2 -o "$1.part" "$3"
+    curl -fsSL --retry 8 --retry-delay 15 --retry-all-errors -o "$1.part" "$3"
     mv "$1.part" "$1"
   fi
   echo "$2  $1" | sha256sum --check

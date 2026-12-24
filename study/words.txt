@@ -65,7 +65,7 @@ Unterricht|der||урок, занятие
 Klasse|die|Klassen|класс
 Note|die|Noten|оценка
 Hausaufgabe|die|Hausaufgaben|домашнее задание
-Fach|das|Fächer|предмет
+Fach|das|Fächer|предмет (в школе)
 Uniform|die|Uniformen|форма
 Prüfung|die|Prüfungen|экзамен
 Kurs|der|Kurse|курс
@@ -89,7 +89,7 @@ Feierabend|der||конец рабочего дня
 Pause|die|Pausen|перерыв
 Vertretung|die|Vertretungen|замена на работе
 Verantwortung|die||ответственность
-Entscheidung|die|Entscheidungen|решение
+Entscheidung|die|Entscheidungen|решение (выбор)
 Haushalt|der|Haushalte|домашнее хозяйство
 Hausarbeit|die|Hausarbeiten|домашняя работа
 Müll|der||мусор
@@ -167,7 +167,7 @@ Bewegung|die|Bewegungen|движение
 Ernährung|die||питание
 Spaziergang|der|Spaziergänge|прогулка
 Verein|der|Vereine|клуб, общество
-Mannschaft|die|Mannschaften|команда
+Mannschaft|die|Mannschaften|команда (в спорте)
 Ziel|das|Ziele|цель
 Angst|die|Ängste|страх
 Geduld|die||терпение
@@ -182,15 +182,15 @@ Möglichkeit|die|Möglichkeiten|возможность
 Unterschied|der|Unterschiede|разница
 Mischung|die|Mischungen|смесь, сочетание
 Grund|der|Gründe|причина
-Vorschlag|der|Vorschläge|предложение
-Lösung|die|Lösungen|решение
+Vorschlag|der|Vorschläge|предложение (идея)
+Lösung|die|Lösungen|решение (задачи)
 Plan|der|Pläne|план
 Heimat|die||родина
 Sprache|die|Sprachen|язык
 Muttersprache|die|Muttersprachen|родной язык
 Gespräch|das|Gespräche|разговор
 Wort|das|Wörter|слово
-Satz|der|Sätze|предложение
+Satz|der|Sätze|предложение (фраза)
 Geschichte|die|Geschichten|история
 Unterlagen|die||документы
 Geburtsurkunde|die|Geburtsurkunden|свидетельство о рождении

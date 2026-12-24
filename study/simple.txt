@@ -29,7 +29,7 @@ Ist Ihr Weg zur Arbeit lang?|До работы вам далеко?|Ja, fast ein
 Was ist im Büro besser?|Чем лучше в офисе?|Dort helfen mir die Kollegen.|Там мне помогают коллеги.
 Wie sprechen Sie mit den Kollegen?|Как вы общаетесь с коллегами?|Wir telefonieren jeden Morgen.|Мы созваниваемся каждое утро.
 Ist es bei Ihnen zu Hause ruhig?|У вас дома тихо?|Nicht immer, ich habe Kinder.|Не всегда, у меня дети.
-Sind Sie zu Hause nicht allein?|Вам дома не одиноко?|Manchmal schon.|Иногда бывает.
+Fühlen Sie sich zu Hause allein?|Вам дома одиноко?|Manchmal schon.|Иногда бывает.
 @sports
 Machen Sie Sport?|Вы занимаетесь спортом?|Ja, ich laufe mit einem Freund.|Да, бегаю с другом.
 Warum laufen Sie zusammen?|Почему вы бегаете вместе?|Zusammen macht es mehr Spaß.|Вместе веселее.
@@ -137,13 +137,13 @@ Essen Sie Fleisch?|Вы едите мясо?|Ja, aber nicht jeden Tag.|Да, н�
 Warum essen Sie wenig Fleisch?|Почему вы едите мало мяса?|Zu viel Fleisch ist nicht gesund.|Слишком много мяса вредно.
 Kochen Sie manchmal ohne Fleisch?|Вы иногда готовите без мяса?|Ja, zum Beispiel Gemüsesuppe.|Да, например овощной суп.
 Ist das gesund?|Это полезно?|Ja, wenn man viel Gemüse isst.|Да, если есть много овощей.
-Was essen Gäste ohne Fleisch?|Что едят гости, которые не едят мяса?|Ich mache Nudeln mit Käse.|Готовлю макароны с сыром.
+Und wenn ein Gast kein Fleisch isst?|А если гость не ест мясо?|Ich mache Nudeln mit Käse.|Готовлю макароны с сыром.
 Sollen Kinder Fleisch essen?|Детям нужно есть мясо?|Ein bisschen, denke ich.|Немного, я думаю.
 Ist ein Tag ohne Fleisch gut?|День без мяса – это хорошо?|Ja, das finde ich gut.|Да, по-моему, хорошо.
 @mama
 Wohnen Sie bei Ihren Eltern?|Вы живёте с родителями?|Nein, nicht mehr.|Нет, уже нет.
 Warum wohnen junge Leute zu Hause?|Почему молодые живут дома?|Die Wohnungen sind zu teuer.|Квартиры слишком дорогие.
-Wann haben Sie eine Wohnung gehabt?|Когда у вас появилась своя квартира?|Mit zweiundzwanzig Jahren.|В двадцать два года.
+Wann hatten Sie Ihre erste Wohnung?|Когда у вас появилась своя квартира?|Mit zweiundzwanzig Jahren.|В двадцать два года.
 Was ist nicht gut?|Что плохо?|Man lernt nicht alles selbst.|Не учишься делать всё сам.
 Gibt es oft Streit?|Часто ли ссорятся?|Manchmal, zum Beispiel über die Küche.|Иногда, например из-за кухни.
 Sollen die Kinder etwas bezahlen?|Дети должны что-то платить?|Ja, einen kleinen Teil.|Да, небольшую часть.
@@ -239,7 +239,7 @@ Mögen Sie Schulen nur für Mädchen?|Вам нравятся школы тол�
 @music
 Macht Ihr Kind einen Kurs?|Ваш ребёнок ходит на занятия?|Ja, einmal pro Woche.|Да, раз в неделю.
 Was ist daran gut?|Что в этом хорошего?|Die Kinder haben Spaß.|Детям весело.
-Spielen Sie Musik?|Вы на чём-нибудь играете?|Ja, ein bisschen Gitarre.|Да, немного на гитаре.
+Spielen Sie ein Instrument?|Вы на чём-нибудь играете?|Ja, ein bisschen Gitarre.|Да, немного на гитаре.
 Wie viele Kurse sind gut?|Сколько занятий хорошо?|Zwei sind genug.|Двух достаточно.
 Und wenn das Kind nicht mehr will?|А если ребёнок больше не хочет?|Dann frage ich, warum.|Тогда спрашиваю почему.
 Kosten die Kurse viel?|Занятия дорогие?|Ein Sportverein ist nicht teuer.|Спортивный клуб недорогой.
@@ -250,7 +250,7 @@ Warum im Internet?|Почему в интернете?|Man hat sonst wenig Zeit.
 Kennen Sie so eine Familie?|Вы знаете такую семью?|Ja, meine Cousine und ihr Mann.|Да, двоюродная сестра и её муж.
 Haben Sie Angst davor?|Вы этого боитесь?|Ein bisschen. Man muss vorsichtig sein.|Немного. Нужно быть осторожным.
 Wo trifft man sich zuerst?|Где встретиться в первый раз?|In einem Café.|В кафе.
-Geht Liebe auch weit weg?|Возможна ли любовь на расстоянии?|Ja, aber es ist schwer.|Да, но это трудно.
+Geht Liebe auch, wenn man weit weg wohnt?|Возможна ли любовь на расстоянии?|Ja, aber es ist schwer.|Да, но это трудно.
 Sagen alle die Wahrheit?|Все говорят правду?|Nein, leider nicht.|Нет, к сожалению.
 @trip
 Hast du am Samstag Zeit?|У тебя есть время в субботу?|Ja, am Samstag kann ich.|Да, в субботу могу.
@@ -310,7 +310,7 @@ Was fehlt Ihnen hier?|Чего вам здесь не хватает?|Meine Freu
 @about2
 Woher kommen Sie?|Откуда вы?|Ich komme aus Kasachstan.|Я из Казахстана.
 Wann stehen Sie auf?|Когда вы встаёте?|Um sechs Uhr.|В шесть часов.
-Was haben Sie am Sonntag gemacht?|Что вы делали в воскресенье?|Ich war mit der Familie im Park.|Был с семьёй в парке.
+Was haben Sie am Sonntag gemacht?|Что вы делали в воскресенье?|Ich war mit der Familie im Park.|Гуляли всей семьёй в парке.
 Was machen Sie am Samstag?|Что вы делаете в субботу?|Ich besuche meine Tante.|Еду в гости к тёте.
 Ist der Kurs weit?|До курса далеко?|Nein, zwanzig Minuten mit dem Bus.|Нет, двадцать минут на автобусе.
 Was lesen Sie gern?|Что вы любите читать?|Kurze Geschichten.|Короткие рассказы.
@@ -411,7 +411,7 @@ Haben Sie immer Geld dabei?|У вас всегда есть с собой ден
 Bekommt Ihr Kind Geld?|Ваш ребёнок получает деньги?|Ja, jede Woche ein bisschen.|Да, каждую неделю понемногу.
 Bezahlen Ihre Eltern mit Karte?|Ваши родители платят картой?|Nein, sie bezahlen lieber bar.|Нет, лучше наличными.
 @used
-Kaufen Sie alte Sachen?|Вы покупаете подержанные вещи?|Ja, Möbel kaufe ich gern alt.|Да, мебель люблю покупать подержанную.
+Kaufen Sie gebrauchte Sachen?|Вы покупаете подержанные вещи?|Ja, Möbel kaufe ich gern gebraucht.|Да, мебель люблю покупать подержанную.
 Wo kaufen Sie sie?|Где вы их покупаете?|Auf dem Flohmarkt.|На блошином рынке.
 Ist Ihr Handy neu?|Ваш телефон новый?|Ja, ich möchte eine Garantie.|Да, мне нужна гарантия.
 Verkaufen Sie etwas?|Вы что-нибудь продаёте?|Ja, das alte Fahrrad.|Да, старый велосипед.
@@ -471,7 +471,7 @@ Und Sie als Kind?|А вы в детстве?|Ich habe gern Volleyball gespielt.|
 Was können andere Kinder machen?|Что могут делать другие дети?|Sie können tanzen.|Могут танцевать.
 Was machen Sie heute?|Чем вы занимаетесь сейчас?|Ich gehe schwimmen.|Хожу плавать.
 @uniform
-Trägt Ihr Kind eine Uniform?|Ваш ребёнок носит форму?|Nein, in Deutschland nicht.|Нет, в Германии нет.
+Trägt Ihr Kind eine Uniform?|Ваш ребёнок носит форму?|Ja, in der Schule schon.|Да, в школе носит.
 Kostet sie viel?|Она дорогая?|Ja, man braucht jedes Jahr eine neue.|Да, каждый год нужна новая.
 Lachen Kinder über Kleidung?|Дети смеются над одеждой?|Manchmal ja, leider.|Иногда да, к сожалению.
 Was tragen Sie bei der Arbeit?|Что вы носите на работе?|Eine Hose und feste Schuhe.|Брюки и прочную обувь.
@@ -511,12 +511,12 @@ Was nehmen Sie mit?|Что вы берёте с собой?|Eine Lampe und warme
 Gehen Sie auch ins Hotel?|В гостиницу вы тоже ездите?|Ja, dort ist das Bett besser.|Да, там кровать лучше.
 Und im Winter?|А зимой?|Nein, das ist mir zu kalt.|Нет, для меня это холодно.
 @siblings
-Haben Sie Geschwister?|У вас есть братья или сёстры?|Ja, einen Bruder.|Да, брат.
+Haben Sie Geschwister?|У вас есть братья или сёстры?|Ja, zwei Brüder.|Да, два брата.
 Hatten Sie oft Streit?|Вы часто ссорились?|Ja, über Spielzeug.|Да, из-за игрушек.
 Ist ein Kind allein glücklich?|Счастлив ли один ребёнок?|Ja, wenn es Freunde hat.|Да, если у него есть друзья.
 Wie viele Kinder sind schön?|Сколько детей хорошо?|Zwei oder drei.|Двое или трое.
 @fathers
-Waren Sie mit dem Baby zu Hause?|Вы сидели дома с малышом?|Ja, zwei Monate.|Да, два месяца.
+Waren Sie mit dem Baby zu Hause?|Вы сидели дома с малышом?|Ja, drei Wochen.|Да, три недели.
 Was sagt Ihr Chef?|Что говорит ваш начальник?|Er findet das gut.|Он считает, что это хорошо.
 Können Väter das auch?|Отцы тоже так могут?|Natürlich, sie lernen es schnell.|Конечно, они быстро учатся.
 Wer war zu Hause, als Sie klein waren?|Кто был дома, когда вы были маленьким?|Meine Oma.|Бабушка.
@@ -662,7 +662,7 @@ Wer bringt das Essen mit?|Кто принесёт еду?|Jede Familie bringt et
 Was spielen die Kinder?|Во что поиграют дети?|Sie spielen Fußball.|Сыграют в футбол.
 Wie laden wir die Leute ein?|Как мы пригласим людей?|Ich schreibe einen Zettel.|Я напишу объявление.
 Wie lange spielt die Musik?|До скольки будет музыка?|Bis zehn Uhr.|До десяти.
-Müssen wir die Stadt fragen?|Нужно спрашивать у города?|Ja, ich rufe morgen an.|Да, завтра позвоню.
+Müssen wir die Stadt fragen?|Нужно спросить в администрации?|Ja, ich rufe morgen an.|Да, завтра позвоню.
 Und bei Regen?|А в дождь?|Dann feiern wir in der Garage.|Тогда празднуем в гараже.
 @bikes
 Wohin fahren wir?|Куда поедем?|An einen Fluss.|К реке.
@@ -854,7 +854,7 @@ Ist Urlaub teuer?|Отпуск дорогой?|Nein, ein Tag am See kostet nicht
 Wo wohnt Heike?|Где живёт Хайке?|Sie wohnt auf dem Land.|Она живёт в деревне.
 Mögen Sie die Großstadt?|Вы любите большой город?|Nein, sie ist mir zu laut.|Нет, для меня там шумно.
 Ist die Miete dort billig?|Аренда там дешёвая?|Ja, aber man braucht ein Auto.|Да, но нужна машина.
-Wie groß war Ihr Ort?|Каким большим было ваше место?|Ganz klein, jeder kannte jeden.|Совсем маленьким, все всех знали.
+Wie groß war Ihr Ort?|Насколько большим был ваш посёлок?|Ganz klein, jeder kannte jeden.|Совсем маленьким, все всех знали.
 Was sagen wir zusammen?|Что мы скажем вместе?|Mit Kindern ist das Land schön.|С детьми в деревне хорошо.
 @phomework
 Was sagt Birgit?|Что говорит Биргит?|Sie findet Hausaufgaben gut.|Она за домашние задания.
@@ -896,7 +896,7 @@ Wo steht, dass es Bio ist?|Где написано, что это био?|Auf de
 Ist Bio gesund?|Био полезно?|Ich glaube schon.|Думаю, да.
 Wo kaufen Sie Gemüse?|Где вы покупаете овощи?|Am Samstag auf dem Markt.|В субботу на рынке.
 @solotrip
-Fahren Sie gern allein weg?|Вы любите уезжать одни?|Nein, lieber mit Freunden.|Нет, лучше с друзьями.
+Fahren Sie gern allein weg?|Вы любите уезжать в одиночку?|Nein, lieber mit Freunden.|Нет, лучше с друзьями.
 Haben Sie Angst?|Вам страшно?|Ja, ein bisschen.|Да, немного.
 Ist das Hotel teuer?|Гостиница дорогая?|Ja, für eine Person schon.|Да, для одного дорого.
 Wohin möchten Sie fahren?|Куда вы хотите поехать?|Ich möchte ans Meer.|Хочу на море.
@@ -918,7 +918,7 @@ Was hilft beim Lernen?|Что помогает учиться?|Zeit und eine kle
 @oldage
 Wohnen Ihre Großeltern allein?|Ваши бабушка и дедушка живут одни?|Nein, bei meiner Tante.|Нет, у моей тёти.
 Ist ein Aufzug wichtig?|Лифт важен?|Ja, sehr wichtig.|Да, очень важен.
-Wer hilft den Eltern?|Кто помогает родителям?|Meine Schwester und ich.|Моя сестра и я.
+Wer hilft den Eltern?|Кто помогает родителям?|Meine Schwester und ich.|Мы с сестрой.
 Möchten Sie mit Freunden wohnen?|Вы хотели бы жить с друзьями?|Ja, das wäre schön.|Да, было бы хорошо.
 @extreme
 Machen Sie Sport?|Вы занимаетесь спортом?|Ja, ich laufe im Park.|Да, бегаю в парке.
@@ -930,7 +930,7 @@ Hast du am Samstag Zeit?|У тебя есть время в субботу?|Ja, 
 Wer hilft uns?|Кто нам поможет?|Die Nachbarn aus dem Haus.|Соседи по дому.
 Was brauchen wir?|Что нам нужно?|Handschuhe und Säcke.|Перчатки и мешки.
 Wo treffen wir uns?|Где встретимся?|Um zehn am Eingang.|В десять у входа.
-Wer holt den Müll?|Кто заберёт мусор?|Die Stadt, am Montag.|Город, в понедельник.
+Wer holt den Müll?|Кто заберёт мусор?|Die Stadt, am Montag.|Городская служба, в понедельник.
 Kommen auch Kinder?|Дети тоже придут?|Ja, mit ihren Eltern.|Да, с родителями.
 Und wenn es regnet?|А если пойдёт дождь?|Dann machen wir es später.|Тогда сделаем позже.
 @guest

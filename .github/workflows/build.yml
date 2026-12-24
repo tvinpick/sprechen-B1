@@ -32,7 +32,7 @@ jobs:
             echo "Signed with the permanent key $found"
           else echo "::warning::No KEYP12: this build cannot update an installed app"; fi
       - name: Page and list of sentences
-        run: python3 study/data.py && node study/speech.js && node tests/talk.js
+        run: python3 study/data.py && node study/speech.js && node tests/talk.js && node tests/pairs.js
       # Recordings live in the voice branch, so only new sentences are recorded.
       - name: Restore recordings
         run: |
@@ -47,8 +47,8 @@ jobs:
           set -euo pipefail
           for x in de:thorsten/medium/de_DE-thorsten-medium partner:kerstin/low/de_DE-kerstin-low; do
             base=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/de/de_DE/${x#*:}.onnx
-            curl -fsSL --retry 3 -o "local/${x%%:*}.onnx" "$base"
-            curl -fsSL --retry 3 -o "local/${x%%:*}.onnx.json" "$base.json"
+            curl -fsSL --retry 8 --retry-delay 15 --retry-all-errors -o "local/${x%%:*}.onnx" "$base"
+            curl -fsSL --retry 8 --retry-delay 15 --retry-all-errors -o "local/${x%%:*}.onnx.json" "$base.json"
           done
           sha256sum local/*.onnx
           python3 study/voice.py
@@ -56,7 +56,7 @@ jobs:
           base=https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx
           for x in online:streaming-zipformer-de-kroko-2025-08-06 offline:nemo-fast-conformer-transducer-en-de-es-fr-14288-int8; do
             mkdir -p "local/clear/${x%%:*}"
-            curl -fsSL --retry 3 "$base-${x#*:}.tar.bz2" | tar -xj -C "local/clear/${x%%:*}" --strip-components 1
+            curl -fsSL --retry 8 --retry-delay 15 --retry-all-errors "$base-${x#*:}.tar.bz2" | tar -xj -C "local/clear/${x%%:*}" --strip-components 1
           done
           python3 study/clear.py
           cp -r local/voice "$RUNNER_TEMP/voice" && cd "$RUNNER_TEMP/voice"

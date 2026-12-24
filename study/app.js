@@ -449,9 +449,9 @@ blitz(){
 },
 // Part three of the Goethe exam: hear a talk, praise a detail and ask, then answer a question
 fbDo(){
- const t=by[view.k],h=view.said,talk=t.slides.slice(1,4).map(v=>v[1]).join(' '),q=t.a[0];progress(Math.min(view.i+1,3),3);
+ const t=by[view.k],h=view.said,talk=t.slides.slice(1).map(v=>v[1]).join(' '),q=t.a[0];progress(Math.min(view.i+1,3),3);
  const mic_=(label,fn)=>canHear()?micBox(label,`micTap(this,h=>swap({said:h}))`):'';
- if(view.i===0)return ['',`${scene(t,'wide')}<h1 class="ask lead">${esc(t.t)}</h1><p class="sub">Партнёр рассказывает. Слушай и запомни одну деталь. Можно записать одно слово.</p><section class="card" data-say data-auto>${sounds_()}${tabs([['said','Показать текст','text',`<p class="said" lang="de">${esc(talk)}</p>`],T.ru(ruText(t.slides.slice(1,4).map(v=>v[2]).join(' ')))])}<div hidden>${de(talk,'hide')}</div></section>`,main('Послушал','swap({i:1,said:null})')];
+ if(view.i===0)return ['',`${scene(t,'wide')}<h1 class="ask lead">${esc(t.t)}</h1><p class="sub">Партнёр рассказывает. Слушай и запомни одну деталь. Можно записать одно слово.</p><section class="card" data-say data-auto>${sounds_()}${tabs([['said','Показать текст','text',`<p class="said" lang="de">${esc(talk)}</p>`],T.ru(ruText(t.slides.slice(1).map(v=>v[2]).join(' ')))])}<div hidden>${de(talk,'hide')}</div></section>`,main('Послушал','swap({i:1,said:null})')];
  if(view.i===1){
   const s=clean(h?.text);
   return ['',`<div class="topic">${cover(t.id,'small')}<b>${esc(t.t)}</b></div><h1 class="ask">Твой отзыв и вопрос</h1>${flow('fb')}${h?`${h.text!==undefined?`<section class="card">${freeBox(h)}${h.text?`<div class="check">${checks.fb.slice(0,2).map(([a,,r])=>`<p class="point ${r.test(s)?'on':''}"><i>${ic('yes',16)}</i><span>${a}</span></p>`).join('')}</div>`:''}<div class="sounds">${replayPill()}</div></section>`:''}<p class="or">Пример</p>${bubble('me',`${lines_(praise(t),t)}${sounds()}${tabs([T.ru(ruText(praiseRu(t)))])}`)}`
