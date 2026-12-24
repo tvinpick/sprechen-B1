@@ -146,11 +146,11 @@ with sync_playwright() as pw:
     assert speech[p.evaluate('calls.at(-1)[0]')]=='Ich komme aus Kasachstan.'
     p.click(big);assert p.evaluate("view.page==='blitz'&&view.list.length===10&&new Set(view.list.map(x=>x[0])).size===10")
     # Sounds: eight words, one mistake, the best result stays
-    p.evaluate("home();open_('ears')");p.locator('.row').nth(3).click();p.click(big);voices=set()
+    p.evaluate("home();open_('ears')");p.locator('.row').nth(3).click();p.click(big)
     for i in range(8):
-        k=p.evaluate('view.q[view.i][1]');c=p.evaluate('calls.at(-1)[0]');voices.add(p.locator('.hear[data-voice]').count());w=p.locator('.words2 button b').nth(k).inner_text()
+        k=p.evaluate('view.q[view.i][1]');c=p.evaluate('calls.at(-1)[0]');w=p.locator('.words2 button b').nth(k).inner_text()
         assert speech[c]==w and not p.locator(big).count();p.locator('.words2 button').nth(k if i else 1-k).click();assert p.locator('.words2 .good').count()==1 and p.locator('.words2 .wrong').count()==(0 if i else 1);p.click(big)
-    assert voices=={0,1} and '7 из 8' in p.inner_text('h1') and p.evaluate("JSON.parse(box).ears[3]===7");p.click(big);assert p.evaluate("view.page==='ears'")
+    assert '7 из 8' in p.inner_text('h1') and p.evaluate("JSON.parse(box).ears[3]===7");p.click(big);assert p.evaluate("view.page==='ears'")
     # 3. Voice: the first phrase plays by itself, a tap plays one sentence, a button plays the block, a second tap stops it
     p.evaluate("st.tapped=false;home();openTheme('kita');openStep('speech')");assert speech[p.evaluate('calls.at(-1)[0]')]==p.locator('.say .s').first.inner_text()
     p.evaluate('spoken(calls.at(-1)[2],false)');assert not p.inner_text('#toast') and not p.locator('.s.on').count()

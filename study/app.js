@@ -455,8 +455,8 @@ earDo(){
  if(view.i<0)return [t,`<section class="card"><p class="rule">${esc(rule)}</p></section><h2>Послушай пары</h2>${pairs.map(([a,ar,b,br])=>`<section class="card two-words">${pair(a,ar)}${pair(b,br)}</section>`).join('')}`,main('Проверить слух','earNew()')];
  const n=view.q.length;
  if(view.i>=n)return ['',cheer(`${view.good} из ${n}`,view.good>6?'Ты хорошо слышишь разницу':'Послушай пары медленно и попробуй ещё раз')+`<h2>Теперь скажи сам</h2><section class="card" data-say>${de(s,'mid')}${ruText(sr)}${sounds()}</section><p class="note">${esc(rule)}</p>${second('Ещё раз','earNew()')}`,main('Другие звуки','back()','yes')];
- const [p,side_,who]=view.q[view.i],[a,ar,b,br]=pairs[p],done=view.pick!==undefined;progress(view.i+(done?1:0),n);
- return ['',`<div class="exercise"><h1 class="ask">${done?view.pick===side_?'Верно!':'Это другое слово':'Какое слово звучит?'}</h1><div class="hear" data-say data-auto ${who?'data-voice="p"':''}>${ear()}${ear(1)}<p lang="de" class="de hide"><span class="s">${side_?b:a}</span></p></div>
+ const [p,side_]=view.q[view.i],[a,ar,b,br]=pairs[p],done=view.pick!==undefined;progress(view.i+(done?1:0),n);
+ return ['',`<div class="exercise"><h1 class="ask">${done?view.pick===side_?'Верно!':'Это другое слово':'Какое слово звучит?'}</h1><div class="hear" data-say data-auto>${ear()}${ear(1)}<p lang="de" class="de hide"><span class="s">${side_?b:a}</span></p></div>
  <div class="choice text words2">${[[a,ar],[b,br]].map(([w,r],j)=>`<button class="${done?j===side_?'good':j===view.pick?'wrong':'':''}" onclick="earPick(${j})"><b lang="de">${w}</b><small>${esc(r)}</small></button>`).join('')}</div>
  ${done?`<h2>Сравни</h2><section class="card two-words">${pair(a,ar)}${pair(b,br)}</section>`:''}</div>`,done?main('Дальше','swap({i:view.i+1,pick:undefined})'):'']
 },
@@ -657,11 +657,10 @@ function hardNext(){
  if(view.i+1===rows.length){(st.steps['hard-'+k]??={}).read=1;save()}
  swap({i:view.i+1,said:null})
 }
-// Eight words, spoken by both voices in turn
+// Eight words. Only the man's voice: the woman's voice blurs the vowels of single words
 function earNew(){
  const n=training.sound[view.g][4].length,q=[];
- while(q.length<8){const p=q.length%n;q.push([p,Math.random()<.5?0:1,q.length%2])}
- for(let i=7;i>0;i--){const j=Math.floor(Math.random()*(i+1));[q[i],q[j]]=[q[j],q[i]]}
+ while(q.length<8){const left=[...Array(n).keys()].filter(p=>!q.slice(-Math.min(n-1,3)).some(x=>x[0]===p));q.push([left[Math.floor(Math.random()*left.length)],Math.random()<.5?0:1])}
  swap({q,i:0,good:0,pick:undefined})
 }
 function earPick(j){

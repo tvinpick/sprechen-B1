@@ -23,9 +23,9 @@ Ich wohne auf dem Dorf, dort kennt jeder jeden.|Я живу в деревне, �
 Unsere Wohnung hat drei Zimmer und einen Balkon.|В нашей квартире три комнаты и балкон.
 Wir wohnen in einem Haus mit einem kleinen Garten.|Мы живём в доме с маленьким садом.
 @me|family|Семья|family
-Ich bin verheiratet, und wir haben ein Kind.|У меня есть семья и один ребёнок.
-Ich bin verheiratet, und wir haben zwei Kinder.|У меня есть семья и двое детей.
-Ich bin verheiratet, aber Kinder haben wir noch nicht.|У меня есть семья, но детей пока нет.
+Ich bin verheiratet, und wir haben ein Kind.|Я в браке, у нас один ребёнок.
+Ich bin verheiratet, und wir haben zwei Kinder.|Я в браке, у нас двое детей.
+Ich bin verheiratet, aber Kinder haben wir noch nicht.|Я в браке, но детей пока нет.
 Ich habe eine Tochter, sie geht schon in die Schule.|У меня дочь, она уже ходит в школу.
 Ich habe einen Sohn, er geht noch in den Kindergarten.|У меня сын, он ещё ходит в детский сад.
 Meine Kinder sind schon erwachsen.|Мои дети уже взрослые.
@@ -88,13 +88,13 @@ Staat|государство|Stadt|город
 den|этого|denn|потому что
 wen|кого|wenn|если
 Beet|грядка|Bett|кровать
-raten|советовать|Ratten|крысы
-@sound|Miete или Mitte|Долгое ie тянется, короткое i звучит быстро и чуть ближе к «э». То же с o и u.|In der Mitte vom Monat bezahle ich die Miete.|В середине месяца я плачу за квартиру.
+Schal|шарф|Schall|звук
+@sound|Miete или Mitte|Долгое ie тянется, короткое i звучит быстро и чуть ближе к «э». То же с o, ö и ü.|In der Mitte vom Monat bezahle ich die Miete.|В середине месяца я плачу за квартиру.
 Miete|аренда|Mitte|середина
 ihn|его|in|в, внутри
-bieten|предлагать|bitten|просить
+Höhle|пещера|Hölle|ад, преисподняя
 Ofen|печь|offen|открыто
-Mus|пюре|muss|должен
+fühlen|чувствовать|füllen|наполнять
 @sound|Mutter или Mütter|Скажи «и» и округли губы, как для «у». Две точки меняют число или время.|Meine Brüder backen Kuchen in der Küche.|Мои братья пекут пироги на кухне.
 Mutter|мать|Mütter|матери
 Bruder|брат|Brüder|братья
@@ -110,11 +110,9 @@ große|большая|Größe|размер
 Ofen|печь|Öfen|печи
 @sound|vier или für|Губы решают всё: растянуты — это i, вытянуты вперёд — это ü.|Ich brauche vier Karten für die Kinder.|Мне нужно четыре билета для детей.
 vier|четыре|für|для
-Tier|животное|Tür|дверь
 spielen|играть|spülen|мыть посуду
 liegen|лежать|lügen|лгать
 Kissen|подушка|küssen|целовать
-Kiste|ящик|Küste|побережье
 @sound|kennen или können|При e губы спокойны, при ö вытянуты вперёд.|Kennen Sie den Weg, und können Sie mir helfen?|Вы знаете дорогу и можете мне помочь?
 kennen|знать|können|мочь
 lesen|читать|lösen|решать
@@ -123,7 +121,6 @@ Meere|моря|Möhre|морковь
 Hefe|дрожжи|Höfe|дворы
 @sound|Haus или aus|Немецкое h — лёгкий выдох, как на холодное стекло. Русское «х» слишком грубое.|Mein Hund ist hier im Haus.|Моя собака здесь, в доме.
 Haus|дом|aus|из, от
-Hund|собака|und|и (союз)
 hier|здесь|ihr|вы, ребята
 Hände|руки|Ende|конец
 heiß|горячий|Eis|лёд
