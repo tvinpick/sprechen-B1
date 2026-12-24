@@ -33,6 +33,7 @@ check="""()=>{const h=document.querySelector('#root').textContent,bad=[];
  for(const x of document.querySelectorAll('.say'))if(!x.querySelector('.art'))bad.push('sentence without picture');
  for(const t of document.querySelectorAll('.tab span,.node b,.flow small'))if(t.scrollWidth>t.clientWidth+1&&getComputedStyle(t).display!=='inline')bad.push('cut '+t.textContent);
  for(const t of document.querySelectorAll('.tab')){const r=t.getBoundingClientRect(),q=t.firstElementChild.nextElementSibling.getBoundingClientRect();if(q.width&&(q.left<r.left||q.right>r.right))bad.push('tab text '+t.textContent)}
+ const cut=document.createRange();for(const t of document.querySelectorAll('.tile b,h1,h2')){const n=t.lastChild;if(n?.nodeType===3)for(const m of n.data.matchAll(/[A-Za-zА-яЁёÄÖÜäöüß]{9,}/g)){cut.setStart(n,m.index);cut.setEnd(n,m.index+m[0].length);if(new Set([...cut.getClientRects()].map(r=>Math.round(r.top))).size>1)bad.push('broken word '+m[0])}}
  for(const s of document.querySelectorAll('.s'))seen.add(clip(s.textContent,s.closest('[data-voice]')?.dataset.voice)+'|'+voiced(s.textContent));
  return bad}"""
 with sync_playwright() as pw:
@@ -133,6 +134,16 @@ with sync_playwright() as pw:
     p.click(me+'.t-tip');assert p.locator(me+'.p-tip').is_visible() and not p.locator(me+'.p-ru').is_visible()
     p.click(big);assert p.locator(me+'.p-tip').is_visible() and p.locator(me+'.t-tip').get_attribute('aria-expanded')=='true'
     p.click(me+'.t-tip');assert not p.locator('.panel:visible').count()
+    # A simpler answer stands next to its own question, not next to the question of the exam
+    lone=p.evaluate("()=>{const bad=[];st.easy=false;for(const t of ranked){home();solo(t.id);const rows=dialog(t,false);for(let i=0;i<rows.length;i++){swap({i,said:null,reply:''});if(!document.querySelector('.p-easy').textContent.includes(rows[i].e[0]))bad.push([t.id,i])}}st.easy=true;return bad}");assert not lone,lone
+    # In the exam the partner's talk is another topic than mine, and the sample praises that talk
+    for _ in range(20):
+        got=p.evaluate("()=>{home();startExam('goethe');ex.i=ex.steps.length-1;render();return [theirs().id,ex.pick,document.querySelector('.p-eg').textContent.includes(sentences(praise(theirs()))[0]),document.querySelector('.p-said').textContent.length]}")
+        assert got[0]!=got[1] and got[2] and got[3]>200,got
+    p.evaluate("ex=null;st.name='Iwan';st.me={from:0,since:1,german:'Ich lerne mit einer App.'};home();open_('meTell')");assert 'Меня зовут Iwan. Я из Казахстана.' in p.locator('.p-ru').first.text_content() and 'Твоя фраза' in p.locator('.p-ru').first.text_content()
+    p.evaluate("st.name='';st.me={};home();open_('vocab');findWord('aus')");assert p.locator('#found .s').first.text_content().startswith('aus')
+    note=lambda said,sample:p.evaluate("([a,b])=>freeBox({text:a,sec:3},b).includes('class=\"note\"')",[said,sample])
+    assert note('ja gut','Ja, weil es dort ruhig ist und alles nah liegt.') and not note('ja das passt','Ja, das passt.') and not note('wann kommst du',None)
     # A talk from memory shows the picture and the first words, keeps silent and opens a sentence on a tap (reported by the user: no pictures there)
     p.evaluate("home();openTheme('kita');openStep('speech')");p.click('.pill.wide');n=p.evaluate('calls.length')
     assert p.locator('.slide>.stage').is_visible() and p.locator('.recall .start').count()==p.locator('.recall .say').count()>3 and not p.locator('.recall .de:visible').count()
@@ -243,7 +254,7 @@ with sync_playwright() as pw:
     for i in range(3):p.evaluate('swap({said:{}})');p.click(big)
     assert '1 из 5' in p.inner_text('#root') and p.evaluate("!!st.steps['hard-talker']")
     # Part three of Goethe: the talk sounds without its text, the praise and the question are recognised
-    p.evaluate("home();st.auto=true;open_('fbDo',{k:'garden',i:0})");n=len(p.evaluate("sentences(by.garden.slides.slice(1,4).map(v=>v[1]).join(' '))"));c=p.evaluate("calls.filter(c=>c!=='hush').at(-1)[0]")
+    p.evaluate("home();st.auto=true;open_('fbDo',{k:'garden',i:0})");n=len(p.evaluate("sentences(by.garden.slides.slice(1).map(v=>v[1]).join(' '))"));c=p.evaluate("calls.filter(c=>c!=='hush').at(-1)[0]")
     assert speech[c]==p.evaluate("sentences(by.garden.slides[1][1])[0]") and p.locator('[data-auto] .s').count()==n and not p.locator('.said:visible').count()
     p.click(big);p.click('.talkbtn');speak('das beispiel mit den tomaten hat mir gefallen wie oft sind sie im garten');assert p.locator('.check .on').count()==2;p.click(big)
     p.click('.talkbtn');speak('tomaten sind leicht');p.click(big);assert 'до 16 баллов' in p.inner_text('#root');p.evaluate('st.auto=false')
