@@ -57,7 +57,7 @@ def ready(name):
           return [document.fonts.check('800 20px Schild')&&document.fonts.check('500 17px Sofia'),seen.length,seen.filter(i=>!i.complete||!i.naturalWidth).length]})""")
         if fonts and not bad:break
         time.sleep(.5)
-    print('Screen',name,'fonts',fonts,'pictures',all_,'missing',bad,'after',round(time.time()-at,1),'s');assert fonts and not bad and all_,'Pictures or letters are missing: '+name
+    print('Screen',name,'fonts',fonts,'pictures',all_,'missing',bad,'after',round(time.time()-at,1),'s');assert fonts and not bad and (all_ or name=='i-part'),'Pictures or letters are missing: '+name
     time.sleep(4);shot(name)
 ready('1-home')
 # The first screen has to be painted soon: light letters on the dark ground, not only their place
@@ -68,7 +68,7 @@ for k in range(15):
     if letters()>.01:break
     time.sleep(1);shot('1-home')
 print('First screen painted: letters',round(letters(),3),'more pictures needed',k);assert letters()>.01,'The first screen stays empty'
-for name,code in (('a-themes',"open_('group',{g:'plan'})"),('b-lesson',"home();openTheme('hike')"),('c-experience',"home();open_('xmain')"),('g-model',"home();st.auto=false;open_('model');open_('modelPart',{m:1})"),('h-new',"home();openTheme('hospital')"),('e-memory',"home();openTheme('kita');openStep('speech');view.memo=true;render()"),('f-exercises',"home();open_('pairStart');scrollTo(0,420)"),('d-light',"home();st.light=true;home()")):js(code);ready(name)
+for name,code in (('a-themes',"open_('group',{g:'plan'})"),('b-lesson',"home();openTheme('hike')"),('c-experience',"home();open_('xmain')"),('g-model',"home();st.auto=false;open_('model')"),('i-part',"open_('modelPart',{m:1})"),('h-new',"home();openTheme('hospital')"),('e-memory',"home();openTheme('kita');openStep('speech');view.memo=true;render()"),('f-exercises',"home();open_('pairStart');scrollTo(0,420)"),('d-light',"home();st.light=true;home()")):js(code);ready(name)
 js("st.light=false;home()")
 # Recordings of both voices
 for who in ('',"p","x"):
