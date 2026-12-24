@@ -111,6 +111,7 @@ function wordsIn(text,most=6){
 }
 
 // Everything the woman's voice says: [text]. The man's voice reads the rest.
+const examinerGerman=()=>model.flatMap(m=>m[4]).filter(x=>x[0]==='e').map(x=>x[1]);
 function partnerGerman(){
  const out=Object.values(replies.du).concat(Object.values(replies.sie)).flat().map(x=>x[0]);
  for(const t of themes){
@@ -120,5 +121,6 @@ function partnerGerman(){
   for(const x of dialog(t,true))out.push(x.ask?x.v[1]:x.q)
  }
  for(const h of training.hard)out.push(...h[5].map(x=>x[0]));
+ out.push(...model.flatMap(m=>m[4]).filter(x=>x[0]==='a').map(x=>x[1]));
  return out.filter(Boolean)
 }

@@ -989,3 +989,69 @@ Wer schreibt die Liste?|Кто напишет список?|Das mache ich heute.
 Sind da Nüsse drin?|Там есть орехи?|Nein, keine Nüsse.|Нет, без орехов.
 Wer spült danach?|Кто потом моет посуду?|Wir alle zusammen.|Мы все вместе.
 Kommt deine Familie mit?|Твоя семья придёт?|Ja, sehr gern.|Да, с удовольствием.
+
+@shops
+Wo kaufen Sie ein?|Где вы делаете покупки?|Meistens im Supermarkt.|Чаще всего в супермаркете.
+Gibt es bei Ihnen noch kleine Läden?|У вас ещё есть маленькие магазины?|Ja, aber nicht viele.|Да, но немного.
+Was ist wichtig für Sie?|Что для вас важно?|Das Obst muss frisch sein.|Фрукты должны быть свежими.
+Schreiben Sie eine Liste?|Вы пишете список?|Ja, immer.|Да, всегда.
+
+@grades
+Sind Noten wichtig?|Оценки важны?|Ja, aber nicht für kleine Kinder.|Да, но не для маленьких детей.
+Und wenn die Note schlecht ist?|А если оценка плохая?|Dann üben wir zusammen.|Тогда мы занимаемся вместе.
+Geben Sie Geld für gute Noten?|Вы даёте деньги за хорошие оценки?|Nein, lieber ein Eis.|Нет, лучше мороженое.
+Geht es auch ohne Noten?|Можно и без оценок?|Ja, in der ersten Klasse.|Да, в первом классе.
+
+@games
+Spielt Ihr Kind am Computer?|Ваш ребёнок играет на компьютере?|Ja, eine Stunde am Tag.|Да, один час в день.
+Gibt es bei Ihnen Regeln?|У вас есть правила?|Ja, zuerst die Hausaufgaben.|Да, сначала уроки.
+Spielen Sie auch gern?|Вы тоже любите играть?|Nein, ich lese lieber.|Нет, я больше люблю читать.
+Soll man Spiele verbieten?|Нужно ли запрещать игры?|Nein, das hilft nicht.|Нет, это не поможет.
+
+@seaside
+Meer oder Berge?|Море или горы?|Ich mag die Berge.|Я люблю горы.
+Was machen Sie bei Regen?|Что вы делаете в дождь?|Dann lese ich ein Buch.|Тогда я читаю книгу.
+Wohnen Sie im Urlaub im Hotel?|В отпуске вы живёте в гостинице?|Nein, das ist zu teuer.|Нет, это слишком дорого.
+Wie viel Urlaub haben Sie?|Сколько у вас отпуска?|Vier Wochen im Jahr.|Четыре недели в году.
+
+@rent
+Haben Sie eine eigene Wohnung?|У вас своя квартира?|Nein, wir mieten.|Нет, мы снимаем.
+Ist es schwer, eine Wohnung zu finden?|Трудно найти квартиру?|Ja, die Preise sind hoch.|Да, цены высокие.
+Ist Ihre Wohnung groß?|Ваша квартира большая?|Nein, aber die Lage ist gut.|Нет, но расположение хорошее.
+Möchten Sie ein Haus?|Вы хотели бы дом?|Ja, mit einem Garten.|Да, с садом.
+
+@neighbors
+Kennen Sie Ihre Nachbarn?|Вы знаете своих соседей?|Ja, sie sind sehr nett.|Да, они очень приятные.
+Sind sie manchmal laut?|Они иногда шумят?|Nur am Wochenende.|Только по выходным.
+Was macht man als neuer Nachbar?|Что делают, когда вселились?|Man sagt freundlich Hallo.|Приветливо здороваются.
+Wohnen viele Leute im Haus?|В доме живёт много людей?|Nein, nur sechs Familien.|Нет, только шесть семей.
+
+@news
+Lesen Sie Zeitung?|Вы читаете газеты?|Nein, ich lese am Handy.|Нет, я читаю в телефоне.
+Was interessiert Sie?|Что вас интересует?|Sport und das Wetter.|Спорт и погода.
+Glauben Sie alles?|Вы верите всему?|Nein, nicht alles.|Нет, не всему.
+Hören Sie Nachrichten auf Deutsch?|Вы слушаете новости на немецком?|Ja, zehn Minuten am Morgen.|Да, десять минут утром.
+
+@brands
+Kaufen Sie teure Marken?|Вы покупаете дорогие марки?|Nein, das ist mir egal.|Нет, мне всё равно.
+Warum mögen Jugendliche Marken?|Почему подростки любят марки?|Alle in der Klasse haben sie.|Они есть у всех в классе.
+Wo kaufen Sie Kleidung?|Где вы покупаете одежду?|Im Kaufhaus.|В универмаге.
+Was tragen Sie gern?|Что вы любите носить?|Jeans und Pullover.|Джинсы и свитер.
+
+@hospital
+Hast du am Mittwoch Zeit?|У тебя есть время в среду?|Ja, nach dem Kurs.|Да, после занятий.
+Kaufen wir Blumen?|Купим цветы?|Nein, lieber ein Buch.|Нет, лучше книгу.
+Fahren wir mit dem Bus?|Поедем на автобусе?|Ja, um drei Uhr.|Да, в три часа.
+Wer ruft an?|Кто позвонит?|Ich rufe an.|Я позвоню.
+Wer kauft für ihn ein?|Кто купит ему продукты?|Das kann ich machen.|Это могу сделать я.
+Kommen alle mit?|Придут все?|Nein, nur wir zwei.|Нет, только мы вдвоём.
+Und wenn er schläft?|А если он спит?|Dann kommen wir später.|Тогда придём позже.
+
+@dinnerout
+Passt dir der letzte Kurstag?|Тебе подходит последний день курса?|Ja, sehr gut.|Да, вполне.
+Magst du türkisches Essen?|Ты любишь турецкую еду?|Ja, das schmeckt mir.|Да, мне вкусно.
+Wer reserviert den Tisch?|Кто закажет стол?|Ich rufe dort an.|Я туда позвоню.
+Wann treffen wir uns?|Когда встречаемся?|Um sechs Uhr.|В шесть часов.
+Wer bezahlt?|Кто платит?|Jeder für sich.|Каждый за себя.
+Was schenken wir ihr?|Что мы ей подарим?|Ein Foto von uns allen.|Фото всех нас.
+Kommen alle?|Придут все?|Nein, zwei haben keine Zeit.|Нет, двое не могут.

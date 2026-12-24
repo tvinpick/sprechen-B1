@@ -223,6 +223,12 @@ for part in Path('study/training.txt').read_text().strip().split('@')[1:]:
     # A last column k or d marks what fits only before or after moving to Germany
     assert len(top)==dict(me=3,follow=0,sound=4,hard=5)[kind] and all(len(x)==n or len(x)==n+1 and x[n] in ('k','d') for x in body),part[:200]
 assert not [x for x in [m[2] for m in training['me']]+[h[3] for h in training['hard']] if x not in signs]
+# A whole exam to listen to: [title, about, sign, topic to practise, [[who, German, Russian] or ['+', why it is good]]]
+model=[]
+for part in Path('study/model.txt').read_text().strip().split('@')[1:]:
+    top,*body=[l.split('|') for l in part.strip().split('\n')]
+    assert len(top)==4 and top[2] in signs and (not top[3] or top[3] in by_id) and all(len(x)==(2 if x[0]=='+' else 3) and x[0] in 'eat+' for x in body),part[:200]
+    model.append(top+[body])
 # The drawing of every topic as a ready picture
 pics={f.stem:base64.b64encode(f.read_bytes()).decode() for f in sorted(Path('study/shots').glob('*.webp'))}
 drawings=''.join(f'{f.stem} {hashlib.sha1(f.read_bytes()).hexdigest()[:12]}\n' for f in sorted(Path('study/scenes').glob('*.svg')))
@@ -231,10 +237,10 @@ assert not [a['id'] for a in all_topics if 'pic' not in a and a['id'] not in pic
 def build():
     css=Path('study/style.css').read_text().replace('HEAD_DATA',uri('src/www/head.woff','font/woff')).replace('TEXT_DATA',uri('src/www/text.woff','font/woff'))
     html=Path('study/page.html').read_text().replace('/*STYLES*/',css+''.join('.a-'+k+'{--i:url('+uri('study/signs/'+k+'.svg','image/svg+xml')+')}\n' for k in sorted(signs)))
-    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words),('BANK',bank),('VOCAB',vocab),('XP',xp),('TRAINING',training),('PICS',pics)]:
+    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words),('BANK',bank),('VOCAB',vocab),('XP',xp),('TRAINING',training),('MODEL',model),('PICS',pics)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Sofia Sans')[-1]+'</template></body>')
-    html=html.replace('/*TEXT*/',Path('study/text.js').read_text()).replace('/*TALK*/',Path('study/talk.js').read_text())
+    html=html.replace('/*TEXT*/',Path('study/text.js').read_text()).replace('/*TALK*/',Path('study/talk.js').read_text()).replace('/*GRAMMAR*/',Path('study/grammar.js').read_text())
     html=html.replace('/*CODE*/',Path('study/app.js').read_text())
     assert 'виктор' not in html.lower()
     Path('final').mkdir(exist_ok=True)

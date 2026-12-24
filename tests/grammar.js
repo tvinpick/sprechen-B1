@@ -1,7 +1,7 @@
 // The check of spoken answers: finds every mistake of tests/wrong.txt, repairs it, and finds nothing in the correct German of the app.
 // Run after study/data.py and study/speech.js.
 const fs=require('fs');
-const {mistakes,slipBy}=new Function(fs.readFileSync('study/grammar.js','utf8')+';return {mistakes,slipBy}')(),bad=[],used=new Set();
+const {mistakes,slipBy}=new Function(fs.readFileSync('study/grammar.js','utf8')+';return {mistakes:slipsIn,slipBy}')(),bad=[],used=new Set();
 for(const l of fs.readFileSync('tests/wrong.txt','utf8').trim().split('\n')){
  const [id,wrong,right]=l.split('|'),m=mistakes(wrong).find(x=>x.id===id);used.add(id);
  if(!m||m.right!==right){bad.push(`${id}: ${wrong} gave ${JSON.stringify(m)}`);continue}

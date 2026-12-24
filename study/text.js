@@ -71,7 +71,7 @@ function allGerman(){
  for(const x of training.follow)out.push(x[0],x[2]);
  for(const g of training.sound)out.push(g[2],...g[4].flatMap(x=>[x[0],x[2]]));
  for(const h of training.hard)out.push(...h[5].map(x=>x[3]));
- out.push(meEnd[0]);
+ out.push(meEnd[0],...slips.map(s=>s.eg),...model.flatMap(m=>m[4]).filter(x=>x[0]==='t').map(x=>x[1]));
  for(const m of Object.values(moves).flat())out.push(...m[2]);
  for(const c of Object.values(checks).flat())out.push(c[1]);
  out.push(...Object.values(replies.sie).flat().map(x=>x[0]));

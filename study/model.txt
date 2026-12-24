@@ -1,0 +1,71 @@
+@Начало|Имя, город, пара слов о себе|waving-hand|
+e|Guten Tag! Kommen Sie bitte herein und nehmen Sie Platz. Mein Name ist Berger, und das ist meine Kollegin, Frau Schulz. Wie heißen Sie, und woher kommen Sie?|Добрый день! Проходите, пожалуйста, садитесь. Моя фамилия Бергер, а это моя коллега, госпожа Шульц. Как вас зовут и откуда вы?
+t|Guten Tag! Ich heiße Timur Beck und komme aus Kasachstan, aus Karaganda.|Добрый день! Меня зовут Тимур Бек, я из Казахстана, из Караганды.
+a|Guten Tag! Mein Name ist Anna Weber. Ich komme aus Almaty.|Добрый день! Меня зовут Анна Вебер. Я из Алматы.
+e|Wie lange lernen Sie schon Deutsch, Herr Beck?|Как давно вы учите немецкий, господин Бек?
+t|Seit etwa zwei Jahren. Zuerst habe ich allein gelernt, jetzt besuche ich einen Kurs.|Около двух лет. Сначала я учил сам, теперь хожу на курсы.
+e|Und Sie, Frau Weber?|А вы, госпожа Вебер?
+a|Ich lerne seit drei Jahren Deutsch. Früher hat meine Großmutter mit mir Deutsch gesprochen.|Я учу немецкий три года. А раньше со мной по-немецки говорила бабушка.
++|За знакомство баллов нет. Хватит двух спокойных фраз: имя, город, как давно учишь язык.
+@План вдвоём|Часть 1, до 28 баллов|calendar|hospital
+e|Dann beginnen wir mit Teil eins. Sie planen jetzt zusammen etwas. Wer möchte anfangen?|Тогда начнём с первой части. Сейчас вы вместе что-то планируете. Кто хочет начать?
+a|Ich fange gern an. Timur, hast du schon gehört? Daniel hat sich das Bein gebrochen und liegt im Krankenhaus.|Я с удовольствием начну. Тимур, ты уже слышал? Даниэль сломал ногу и лежит в больнице.
+t|Ja, das tut mir wirklich leid. Wollen wir ihn zusammen besuchen?|Да, мне его очень жаль. Давай навестим его вместе?
+a|Gute Idee! Wann hast du Zeit? Ich könnte am Donnerstag nach dem Kurs.|Хорошая идея! Когда у тебя есть время? Я могла бы в четверг после занятий.
+t|Am Donnerstag kann ich leider nicht, weil ich bis acht Uhr arbeiten muss. Wie wäre es am Samstagnachmittag?|В четверг я, к сожалению, не могу, потому что работаю до восьми. Как насчёт субботы после обеда?
++|Полный ход: отказ, причина с weil и сразу новое предложение. Одно «нет» остановило бы разговор.
+a|Samstag passt mir gut. Weißt du, wann man Patienten besuchen darf?|Суббота мне подходит. Ты не знаешь, когда можно навещать больных?
+t|Ich glaube, von zwei bis sechs Uhr. Aber ich rufe morgen lieber an und frage nach.|Кажется, с двух до шести. Но я лучше завтра позвоню и уточню.
+a|Super, danke. Was bringen wir mit? Ich schlage Blumen vor.|Отлично, спасибо. Что принесём? Я предлагаю цветы.
+t|Blumen sind schön, aber in vielen Krankenhäusern sind sie nicht erlaubt. Daniel liest doch gern. Was hältst du von einem Buch?|Цветы — это красиво, но во многих больницах их не разрешают. Даниэль ведь любит читать. Что скажешь насчёт книги?
++|Вежливое возражение: сначала плюс чужой идеи, потом aber, причина и замена.
+a|Stimmt, ein Buch ist besser. Dann hat er etwas gegen die Langeweile. Wir könnten auch Obst kaufen.|Верно, книга лучше. Ему будет чем разогнать скуку. Мы могли бы ещё купить фруктов.
+t|Einverstanden. Ich besorge das Buch, und du kaufst das Obst, in Ordnung?|Согласен. Я достану книгу, а ты купишь фрукты, хорошо?
+a|Ja, gern. Und wie kommen wir zum Krankenhaus? Mit dem Auto?|Да, с удовольствием. А как доберёмся до больницы? На машине?
+t|Dort gibt es nur wenige Parkplätze. Ich würde lieber mit dem Bus fahren. Die Linie fünf hält direkt vor der Tür.|Там мало мест для парковки. Я бы лучше поехал на автобусе. Пятый останавливается прямо у входа.
+a|Gut, dann treffen wir uns um halb drei an der Haltestelle.|Хорошо, тогда встречаемся в половине третьего на остановке.
+t|Und wie können wir ihm helfen, wenn er wieder zu Hause ist? Er wohnt doch allein.|А чем мы можем помочь, когда он вернётся домой? Он ведь живёт один.
+a|Ich könnte für ihn einkaufen. Und du?|Я могла бы покупать ему продукты. А ты?
+t|Ich würde ihm die Hausaufgaben bringen und mit ihm Deutsch üben. Dann verpasst er nicht so viel.|Я бы приносил ему домашние задания и занимался с ним немецким. Тогда он не так много пропустит.
+a|Das ist nett von dir. Haben wir alles?|Мило с твоей стороны. Мы всё обсудили?
+t|Ich fasse kurz zusammen: Wir treffen uns am Samstag um halb drei an der Haltestelle. Ich rufe an und besorge das Buch, du kaufst das Obst.|Коротко подведу итог: мы встречаемся в субботу в половине третьего на остановке. Я звоню и достаю книгу, ты покупаешь фрукты.
+a|Genau. Und nächste Woche helfen wir ihm zu Hause. Dann bis Samstag!|Точно. А на следующей неделе помогаем ему дома. Тогда до субботы!
++|Итог в конце: день, время, место и кто что делает. Все четыре пункта с листка обсудили.
+@Доклад Тимура|Часть 2, до 40 баллов|microphone|shops
+e|Vielen Dank. Kommen wir zu Teil zwei. Herr Beck, welches Thema haben Sie gewählt?|Большое спасибо. Перейдём ко второй части. Господин Бек, какую тему вы выбрали?
+t|Mein Thema ist die Frage: Supermarkt oder kleine Geschäfte? Zuerst erzähle ich von meinen Erfahrungen, danach spreche ich über mein Heimatland. Dann nenne ich Vor- und Nachteile und sage meine Meinung.|Моя тема — вопрос: супермаркет или маленькие магазины? Сначала я расскажу о своём опыте, потом о моей стране. Затем назову плюсы и минусы и скажу своё мнение.
++|Слайд 1. Тема и план тремя словами: zuerst, danach, dann. Слушателям сразу понятно, что будет.
+t|Ich arbeite viel und habe wenig Zeit. Deshalb kaufe ich einmal pro Woche im Supermarkt ein. Brot und Fleisch hole ich aber in einem kleinen Laden neben meinem Haus. Als ich letzten Winter krank war, hat mir die Verkäuferin sogar Tee und Honig gebracht.|Я много работаю, и времени у меня мало. Поэтому раз в неделю я закупаюсь в супермаркете. Но хлеб и мясо беру в маленьком магазине рядом с домом. Когда прошлой зимой я болел, продавщица даже принесла мне чай с мёдом.
++|Слайд 2. Настоящий случай с als и прошедшим временем. Его запомнят и о нём спросят.
+t|In Kasachstan gibt es beides. In den großen Städten kaufen die meisten im Einkaufszentrum ein. Auf dem Dorf geht man dagegen in den kleinen Laden oder auf den Markt. Meine Eltern fahren jeden Sonntag auf den Markt, weil das Gemüse dort frischer ist.|В Казахстане есть и то и другое. В больших городах большинство ходит в торговые центры. А в селе идут в маленький магазин или на рынок. Мои родители каждое воскресенье ездят на рынок, потому что овощи там свежее.
++|Слайд 3. Сравнение города и села со словом dagegen, «напротив», и пример из семьи.
+t|Der Supermarkt hat viele Vorteile. Man findet alles an einem Ort, und oft ist es billiger. Ein Nachteil ist, dass man häufig zu viel kauft. In kleinen Geschäften bekommt man eine gute Beratung, aber die Preise sind meistens höher. Ich finde beides wichtig.|У супермаркета много плюсов. Всё в одном месте, и часто дешевле. Минус в том, что нередко покупаешь лишнее. В маленьких магазинах дадут хороший совет, но цены обычно выше. По-моему, важно и то и другое.
+t|Damit komme ich zum Schluss. Für große Einkäufe ist der Supermarkt praktisch, aber für frische Sachen gehe ich lieber in den kleinen Laden. Vielen Dank für Ihre Aufmerksamkeit! Haben Sie Fragen?|На этом я подхожу к концу. Для больших покупок удобен супермаркет, а за свежими продуктами я лучше схожу в маленький магазин. Большое спасибо за внимание! Есть ли у вас вопросы?
++|Слайды 4 и 5. Плюсы, минус, мнение, короткий вывод и спасибо. Весь доклад — около трёх минут в спокойном темпе.
+@Отзыв и вопросы|Часть 3, до 16 баллов|red-question-mark|react
+e|Danke schön. Frau Weber, was möchten Sie Herrn Beck sagen oder fragen?|Спасибо. Госпожа Вебер, что вы хотите сказать господину Беку или спросить у него?
+a|Vielen Dank, Timur. Dein Vortrag hat mir gut gefallen. Besonders schön fand ich die Geschichte mit dem Tee und dem Honig. Eine Frage habe ich noch: Kaufst du Lebensmittel auch im Internet?|Большое спасибо, Тимур. Твой доклад мне понравился. Особенно хороша история про чай с мёдом. У меня ещё есть вопрос: продукты ты покупаешь и в интернете?
++|Спасибо, одна деталь из доклада и один вопрос. Деталь доказывает, что ты слушал.
+t|Danke für die Frage. Nein, weil ich Obst und Gemüse vorher sehen möchte. Aber Bücher und Kleidung bestelle ich oft.|Спасибо за вопрос. Нет, потому что фрукты и овощи я хочу сначала увидеть. А книги и одежду заказываю часто.
+e|Ich habe auch eine Frage. Was könnte man tun, damit kleine Geschäfte nicht schließen müssen?|У меня тоже есть вопрос. Что можно было бы сделать, чтобы маленькие магазины не закрывались?
+t|Das ist eine gute Frage. Ich glaube, sie sollten abends länger geöffnet sein, denn viele Leute arbeiten bis sechs. Und wir Kunden können öfter dort einkaufen, auch wenn es ein bisschen teurer ist.|Хороший вопрос. Думаю, вечером им стоило бы работать дольше, ведь многие заняты до шести. А мы, покупатели, можем чаще туда ходить, даже если это чуть дороже.
++|Das ist eine gute Frage даёт пару секунд на мысль. Потом мнение и причина с denn.
+@Доклад Анны|Часть 2, второй кандидат|video-game|games
+e|Vielen Dank. Frau Weber, jetzt sind Sie an der Reihe.|Большое спасибо. Госпожа Вебер, теперь ваша очередь.
+a|Ich möchte heute über Computerspiele für Kinder sprechen. Zuerst berichte ich von meiner Familie, dann von meinem Heimatland. Danach geht es um Vorteile und Nachteile, und am Ende sage ich meine Meinung.|Сегодня я хочу поговорить о компьютерных играх для детей. Сначала расскажу о своей семье, затем о моей стране. Потом речь пойдёт о плюсах и минусах, а в конце я скажу своё мнение.
+a|Mein Sohn ist zehn Jahre alt und spielt sehr gern am Computer. Früher hatten wir deshalb oft Streit. Jetzt gibt es bei uns eine Regel: Er darf am Tag eine Stunde spielen, aber erst nach den Hausaufgaben. Manchmal spiele ich sogar mit.|Моему сыну десять лет, и он очень любит играть на компьютере. Раньше мы из-за этого часто ссорились. Теперь у нас есть правило: ему можно играть один час в день, но только после уроков. Иногда я даже играю вместе с ним.
++|Früher и jetzt показывают, что что-то изменилось. Так короткий рассказ становится историей.
+a|In Kasachstan spielen fast alle Kinder am Handy oder am Computer. Viele Großeltern finden das schlimm, weil sie früher den ganzen Tag draußen waren.|В Казахстане почти все дети играют в телефоне или на компьютере. Многим бабушкам и дедушкам это не нравится, потому что сами они раньше целыми днями были на улице.
+a|Ein Vorteil ist, dass Kinder beim Spielen etwas lernen können, zum Beispiel Englisch. Andererseits bewegen sie sich zu wenig und schlafen schlecht, wenn sie abends lange spielen. Meiner Meinung nach sind Computerspiele kein Problem, wenn die Eltern klare Regeln haben.|Плюс в том, что, играя, дети могут чему-то научиться, например английскому. С другой стороны, они мало двигаются и плохо спят, если долго играют по вечерам. По-моему, компьютерные игры не проблема, если у родителей есть чёткие правила.
+a|Zum Schluss möchte ich sagen: Verbieten hilft wenig, zusammen spielen hilft mehr. Das war mein Vortrag. Vielen Dank fürs Zuhören!|В заключение хочу сказать: запреты помогают мало, играть вместе помогает больше. Это был мой доклад. Большое спасибо за внимание!
++|Последняя мысль короткая и своя. Новых доводов в конце нет.
+@Отзыв Тимура и конец|Часть 3 и прощание|handshake|react
+e|Danke. Herr Beck, was sagen Sie zu dem Vortrag?|Спасибо. Господин Бек, что вы скажете о докладе?
+t|Danke, Anna, das war sehr interessant. Mir hat gefallen, dass du mit deinem Sohn zusammen spielst. Das machen nur wenige Eltern. Ich möchte dich etwas fragen: Was machst du, wenn er nach einer Stunde nicht aufhören will?|Спасибо, Анна, было очень интересно. Мне понравилось, что ты играешь вместе с сыном. Так делают немногие родители. Хочу тебя спросить: что ты делаешь, если через час он не хочет заканчивать?
+a|Das passiert natürlich auch. Dann darf er am nächsten Tag nicht spielen. Am Anfang war er böse, aber jetzt weiß er, dass die Regel wirklich gilt.|Такое, конечно, тоже бывает. Тогда на следующий день ему играть нельзя. Сначала он злился, но теперь знает, что правило действует всерьёз.
+e|Und was haben Sie als Kind gespielt, Frau Weber?|А во что вы играли в детстве, госпожа Вебер?
+a|Als ich klein war, hatten wir keinen Computer. Wir haben im Hof Verstecken gespielt, bis es dunkel wurde. Das war eine schöne Zeit.|Когда я была маленькой, компьютера у нас не было. Мы играли во дворе в прятки, пока не стемнеет. Хорошее было время.
++|На вопрос о детстве отвечай с als: один период в прошлом.
+e|Vielen Dank. Die Prüfung ist jetzt zu Ende. Ich wünsche Ihnen alles Gute!|Большое спасибо. Экзамен окончен. Желаю вам всего доброго!
+t|Vielen Dank und auf Wiedersehen!|Большое спасибо и до свидания!
+a|Danke schön, auf Wiedersehen!|Спасибо, до свидания!

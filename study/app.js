@@ -28,7 +28,7 @@ const ranked=themes.filter(t=>t.type!=='guide').sort((a,b)=>(b.n||0)-(a.n||0));
 const esc=s=>String(s??'').replace(/[<>&"']/g,k=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[k]));
 
 // Saved data keeps the names of version 3.2, so earlier marks and own texts stay available.
-const st=Object.assign({light:false,scale:17,tr:false,auto:true,open:'',slow:false,done:{},steps:{},draft:{},last:'',tapped:false,date:'',due:{},day:[0,0],quiz:0,row:[0,0],words:{},wait:{},easy:true,kind:'goethe',plan14:{},me:{},name:'',ears:{},exam:'goethe',place:'k'},load());
+const st=Object.assign({light:false,scale:17,tr:false,auto:true,open:'',slow:false,done:{},steps:{},draft:{},last:'',tapped:false,date:'',due:{},day:[0,0],quiz:0,row:[0,0],words:{},wait:{},easy:true,kind:'goethe',plan14:{},me:{},name:'',ears:{},slips:{},exam:'goethe',place:'k'},load());
 if(!['goethe','telc','dtz'].includes(st.exam))st.exam='goethe';
 if(![15,17,20].includes(st.scale))st.scale=17;
 function load(){try{return JSON.parse(window.Reader?.read?window.Reader.read():localStorage.getItem('themen-v3'))||{}}catch(_){return {}}}
@@ -126,10 +126,17 @@ function sameBox(h,text){
 }
 // Free answer: the words, their number, links and key words of the sample
 // Advice about reasons and linking words only for answers, not for questions or answers whose sample is short itself
+// Mistakes in a spoken answer. Every kind is counted once per answer for the list of one's own mistakes
+function slipsOf(h){
+ if(!h.slips){h.slips=slipsIn(h.text);for(const k of new Set(h.slips.map(s=>s.id))){const s=h.slips.find(x=>x.id===k);st.slips[k]=[(st.slips[k]?.[0]||0)+1,s.said,s.right]}if(h.slips.length)save()}
+ return h.slips
+}
+const slipRow=s=>`<div class="slip" lang="de"><p class="bad">${ic('x',20)}<span>${esc(s.said)}</span></p><p class="good_">${ic('yes',20)}<b>${esc(s.right)}</b></p><small lang="ru">${esc(s.why)}</small></div>`;
+const slipBox=h=>{const l=slipsOf(h).slice(0,3);return l.length?`<div class="slips"><b class="label">${l.length>1?'Похоже на ошибки':'Похоже на ошибку'}</b>${l.map(slipRow).join('')}<p class="note">Сказал правильно? Тогда приложение ослышалось.</p></div>`:''};
 function freeBox(h,text,quiet=!text){
  if(noWords(h))return `<p class="note">${noWords(h)}</p>`;
  const links=linksIn(h.text),keys=text?keysOf(text).filter(k=>saidKey(k,h.text)):[],chip=(a,b)=>`<span class="chip">${a}${b}</span>`;
- return `<b class="label">Приложение услышало</b><p class="said" lang="de">${esc(h.text)}</p><div class="chips">${chip(plural(count(h.text),'слово','слова','слов'),h.sec?' за '+h.sec+' сек':'')}${links.length?chip('Связки: ',`<i lang="de">${links.join(', ')}</i>`):''}${keys.length?chip('Как в образце: ',`<i lang="de">${keys.map(esc).join(', ')}</i>`):''}</div>${quiet?'':count(h.text)<Math.min(6,count(text))?'<p class="note">Коротко. Добавь причину: weil …</p>':links.length||count(text)<6?'':'<p class="note">Попробуй связать мысли: weil, aber, deshalb.</p>'}`
+ return `<b class="label">Приложение услышало</b><p class="said" lang="de">${esc(h.text)}</p><div class="chips">${chip(plural(count(h.text),'слово','слова','слов'),h.sec?' за '+h.sec+' сек':'')}${links.length?chip('Связки: ',`<i lang="de">${links.join(', ')}</i>`):''}${keys.length?chip('Как в образце: ',`<i lang="de">${keys.map(esc).join(', ')}</i>`):''}</div>${quiet?'':count(h.text)<Math.min(6,count(text))?'<p class="note">Коротко. Добавь причину: weil …</p>':links.length||count(text)<6?'':'<p class="note">Попробуй связать мысли: weil, aber, deshalb.</p>'}${slipBox(h)}`
 }
 // Microphone under a sample: repeat it and see the words
 function repeatTap(b){
@@ -219,11 +226,11 @@ function progress(at,n){view.at=at;view.n=n;return ''}
 
 const areas={
  family:['Семья и дети','generations','kita dinner mama clothes dating siblings generations fathers wedding sweets feste kids'],
- school:['Школа и учёба','pcschool','lernen studium pcschool fremd coed uniform schoolsport homework cookclass phoneschool allday online latelearn music'],
- work:['Работа и деньги','meeting','office nap fourday sidejob cash used shopping open24 moneygift stress volunteer'],
- home:['Дом, еда, здоровье','family','chores food veggie fastfood bio breakfast smoke animals wg oldage garden sports'],
- trip:['Город и поездки','reisen','car carfree living reisen solotrip bus abroad bikework camping fly plastic zoo'],
- media:['Техника и досуг','ki','infonet tv cinema social ebooks ki dream extreme']};
+ school:['Школа и учёба','pcschool','lernen studium pcschool fremd coed uniform schoolsport homework cookclass phoneschool allday online latelearn music grades'],
+ work:['Работа и деньги','meeting','office nap fourday sidejob cash used shopping open24 moneygift stress volunteer shops brands'],
+ home:['Дом, еда, здоровье','family','chores food veggie fastfood bio breakfast smoke animals wg oldage garden sports rent neighbors'],
+ trip:['Город и поездки','reisen','car carfree living reisen solotrip bus abroad bikework camping fly plastic zoo seaside'],
+ media:['Техника и досуг','ki','infonet tv cinema social ebooks ki dream extreme games news']};
 const groups=[
  ['often','Самые частые','party',t=>t.n>1],
  ...Object.entries(areas).map(([k,[l,p,ids]])=>[k,l,p,t=>ids.split(' ').includes(t.id)]),
@@ -510,7 +517,7 @@ phrases(){
 },
 secrets(){
  const order='goethe prep day points first stories asked alive boost react together unknown help sounds'.split(' ');
- return ['Секреты экзамена',`<button class="again top" onclick="open_('sheet')">${art('memo')}<span class="grow"><b>Шпаргалка</b><small>Все главные фразы на одном экране</small></span>${ic('next',22)}</button><div class="tiles">${order.map((k,i)=>tile(by[k].t,scene(by[k]),`open_('guide',{k:'${k}',i:0})`,i,'',!!st.steps[k]?.read,'shot')).join('')}</div>${second('Откуда эти темы и отзывы',"open_('reports')")}`]
+ return ['Секреты экзамена',`<button class="again top" onclick="open_('model')">${art('headphone')}<span class="grow"><b>Образцовый экзамен</b><small>Послушай от начала до конца и сыграй роль</small></span>${ic('next',22)}</button><button class="again top" onclick="open_('sheet')">${art('memo')}<span class="grow"><b>Шпаргалка</b><small>Все главные фразы на одном экране</small></span>${ic('next',22)}</button><div class="tiles">${order.map((k,i)=>tile(by[k].t,scene(by[k]),`open_('guide',{k:'${k}',i:0})`,i,'',!!st.steps[k]?.read,'shot')).join('')}</div>${second('Откуда эти темы и отзывы',"open_('reports')")}`]
 },
 sheet(){
  const row=(de_,ru)=>`<div class="unit" data-say><div class="line"><div class="grow">${de(de_)}${ruText(ru)}</div>${ear()}</div></div>`;
@@ -527,8 +534,35 @@ guide(){
 better(){
  const all=mistakes(),[bad,good,r,why]=all[view.i],last=view.i+1===all.length;
  const o=parseInt(clip(good).slice(0,2),16)%2?[good,bad]:[bad,good];progress(view.i+1,all.length);
- return ['',`<h1 class="ask">${['Как лучше сказать?','Верно!','Лучше так'][view.pick||0]}</h1><p>${art(['balance-scale','check-mark-button','light-bulb'][view.pick||0])}</p><div class="options" lang="de">${view.pick?`<div class="wrong">${ic('x',22)}<span>${esc(bad)}</span></div>`:o.map(x=>`<button onclick="swap({pick:${x===good?1:2}})">${esc(x)}</button>`).join('')}</div>
+ const own=Object.keys(st.slips).length;
+ return ['',`${own&&!view.pick?`<button class="again top" onclick="open_('slips')">${art('person-standing')}<span class="grow"><b>Твои ошибки</b><small>${plural(own,'вид','вида','видов')} из твоих ответов</small></span>${ic('next',22)}</button>`:''}<h1 class="ask">${['Как лучше сказать?','Верно!','Лучше так'][view.pick||0]}</h1><p>${art(['balance-scale','check-mark-button','light-bulb'][view.pick||0])}</p><div class="options" lang="de">${view.pick?`<div class="wrong">${ic('x',22)}<span>${esc(bad)}</span></div>`:o.map(x=>`<button onclick="swap({pick:${x===good?1:2}})">${esc(x)}</button>`).join('')}</div>
  ${view.pick?`<section class="card good" data-say data-auto><div class="line">${ic('yes',22)}<div class="grow">${de(good,'mid')}</div>${ear()}</div>${tabs([T.ru(ruText(r)),T.tip(`<p>${esc(why)}</p>`)],1)}</section>`:''}`,view.pick?main('Дальше',`st.quiz=${last?0:view.i+1};save();swap({i:st.quiz,pick:0})`):'']
+},
+slips(){
+ const l=Object.entries(st.slips).filter(([k])=>slipBy[k]).sort((a,b)=>b[1][0]-a[1][0]);
+ return ['Твои ошибки',l.length?`<p class="sub">Приложение заметило их в твоих ответах. Первыми стоят самые частые.</p>${l.map(([k,[n,said,right]])=>{const s=slipBy[k];return `<section class="card" data-say><div class="line head"><h2 class="grow">${s.t}</h2><small>${plural(n,'раз','раза','раз')}</small></div>${slipRow({said,right,why:s.why})}${de(s.eg)}${ruText(s.ru)}${sounds()}<button class="pill" onclick="delete st.slips['${k}'];save();view.y=scrollY;render()">${ic('yes',18)}<span>Больше не ошибаюсь</span></button></section>`}).join('')}`
+  :'<p class="lead">Пока пусто. Ответь вслух в разговоре или на пробном экзамене, и типичные ошибки появятся здесь.</p>',main('Поговорить',"open_('pairStart')")]
+},
+// A whole exam to listen to, then to play one of the two roles
+model(){
+ return ['Образцовый экзамен',`${view_('xmodel','wide')}<p class="sub lead">Тимур и Анна сдают B1 в Goethe. Послушай, как звучит хороший экзамен от приветствия до прощания, потом сыграй одну из ролей.</p>
+ ${model.map(([t,s,pic],i)=>`<button class="row" onclick="open_('modelPart',{m:${i}})">${art(pic)}<span class="grow"><b>${i+1}. ${t}</b><small>${s}</small></span>${ic(st.steps['model-'+i]?'yes':'next',20)}</button>`).join('')}
+ <p class="note">Разговор придуман. Задания похожи на настоящие, но взяты не из билетов.</p>`,main('Слушать весь экзамен',"open_('modelPart',{m:-1})",'headphones')]
+},
+modelPart(){
+ const all=view.m<0,list=all?model:[model[view.m]],[,,,k]=list[0];
+ return [all?'Весь экзамен':list[0][0],`<div data-auto>${list.map(([t,s,,,rows])=>`${all?`<h2>${t}</h2>`:''}<p class="sub">${s}</p>${rows.map(x=>x[0]==='+'?`<p class="aside">${art('light-bulb')}<span>${esc(x[1])}</span></p>`:castLine(x)).join('')}`).join('')}</div>
+ ${all?'':`<h2>Сыграй роль</h2><p class="sub">Остальные реплики скажет телефон.</p><div class="exams">${[['t','Тимур','man'],['a','Анна','woman']].filter(([w])=>list[0][4].some(x=>x[0]===w)).map(([w,n,p],i)=>`<button class="c${i+2}" onclick="modelPlay('${w}')"><b>${n}</b><span>${art(p)}</span></button>`).join('')}</div>${k?second('Потренировать это самому',by[k].type==='guide'?`open_('guide',{k:'${k}',i:0})`:`openTheme('${k}')`):''}`}`,
+ `<button class="main" id="all" onclick="playAll(this)">Слушать всё${ic('sound',22)}</button>`]
+},
+modelRole(){
+ const rows=model[view.m][4].filter(x=>x[0]!=='+'),mine_=rows.map((x,i)=>i).filter(i=>rows[i][0]===view.w),n=mine_.length,at=mine_[view.i],from=view.i?mine_[view.i-1]+1:0,h=view.said;progress(Math.min(view.i+1,n),n);
+ if(at===undefined){const rest=rows.slice(from);return ['',`${rest.map(x=>castLine(x,1)).join('')}${cheer('Роль сыграна','Теперь поменяйся ролями или возьми следующую часть')}`,view.m+1<model.length?main('Следующая часть',`swap({page:'modelPart',m:${view.m+1}})`):main('К частям экзамена',"while(view.page!=='model'&&back());",'yes')]}
+ const x=rows[at],start=sentences(x[1]).map(s=>s.split(' ').slice(0,2).join(' ')+' …').join(' ');
+ return ['',`${rows.slice(from,at).map(y=>castLine(y,!h)).join('')}
+ ${h?`${h.text!==undefined?`<section class="card">${sameBox(h,x[1])}${h.text?slipBox(h):''}<div class="sounds">${replayPill()}</div></section>`:''}${castLine(x,h.text===undefined,1)}`
+  :`<section class="cue"><b>Твоя реплика</b><p class="ru">${esc(x[2])}</p>${canHear()?micBox('Скажи по-немецки',`micTap(this,h=>swap({said:h}),{pause:3500})`):''}</section>${tabs([['start','Как начать','play2',`<p class="said" lang="de">${esc(start)}</p>`],['how','Текст','text',`<p class="said" lang="de">${esc(x[1])}</p>`]])}`}`,
+ (view.i?side('Предыдущая реплика','swap({i:view.i-1,said:null})','back'):'')+(h?main('Дальше','modelNext()'):canHear()?second('Показать реплику','swap({said:{}})'):main('Показать реплику','swap({said:{}})',''))]
 },
 reports(){return ['Откуда темы',`<p class="sub">${reports.length} отзывов с открытых страниц, собраны 23 декабря 2026 года. Проверить их нельзя, и это не вероятность. Организаторы экзаменов такую статистику не публикуют.</p>
  ${reports.map(([,exam,when,place,a,b,src,note])=>`<section class="card"><small>${esc(exam)} · ${esc(when)}${place==='не указан'?'':' · '+esc(place)}</small><p>${[...a,...b].map(k=>esc(by[k].t)).join(', ')||esc(note)}</p>${note&&(a.length||b.length)?`<p class="note">${esc(note)}</p>`:''}<p class="note">${esc(sources[src][0])}</p></section>`).join('')}
@@ -585,7 +619,7 @@ about(){return ['О приложении',`<section class="card"><p>Это не�
 exam(){
  if(!ex)return ['',`${big(view_('day','wide'),'Какой у тебя экзамен?','В письме «B1 Sprechen» — выбирай Goethe')}
  <div class="exams">${Object.entries(formats).map(([k,[a,b]],i)=>`<button class="c${i}" onclick="st.exam='${k}';save();drawTicket('${k}')"><b>${a}</b><span>${b.map(x=>art(x)).join('')}</span></button>`).join('')}</div>`];
- if(ex.i<0)return ['',`<h1>Как пройдёт экзамен</h1><p class="sub exam-name">${formats[ex.f][0]}, устная часть</p><div class="route">${ex.steps.map(([kind,min,title],n)=>`<div><span>${art(examArt[kind])}</span><div class="grow"><b>${title}</b><small>${examWho[kind]}</small></div><em>${min} мин</em></div>`).join('')}</div>${second('Другой экзамен','ex=null;view.y=0;render()')}`,main('Начать','examNext()')];
+ if(ex.i<0)return ['',`<h1>Как пройдёт экзамен</h1><p class="sub exam-name">${formats[ex.f][0]}, устная часть</p><div class="route">${ex.steps.map(([kind,min,title],n)=>`<div><span>${art(examArt[kind])}</span><div class="grow"><b>${title}</b><small>${examWho[kind]}</small></div><em>${min} мин</em></div>`).join('')}</div>${ex.f==='goethe'?second(ic('headphones',22)+' Послушать образцовый экзамен',"open_('model')"):''}${second('Другой экзамен','ex=null;view.y=0;render()')}`,main('Начать','examNext()')];
  if(ex.i===ex.steps.length){
   const ids=[...new Set([ex.plan,ex.pick,...ex.steps.map(s=>s[3])].filter(Boolean))],list=ex.steps.map((x,i)=>i).filter(i=>ex.steps[i][0]!=='prep');
   const all=list.flatMap(points),good=all.filter(Boolean).length;
@@ -594,7 +628,7 @@ exam(){
    +list.map(i=>{const [kind,min,title]=ex.steps[i],h=ex.said[i],p=points(i);return `<section class="card check"><div class="line">${art(examArt[kind])}<div class="grow"><b>${title}</b><small>${h?.wait?'Разбираю запись…':h?.text?plural(count(h.text),'слово','слова','слов')+(h.sec?' · '+clockText(h.sec)+' из '+clockText(min*60):''):canHear()?'Записи нет':clockText(min*60)}</small></div></div>
     ${checks[kind].map(([a],j)=>`<button class="point ${p[j]?'on':''}" aria-pressed="${p[j]}" onclick="markPoint(${i},${j})"><i>${ic('yes',16)}</i><span>${a}</span></button>`).join('')}
     ${h?.sec&&h.sec<min*36?'<p class="note">Времени осталось много. Добавь случай из жизни и причину с weil.</p>':''}
-    ${tabs([h?.text&&['said','Что слышно','sound',`<p class="said" lang="de">${esc(h.text)}</p>`],['words','Что сказать','bulb',checks[kind].filter((_,j)=>!p[j]).map(([a,b])=>`<div class="unit" data-say><small>${a}</small><div class="line"><div class="grow">${de(b)}${told(b)}</div>${ear()}</div></div>`).join('')]])}</section>`}).join('')
+    ${tabs([h?.text&&['said',slipsOf(h).length?'Слова и ошибки':'Что слышно','sound',`<p class="said" lang="de">${esc(h.text)}</p>${slipBox(h)}`],['words','Что сказать','bulb',checks[kind].filter((_,j)=>!p[j]).map(([a,b])=>`<div class="unit" data-say><small>${a}</small><div class="line"><div class="grow">${de(b)}${told(b)}</div>${ear()}</div></div>`).join('')]])}</section>`}).join('')
    +`<h2>Повтори эти темы</h2><div class="tiles">${ids.map((k,i)=>card(by[k],i)).join('')}</div>`,main('Новый билет',`drawTicket('${ex.f}')`,'loop')]
  }
  const [kind,,title,key]=ex.steps[ex.i],t=by[kind==='talk'||kind==='fb'?ex.pick:key],plan=by[ex.plan],x=t&&twoTexts(t);
@@ -613,6 +647,11 @@ const guidePics={goethe:'friends waving-hand microphone red-question-mark teache
  first:'person-standing world-map balance-scale clapping-hands',help:'light-bulb man-gesturing-no person-shrugging',stories:'mobile-phone pot-of-food package link bullseye',
  unknown:'friends magnifying-glass-tilted-left plus thinking-face balance-scale',together:'ear shushing-face megaphone person-shrugging plus handshake',
  react:'person-standing counterclockwise-arrows-button light-bulb teacher ear thinking-face',sounds:'mouth mouth mouth mouth megaphone mouth musical-notes'};
+// Lines of the sample exam: who speaks, with which voice
+const cast={e:['teacher','x','Экзаменатор'],a:['woman','p','Анна'],t:['man','','Тимур']};
+const castLine=([w,d,r],auto,mine)=>`<div class="talk ${mine?'me':''} cast-${w}"><span class="face">${art(cast[w][0])}</span><section class="bubble" data-voice="${cast[w][1]}" data-say ${auto===1||auto===true?'data-auto':''}><div class="line"><div class="grow"><small>${cast[w][2]}</small>${de(d)}</div>${ear()}</div>${tabs([T.ru(ruText(r))])}</section></div>`;
+function modelPlay(w){st.steps['model-'+view.m]={read:1};save();open_('modelRole',{m:view.m,w,i:0,said:null})}
+function modelNext(){swap({i:view.i+1,said:null})}
 // The partner's talk to listen to, its text only on demand
 const heardTalk=t=>{const part=n=>t.slides.slice(1).map(v=>v[n]).join(' ');return `${sounds_()}${tabs([['said','Показать текст','text',`<p class="said" lang="de">${esc(part(1))}</p>`],T.ru(ruText(part(2)))])}<div hidden>${de(part(1),'hide')}</div>`};
 const theirs=()=>by[ex.pair.find(k=>k!==ex.pick)];

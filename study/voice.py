@@ -9,6 +9,8 @@ import concurrent.futures as cf,json,subprocess,sys
 texts=json.loads(Path('build/speech.json').read_text())
 out=Path('local/voice')
 her=set(json.loads(Path('build/partner.json').read_text()))
+# The examiner is the main voice, spoken lower
+his=set(json.loads(Path('build/examiner.json').read_text()));LOW=.87
 SETTINGS='opus 20k, thorsten medium, kerstin low'
 SOUND={'circa':'zirka'} # words that Piper reads wrongly
 def warm():
@@ -29,7 +31,7 @@ def make(item,how=None,target=None):
     for part in voice.synthesize(text,how or config):pcm+=part.audio_int16_bytes
     pcm+=bytes(rate//5*2)
     target=target or out/(key+'.ogg');temp=target.with_suffix('.part')
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','s16le','-ar',str(rate),'-ac','1','-i','-','-c:a','libopus','-b:a','20k','-application','voip','-threads','1','-f','ogg',str(temp)],input=bytes(pcm),check=True)
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','s16le','-ar',str(rate),'-ac','1','-i','-',*(['-af',f'asetrate={rate*LOW:.0f},aresample={rate},atempo={1/LOW:.4f}'] if key in his else []),'-c:a','libopus','-b:a','20k','-application','voip','-threads','1','-f','ogg',str(temp)],input=bytes(pcm),check=True)
     temp.rename(target)
 def check():
     bad=[t for k,t in texts.items() if not (f:=out/(k+'.ogg')).exists() or f.stat().st_size<700+14*len(t)]

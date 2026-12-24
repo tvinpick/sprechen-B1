@@ -125,3 +125,5 @@ p.lead{font-size:1.12rem;font-weight:600;margin:14px 0 16px}
 .ab h2{margin:0 0 8px;font-size:1.3rem}.ab p{display:flex;gap:12px}.ab p b{flex:none;width:2rem;color:var(--sub)}.ab .b1 b{color:var(--accent)}
 .slide>.stage+div{padding-top:14px}
 .cols.dates{grid-template-columns:1fr auto}.cols.dates small:first-child{text-align:left}.stage.wide+.card{margin-top:10px}.exam-name{margin-top:6px}.check p.point{margin:0}
+.slips{margin-top:14px;padding-top:12px;border-top:1.5px solid var(--line)}.slip+.slip{margin-top:14px}.slip .bad,.slip .good_{display:flex;gap:10px;align-items:flex-start}.slip .bad{color:var(--red)}.slip svg{flex:none;margin-top:3px}.slip .good_{margin:3px 0 4px}.slip small{display:block;opacity:1;color:var(--sub)}.card>.slip{margin-bottom:12px}.repeat+.pill{margin-top:10px}
+.aside{display:flex;gap:12px;align-items:center;border-left:4px solid var(--accent);padding:4px 0 4px 12px;margin:0 0 18px;color:var(--sub)}.aside .art{flex:none}.cast-e .bubble{background:none;border:1.5px solid var(--line)}.talk .grow>small{display:block;font-weight:700;color:var(--accent);opacity:1;margin-bottom:2px}

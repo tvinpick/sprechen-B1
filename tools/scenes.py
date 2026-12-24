@@ -937,10 +937,79 @@ def s_xthanks():
     clap=lambda x,y,sk:hand((x-34,y+36),(x-6,y),1.15,SKIN[sk],'l')+hand((x+34,y+36),(x+6,y),1.15,SKIN[sk],'r')+''.join(line(GOLD,4,(x+dx,y-24),(x+dx*1.6,y-38)) for dx in(-18,0,18))
     for k,x,sk in(('sara',130,'c'),('li',300,'e'),('zoe',610,'d'),('hans',780,'a')):o+=who(k,x,600,1.12,d=.1 if x<450 else -.1,mood='laugh',L=(x-10,470),R=(x+10,470),shadow=False)+clap(x,468,sk)
     return o
+# Topics of version 6.6
+def s_shops():
+    o=sky(sun=(70,60,28),clouds=((250,70,.7),(520,54,.6)))+rect(0,400,900,200,'#a49d8e')+''.join(rect(0,y,900,2,mix('#a49d8e',.16)) for y in range(432,600,34))
+    o+=shop(24,400,330,290,'#b98c66','Bäckerei',(BRICK,CHALK),bread(60,-30,1.1)+roll(130,-30,1.1)+croissant(170,-30,1.1)+bread(100,-90,1)+roll(160,-90,1.1))
+    o+=rect(440,96,460,304,'#c3c7c0')+rect(440,96,460,58,MOSS)+word(670,136,'SUPERMARKT',40)+rect(470,190,250,210,'#a9c0c7')+path('M470 190 h250 v210 h-250Z M595 190 v210',stroke=CHALK,w=8)+rect(748,190,130,130,CHALK)+word(813,228,'Angebot',26,BRICK)+word(813,282,'0,99 €',36,INK)
+    o+=who('hans',300,406,.98,d=.6,mood='laugh',L=(262,400),R=(376,372),top=CHALK,kind='shirt',more='apron',trim=BRICK,hr='fist',ri=lambda x,y,s:paperbag(x+8,y+62,.95))
+    o+=who('mia',480,424,1.02,d=-.6,mood='laugh',L=(432,330),R=(520,420),hl='open',hr='fist',ri=inh(bag,0,2,.72,NAVY))
+    cart=line(GREY,5,(0,0),(18,0),(34,62),(104,62))+path('M20 10 H118 L104 52 H32Z',CHALK,GREY,4)+''.join(line(GREY,2,(34+i*16,12),(40+i*13,50)) for i in range(5))+line(GREY,2,(24,30),(112,30))+oval(44,76,8,None,INK)+oval(96,76,8,None,INK)
+    return o+at(660,476,1.25,at(38,12,1,box(0,2,.5)+bottle(26,2,.5)+box(50,2,.42,60,50,GOLD))+cart)+who('jan',616,430,1.0,d=.6,mood='smile',L=(640,452),R=(676,472),hl='fist',hr='fist')
+def s_grades():
+    o=class_(('1  sehr gut','2  gut','3  befriedigend','4  ausreichend'),430,60,480)+window(620,60,190,190,view=tree(720,250,.85))
+    test=lambda x,y,t,c,turn=0:at(x,y,1,rect(-34,-46,68,92,CHALK,2)+''.join(line(STEEL,2.2,(-24,-30+i*11),(20-i%2*12,-30+i*11)) for i in range(4))+word(4,34,t,40,c),turn)
+    o+=who('olga',610,420,1.12,d=-.6,mood='smile',L=(520,372),R=(660,420),kind='shirt',top=TEAL,hl='fist')
+    o+=who('nina',420,468,1.0,d=.6,mood='laugh',L=(380,350),R=(480,376),hr='fist')+test(500,366,'1',MOSS,-6)
+    return o+who('leo',200,474,1.0,d=.3,mood='sad',L=(160,440),R=(250,430),hr='fist')+test(266,428,'4',BRICK,8)+desk(780,600,220,120)+books(740,480,.9)+pens(830,480,.9)
+def s_games():
+    o=wall('#7f8f93','#a07a56',470)+window(60,60,180,170,'#3f5160',houses(60,230,((80,80),(120,120)),(SLATE,INK)),GOLD)+frame(300,80,90,70,1)+rug(430,560,360,34,MOSS)
+    game=rect(0,0,230,140,'#8fb0b5')+rect(0,104,230,36,MOSS)+''.join(rect(a,b,34,12,COPPER) for a,b in((40,74),(74,74),(150,52)))+robot(100,104,.36,BRICK)+''.join(oval(a,b,6,None,GOLD) for a,b in((56,58),(90,58),(166,36)))+word(196,22,'120',18,CHALK)
+    o+=rect(590,330,290,150,DARKWOOD)+rect(600,342,130,126,mix(DARKWOOD,.3))+rect(740,342,130,126,mix(DARKWOOD,.3))+tv(735,326,230,140,game)
+    pad=lambda x,y,s:at(x+16,y-4,1,rect(-26,-12,52,22,INK,10)+oval(-14,-2,4,None,CHALK)+oval(14,-4,3,None,RED)+oval(20,2,3,None,GOLD))
+    o+=sofa(250,490,360,NAVY,1.1,(COPPER,SAND))+who('ali',330,440,1.02,d=.8,mood='laugh',L=(330,398),R=(362,398),sit='right',ri=lambda x,y,s:pad(x-32,y-4,1.25))+who('max',180,436,1.04,d=.7,mood='wow',L=(190,396),R=(222,396),sit='right',ri=lambda x,y,s:pad(x-32,y-4,1.25))
+    return o+at(560,588,1.05,oval(0,1,26,4,'#15181a',.2)+line(INK,6,(-16,-6),(-22,2))+line(INK,6,(16,-6),(22,2))+oval(-17,-54,11,8,BRICK)+oval(17,-54,11,8,BRICK)+clock(0,-28,24))+at(700,592,1,books(0,0,1.1))+cup(770,592,.9)
+def s_seaside():
+    left=sky(sun=(110,80,34),clouds=((300,90,.8),))+sea(280,130)+rect(0,404,900,200,'#dcc79a')+parasol(120,520,1.35)+at(140,560,1,poly(TEAL,(-90,0),(110,0),(80,-34),(-70,-34)))+who('paul',300,430,1.02,d=-.3,mood='laugh',L=(240,300),R=(350,420),top=GOLD,short=True,legs=NAVY)+sand(210,590,1.1)+beachball(390,560,24)
+    right=sky(sun=None,clouds=((620,70,.9),(800,120,.7)))+mountains(360,270)+rect(0,356,900,250,'#8f9a6c')+pine(530,410,1.1)+pine(860,420,1.3)+path('M640 360 L700 360 L780 600 H560Z','#c6b591')+who('lena',690,420,1.02,d=-.4,mood='smile',L=(640,420),R=(760,392),more='straps',top=BRICK,kind='jacket',pattern='',hr='fist',ri=lambda x,y,s:line(WOOD,7,(x,y-26),(x+10,y+180)))+signpost(830,590,('Hütte','Gipfel'),NAVY,170,110)
+    return split(left,right)
+def s_rent():
+    o=sky(sun=(560,60,26),clouds=((640,120,.7),(820,70,.8)))+townhouses(400,seed=3)+rect(0,400,900,200,'#a49d8e')+''.join(rect(0,y,900,2,mix('#a49d8e',.16)) for y in range(432,600,34))
+    o+=rect(80,60,420,350,'#c9b48c')+rect(66,48,448,18,mix('#c9b48c',.35))+''.join(window(x,y,74,84,curtain=c) for x,y,c in((112,92,BRICK),(252,92,None),(392,92,TEAL),(112,232,None),(392,232,GOLD)))+rect(238,256,104,154,DARKWOOD)+rect(248,268,84,142,TEAL)+rect(262,284,56,50,'#a9c0c7',2)+oval(320,346,5,None,GOLD)
+    o+=at(560,250,1,line(DARKWOOD,8,(-60,0),(-60,330))+line(DARKWOOD,8,(60,0),(60,330))+rect(-90,-90,180,62,NAVY,4)+word(0,-48,'Zu vermieten',25)+rect(-90,-16,180,62,BRICK,4)+word(0,26,'Zu verkaufen',25))
+    o+=who('emre',740,414,1.06,d=-.6,mood='smile',L=(690,350),R=(780,410),top=INK,kind='suit',hl='fist',li=inh(key,-24,0,1.3))
+    return o+who('sara',300,424,1.02,d=.6,mood='laugh',L=(262,420),R=(352,330),hr='point')+who('jan',180,424,1.04,d=.6,mood='calm',L=(140,420),R=(220,420))
+def s_neighbors():
+    o=wall('#c9c1ae','#8f8674',470,'tiles')+door_(90,470,150,320,TEAL)+rect(104,166,122,300,'#d6c8a6')+rect(104,166,122,300,'#e8d9b0',0,.5)+door_(640,470,150,320,BRICK)+rect(360,120,170,130,CHALK,3)+word(445,150,'Hausordnung',22,NAVY)+''.join(line(STEEL,3,(378,170+i*16),(510-i%3*24,170+i*16)) for i in range(5))+pendant(445,70,GOLD,.8)
+    o+=rect(600,300,16,22,GOLD,4)+oval(608,311,4,None,INK)+rect(272,300,16,22,GOLD,4)+oval(280,311,4,None,INK)+rect(116,476,120,18,MOSS,4)+rect(652,476,130,18,NAVY,4)
+    o+=who('oma',170,430,1.02,d=.7,mood='laugh',L=(130,430),R=(230,300),hr='open')
+    o+=who('kofi',420,424,1.08,d=-.7,mood='laugh',L=(364,368),R=(476,368),hl='fist',hr='fist',held=cake(420,376,.8,3))
+    return o+who('nina',560,470,.9,d=-.7,mood='smile',L=(540,396),R=(600,440),hl='fist',li=lambda x,y,s:bouquet(x-6,y+14,.72))+plant(850,500,1)
+def s_news():
+    o=wall('#9fb0b2','#7f8a86',500,'carpet')+rect(40,60,820,230,'#a9c0c7')+clipped(rect(40,60,820,230,'#000'),sky(sun=(120,100,24),clouds=((620,100,.7),))+houses(40,290,((120,120),(150,170),(110,140),(170,190),(130,130),(150,160)),(SAND,STEEL,'#b98c66',GREY,SAND,STEEL)))+''.join(rect(x,56,12,240,CHALK) for x in(40,310,580,850))+rect(34,50,832,12,CHALK)+rect(34,290,832,14,CHALK)+rect(0,20,900,12,GOLD)
+    seat=lambda x:rect(x-90,330,180,150,NAVY,16)+rect(x-90,330,180,16,lite(NAVY,.18),8)+rect(x-96,460,192,44,mix(NAVY,.2),8)+line(GREY,8,(x-60,504),(x-60,566))+line(GREY,8,(x+60,504),(x+60,566))
+    o+=seat(220)+seat(660)+who('hans',220,440,1.08,d=.2,mood='calm',L=(170,372),R=(276,372),sit='front',hl='fist',hr='fist',held=at(222,352,1.5,newspaper_(0,0)))+who('mia',660,440,1.08,d=-.2,mood='smile',tilt=6,L=(620,440),R=(676,376),sit='front',hr='fist',ri=lambda x,y,s:phone(x,y-20,1.35))
+    return o+line(DARKWOOD,5,(498,26),(498,118))+ring(498,130,13,5,DARKWOOD)+who('kofi',450,410,1.0,d=.5,mood='smile',L=(420,410),R=(500,34),hr='fist')+bag(780,520,.9)
+def s_brands():
+    o=wall('#d1c6b2','#8d7a63',480)+rect(50,60,360,10,GREY)+rect(490,60,370,10,GREY)
+    hang=lambda x,c,k:at(x,84,1,path('M0 -14 q8 -10 0 -14',stroke=GREY,w=3)+line(GREY,4,(-30,8),(0,-10),(30,8))+path('M-34 6 L-14 -4 Q0 8 14 -4 L34 6 L52 40 L36 50 L32 128 H-32 L-36 50 L-52 40Z',c)+k)
+    o+=hang(110,NAVY,word(0,70,'STAR',24))+hang(230,BRICK,word(0,70,'N1',34,CHALK))+hang(350,MOSS,'')+hang(550,STEEL,word(0,72,'STAR',24,NAVY))+hang(670,GOLD,'')+hang(790,PLUM,word(0,70,'N1',34))
+    shoe=lambda x,y,c:at(x,y,1.2,path('M-34 0 V-26 Q-20 -30 -10 -22 Q8 -8 30 -10 Q38 -6 36 0Z',c)+rect(-36,-1,74,8,CHALK,4)+line(CHALK,3,(-8,-20),(-2,-26))+line(CHALK,3,(0,-15),(6,-21)))
+    o+=rect(560,330,300,14,WOOD)+rect(560,430,300,14,WOOD)+rect(560,250,10,230,WOOD)+rect(850,250,10,230,WOOD)+shoe(620,322,BRICK)+shoe(720,322,NAVY)+shoe(810,322,MOSS)+shoe(640,422,GOLD)+shoe(780,422,STEEL)+rect(650,350,64,30,CHALK,3)+word(682,372,'189 €',20,BRICK)
+    o+=who('eva',420,448,1.04,kind='hoodie',pattern='',top=TEAL,legs=NAVY,d=.6,mood='laugh',L=(370,440),R=(492,364),hr='open')+at(520,362,1.1,shoe(0,0,RED))
+    return o+who('anna',240,424,1.08,d=.6,mood='wow',L=(200,410),R=(300,340),hr='fist',ri=lambda x,y,s:at(x+22,y+6,1,rect(-22,-6,48,58,CHALK,2)+word(2,34,'%',32,BRICK)))
+def s_hospital():
+    o=wall('#b9c7c4','#a8b0aa',470,'tiles')+window(60,60,190,180,view=tree(160,250,.9),curtain=CHALK)+rect(330,70,420,12,GREY)+rect(420,82,60,70,CHALK,2)+word(450,112,'Zimmer',15,NAVY)+word(450,138,'12',24,NAVY)+clock(660,140,30)
+    o+=rect(300,430,470,60,CHALK,8)+rect(300,488,470,18,GREY,4)+line(GREY,9,(318,340),(318,570))+line(GREY,9,(756,300),(756,570))+rect(306,336,24,100,GREY,6)+rect(744,290,24,150,GREY,6)+oval(320,574,12,None,INK)+oval(754,574,12,None,INK)
+    o+=poly(CHALK,(640,430),(746,430),(752,330),(700,326))+who('ben',668,430,1.0,d=-.6,mood='smile',top='#b4c6c9',kind='tee',short=True,L=(610,420),R=(700,424),sit='')
+    o+=path('M318 432 Q330 398 420 402 Q560 392 640 408 L646 470 H318Z',NAVY)+line(GREY,5,(400,82),(400,330))+line(mix(CHALK,.15),46,(520,410),(400,350))+line(CHALK,42,(520,410),(400,350))+''.join(line(mix(CHALK,.16),2.4,(412+i*18,338+i*9),(404+i*18,374+i*9)) for i in range(6))+oval(384,342,13,17,SKIN['a'])+path('M376 330 L400 300 L426 356',stroke=GREY,w=5)
+    o+=who('paul',150,420,1.06,d=.7,mood='laugh',L=(110,420),R=(220,350),hr='fist',ri=lambda x,y,s:at(x+10,y-2,1,rect(-24,-34,56,44,BRICK,3)+rect(-24,-34,8,44,mix(BRICK,.3))+rect(-8,-24,30,8,CHALK)))+who('zoe',836,420,1.0,d=-.7,mood='smile',L=(792,398),R=(866,420),hl='fist',li=inh(basket,0,34,.66,round_('#b5402f',-18,-8,13)+round_('#d08a35',4,-12,13)+round_('#8a9a4c',22,-8,12)))
+    return o+line(GREY,7,(270,330),(236,580))+line(GREY,7,(286,332),(256,582))+line(BRICK,9,(260,328),(296,334))
+def s_dinnerout():
+    o=wall('#7d5a48','#5e4a3b',500)+panels(330,170,mix('#7d5a48',.2))+window(60,60,180,170,'#3f5160',houses(60,230,((80,90),(110,120)),(SLATE,INK)),BRICK)+shelf(660,60,190,2,9,66,(MOSS,'#4d5a3c',BRICK,SAND),False)+garland(270,40,640,40,9)+rect(360,90,180,70,CHALK,3)+word(450,120,'Deutschkurs',26,NAVY)+word(450,148,'B1 geschafft!',22,BRICK)
+    o+=who('amina',130,440,1.0,d=.5,mood='laugh',L=(110,416),R=(180,400),sit='')+who('li',290,436,1.0,d=.3,mood='laugh',L=(262,410),R=(320,410),sit='')+who('ute',450,434,1.02,d=0,mood='smile',L=(420,410),R=(480,410),sit='',top=PLUM,kind='sweater')+who('kofi',610,436,1.02,d=-.3,mood='laugh',L=(576,410),R=(646,410),sit='')+who('lena',770,440,1.0,d=-.5,mood='laugh',L=(738,416),R=(806,416),sit='')
+    o+=path('M50 420 H850 L872 540 Q450 568 28 540Z',CHALK)+path('M50 420 H850 L854 440 H46Z',lite(CHALK,.4))+''.join(path(f'M{a} 440 q-4 50 {b} 104',stroke=mix(CHALK,.13),w=2.4) for a,b in((120,-14),(260,-6),(450,0),(640,6),(780,14)))
+    return o+plate(150,428,1,salad())+plate(300,428,1.05,pasta())+pizza(450,432,1)+plate(610,428,1.05,steak())+plate(760,428,1,pasta())+glass(224,426,.9)+glass(380,428,.9,BRICK)+glass(530,428,.9)+glass(690,428,.9,BRICK)+bread(850,424,.4)
+def s_xmodel():
+    o=exam_room()
+    o+=who('ute',330,440,1.0,d=.5,mood='smile',L=(300,430),R=(370,430),sit='',extra='glasses')+who('hans',470,440,1.0,d=-.1,mood='smile',L=(440,430),R=(505,430),sit='',top=STEEL,kind='shirt')
+    o+=desk(400,560,330,130)+paper(330,434,1.1,-4)+paper(470,434,1.1,3)+pens(400,434,.8)
+    o+=who('emre',120,450,1.12,d=.7,mood='talk',L=(90,440),R=(196,350),hr='open')+who('anna',720,450,1.12,d=-.7,mood='laugh',L=(660,380),R=(760,446),hl='open')
+    return o+speech(236,196,224,60,BRICK,True,word(236,175,'Wie wäre es mit …?',22))+speech(610,200,130,56,TEAL,False,word(610,180,'Gute Idee!',22))
 if __name__=='__main__':
     out=Path('study/scenes');out.mkdir(exist_ok=True)
     ids=[l.split('|')[0].strip() for l in Path('study/covers.txt').read_text().splitlines() if l.strip()]
-    ids+=['x'+k for k in 'main stories scores phrases level dont topics plan me blitz hard ears which land scale thanks'.split()]
+    ids+=['x'+k for k in 'main stories scores phrases level dont topics plan me blitz hard ears which land scale thanks model'.split()]
     photos='shop boxes home rail cycle out course fruit'.split();have=[k for k in ids if 's_'+k in globals()]
     todo=sys.argv[1:] or have
     for k in todo:count[0]=0;(out/(k+'.svg')).write_text(picture(globals()['s_'+k]()))

@@ -31,3 +31,5 @@ gamenight|Wann?:когда|Bei wem?:у кого|Welche Spiele?:какие игр
 concert|Welche Musik?:какая музыка|Wann?:когда|Wer kauft die Karten?:кто купит билеты|Wie nach Hause?:как домой
 xmasparty|Wann?:когда|Wo?:где|Welches Programm?:что делаем|Wer bezahlt?:кто платит
 cookeve|Wann und wo?:когда и где|Wer kocht was?:кто что готовит|Was einkaufen?:что купить|Wer spült ab?:кто моет посуду
+hospital|Wann besuchen?:когда навестить|Was mitbringen?:что принести|Wie hinkommen?:как добраться|Wie später helfen?:чем помочь потом
+dinnerout|Wann?:когда|Welches Restaurant?:какой ресторан|Wer reserviert?:кто закажет стол|Wer bezahlt?:кто платит

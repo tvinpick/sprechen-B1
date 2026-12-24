@@ -161,3 +161,13 @@ cookeve|Cooking|Globe with meridians|Bowl with spoon
 alive|Speech balloon|Smiling face with smiling eyes|Star
 asked|Red question mark|Teacher|Speech balloon
 goethe|Graduation cap|Microphone|Check mark button
+shops|Convenience store|Shopping cart|Bread
+grades|Hundred points|School|Page facing up
+games|Video game|Child|Stopwatch
+seaside|Beach with umbrella|Mountain|Luggage
+rent|Key|Houses|Coin
+neighbors|Door|Waving hand|Houses
+news|Newspaper|Mobile phone|Magnifying glass tilted left
+brands|T-shirt|Label|Money bag
+hospital|Hospital|Bus|Books
+dinnerout|Fork and knife with plate|Friends|Receipt

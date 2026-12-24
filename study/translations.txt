@@ -204,3 +204,13 @@ Ihr Deutschkurs möchte einen Abend mit Essen aus verschiedenen Ländern machen.
 Meine Familie und meine Kindheit|Моя семья и моё детство
 Die Geschichte meiner Familie|История моей семьи
 Ein neuer Alltag in Deutschland|Новая жизнь в Германии
+Supermarkt oder kleine Geschäfte|Супермаркет или маленькие магазины
+Schulnoten|Школьные оценки
+Computerspiele für Kinder|Компьютерные игры для детей
+Urlaub am Meer oder in den Bergen|Отпуск на море или в горах
+Mieten oder kaufen|Снимать или покупать
+Gute Nachbarn|Хорошие соседи
+Nachrichten: Zeitung oder Internet|Новости: газета или интернет
+Teure Markenkleidung|Дорогая брендовая одежда
+Ein Freund aus dem Deutschkurs liegt mit einem gebrochenen Bein im Krankenhaus. Planen Sie einen Besuch. Sprechen Sie über Termin, Geschenk, Weg und Hilfe zu Hause.|Друг с курса немецкого лежит в больнице со сломанной ногой. Запланируйте, как его навестить. Обсудите день, подарок, дорогу и помощь дома.
+Der Deutschkurs ist zu Ende. Sie möchten mit der ganzen Gruppe essen gehen. Besprechen Sie Tag, Restaurant, Reservierung und Bezahlung.|Курс немецкого закончился. Вы хотите поужинать всей группой. Обсудите день, ресторан, заказ стола и оплату.
