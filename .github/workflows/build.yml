@@ -85,6 +85,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q websocket-client grpcio-tools
       - uses: reactivecircus/android-emulator-runner@v2
+        timeout-minutes: 15
         with:
           api-level: 34
           target: google_apis
@@ -92,7 +93,7 @@ jobs:
           disk-size: 4096M
           profile: pixel_5
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none -grpc 8554
-          script: python3 tests/device.py
+          script: python3 -u tests/device.py
       - name: Add the screens to the builds branch
         if: always()
         run: |

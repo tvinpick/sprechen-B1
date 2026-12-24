@@ -17,8 +17,8 @@ def speak(file='build/say.raw'):
     try:emulator.injectAudio(pb.AudioPacket(format=form,timestamp=int(time.time()*1e6),audio=pcm[i:i+960]) for i in range(0,len(pcm),960))
     except grpc.RpcError as e:print('No sound for the microphone:',e.code(),e.details())
 app='de.sprechzeit.b1.praxis';out=Path('build/screens');out.mkdir(parents=True,exist_ok=True)
-def sh(*a,check=True):return subprocess.run(['adb',*a],capture_output=True,text=True,check=check).stdout
-def shot(name):(out/(name+'.png')).write_bytes(subprocess.run(['adb','exec-out','screencap','-p'],capture_output=True,check=True).stdout)
+def sh(*a,check=True):return subprocess.run(['adb',*a],capture_output=True,text=True,check=check,timeout=240).stdout
+def shot(name):(out/(name+'.png')).write_bytes(subprocess.run(['adb','exec-out','screencap','-p'],capture_output=True,check=True,timeout=60).stdout)
 def crash():
     log=sh('logcat','-d','-s','AndroidRuntime:E','NemeckijB1:*','*:F')
     print(log[-3000:]);return 'FATAL EXCEPTION' in log
