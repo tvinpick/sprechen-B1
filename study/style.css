@@ -1,5 +1,5 @@
-@font-face{font-family:Schild;src:url(HEAD_DATA) format('woff');font-weight:800;font-display:swap}
-@font-face{font-family:Sofia;src:url(TEXT_DATA) format('woff');font-weight:400 800;font-display:swap}
+@font-face{font-family:Schild;src:url(HEAD_DATA) format('woff');font-weight:800;font-display:block}
+@font-face{font-family:Sofia;src:url(TEXT_DATA) format('woff');font-weight:400 800;font-display:block}
 /* Graphite and steel plates with copper; the light theme is concrete */
 :root{--bg:#212527;--paper:#2c3134;--ink:#ece7dc;--sub:#adada5;--soft:#383f43;--line:#495156;--accent:#d8935b;--slab:#c97f45;--edge:#86512a;--onslab:#1a1d1f;--on:#d8935b;--red:#ea917d;--shade:#ffffff17;
  --yes:#34473b;--no:#56352f;--yesline:#7fa678;--noline:#c8685a;--me:#3a332d;

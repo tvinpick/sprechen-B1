@@ -6,6 +6,7 @@ Kotlin standard library 1.9.25, Copyright JetBrains s.r.o. and Kotlin contributo
 Audio examples generated with Piper, thorsten medium, German, Thorsten Voice, CC0. https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/medium
 Partner's voice generated with Piper, kerstin low, German, CC0. https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/kerstin/low
 Sofia Sans and Sofia Sans Extra Condensed fonts, SIL Open Font License (www/OFL.txt). https://github.com/lettersoup/Sofia-Sans
+Pictures of the topics and figures of people: drawn for this app.
 Signs: Fluent Emoji High Contrast, Copyright (c) Microsoft Corporation, MIT License (Fluent-Emoji-LICENSE.txt). https://github.com/microsoft/fluentui-emoji
 Photographs by contributors to Pexels. https://www.pexels.com/license/
 https://www.pexels.com/photo/4173323/

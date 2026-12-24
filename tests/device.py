@@ -43,7 +43,20 @@ def js(code):
     r=r['result']
     if 'exceptionDetails' in r:raise RuntimeError(r['exceptionDetails'])
     return r['result'].get('value')
-print('WebView',js('navigator.userAgent'));shot('1-home')
+print('WebView',js('navigator.userAgent'))
+def ready(name):
+    # Waits until the letters and the pictures on the screen are really there, then takes the screenshot
+    at=time.time()
+    for _ in range(40):
+        fonts,all_,bad=js("""document.fonts.ready.then(()=>{const seen=[...document.images].filter(i=>{const r=i.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight&&r.width});
+          return [document.fonts.check('800 20px Schild')&&document.fonts.check('500 17px Sofia'),seen.length,seen.filter(i=>!i.complete||!i.naturalWidth).length]})""")
+        if fonts and not bad:break
+        time.sleep(.5)
+    print('Screen',name,'fonts',fonts,'pictures',all_,'missing',bad,'after',round(time.time()-at,1),'s');assert fonts and not bad and all_,'Pictures or letters are missing: '+name
+    time.sleep(4);shot(name)
+ready('1-home')
+for name,code in (('a-themes',"open_('group',{g:'plan'})"),('b-lesson',"home();openTheme('hike')"),('c-experience',"home();open_('xmain')"),('d-light',"home();st.light=true;home()")):js(code);ready(name)
+js("st.light=false;home()")
 # Recordings of both voices
 for who in ('',"p"):
     text,ms=js("""new Promise(done=>{const t=Object.values(replies.sie).flat()[1][0],at=Date.now(),old=window.spoken;
@@ -89,7 +102,7 @@ wait("view.said?1:0",40,'No reply');time.sleep(2);shot('6-talk');print('The part
 # The exam keeps recording while the next step opens
 js("home();startExam();drawTicket('goethe');examNext();examNext()");time.sleep(1);js("document.querySelector('.talkbtn').click()");wait("document.querySelector('.mic')?.dataset.state==='on'",30,'No microphone in the exam')
 speak();shot('7-exam');js("examNext()");time.sleep(6);print('Exam heard:',js("JSON.stringify(ex.said[1])"))
-js("home()");shot('8-end')
+js("home()");ready('8-end')
 assert not crash(),'Crash'
 js("openTheme('kita')")
 sh('shell','input','keyevent','4');time.sleep(1);print('After back:',js('view.page'))
