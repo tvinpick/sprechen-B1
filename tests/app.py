@@ -77,6 +77,7 @@ with sync_playwright() as pw:
              swap({i:n});see(t.id)}}
             else if(s==='build')for(let i=0;i<tasks(t).length;i++){swap({i,won:false,put:[],no:[]});see(t.id);swap({won:true});see(t.id)}
             else for(let i=0;i<lines(t).length;i++){swap({i,show:s==='try'});see(t.id);for(const b of document.querySelectorAll('.tab')){b.click();see(t.id)}if(s==='try'){swap({show:false});see(t.id)}}}}
+          for(const t of ranked.filter(t=>t.type==='talk')){home();startExam('goethe');ex.pair=[t.id,t.id];ex.i=0;render();see('choice '+t.id)}
           for(const f of ['goethe','telc','dtz'])for(let j=0;j<12;j++){home();startExam();drawTicket(f);while(ex.i<ex.steps.length){see(f);if(ex.i>=0&&j%2)keep(ex.i,[{text:'heute spreche ich über mein thema weil es interessant ist',sec:20}]);examNext()}see(f);markPoint(1,0);for(const b of document.querySelectorAll('.tab')){b.click();see(f)}}
           return [n,bad]}""")
         assert not n[1],(w,n[1][:5]);views+=n[0]
