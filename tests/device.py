@@ -89,6 +89,7 @@ def wait(code,seconds,what):
 def say(selector):
     # Plays the recordings of the sample into the microphone
     ids=js(f"[...document.querySelectorAll('{selector}')].map(x=>clip(x.textContent))");names=''
+    assert ids,'Nothing to say: '+selector
     for k in ids:names+=f"file '../local/voice/{k}.ogg'\n"
     Path('build/say.txt').write_text(names)
     subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i','build/say.txt','-ar','16000','-ac','1','-f','s16le','build/say.raw'],check=True)
@@ -101,8 +102,8 @@ print('Result:',text);time.sleep(1);shot('5-result')
 print('Replay',js("""new Promise(done=>{const old=window.spoken;window.spoken=(n,ok)=>{window.spoken=old;done(ok)};Reader.replay(++token)})"""))
 heard=js("[document.querySelectorAll('.same .yes').length,document.querySelectorAll('.same span').length]");print('Words heard',heard)
 # A turn of the talk with the phone: the question sounds, the answer is recognised, the partner reacts
-js("home();solo('kita');swap({i:1})");time.sleep(2);js("document.querySelector('.p-eg').hidden=false")
-js("hush();document.querySelector('.talkbtn').click()");wait("document.querySelector('.mic')?.dataset.state==='on'",30,'No microphone in the talk');say('.p-eg .lines .s')
+js("home();solo('kita');swap({i:1})");time.sleep(2);js("document.querySelector('.p-how').hidden=false")
+js("hush();document.querySelector('.talkbtn').click()");wait("document.querySelector('.mic')?.dataset.state==='on'",30,'No microphone in the talk');say('.p-how .lines .s')
 wait("view.said?1:0",40,'No reply');time.sleep(2);shot('6-talk');print('The partner heard:',js("view.said.text"),'| reply:',js("view.reply"))
 # The exam keeps recording while the next step opens
 js("home();startExam();drawTicket('goethe');examNext();examNext()");time.sleep(1);js("document.querySelector('.talkbtn').click()");wait("document.querySelector('.mic')?.dataset.state==='on'",30,'No microphone in the exam')
