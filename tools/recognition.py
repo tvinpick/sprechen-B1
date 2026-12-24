@@ -77,18 +77,26 @@ def engines():
     def g(x):
         s=off.create_stream();s.accept_waveform(16000,x);off.decode_stream(s);return s.result.text
     yield 'transducer-en-de',g
+def level(x,gain):return np.round(x*gain*32767).clip(-32768,32767).astype(np.float32)/32768
+def louder(x):
+    # The same as in Mic.java: the gain follows the loudest speech so far
+    out=x.copy();peak=0.
+    for i in range(0,len(x),1600):
+        peak=max(peak*.995,float(np.abs(x[i:i+1600]).max(initial=0)));out[i:i+1600]*=min(12,max(1,.35/max(peak,1e-4)))
+    return out.clip(-1,1)
 if __name__=='__main__':
     data=clips();rng=np.random.default_rng(3);shown=collections.defaultdict(list)
-    loud=[(k,t,noisy(x,12,rng)) for k,t,x in data]
+    noise=[(k,t,noisy(x,12,rng)) for k,t,x in data]
+    tests={'':data,' noise':noise}
+    if 'levels' in sys.argv:tests={f' {n} x{g}'+(' louder' if up else ''):[(k,t,(louder if up else lambda x:x)(level(x/max(.01,np.abs(x).max())*.5,g))) for k,t,x in rows] for n,rows in (('clean',data),('noise',noise)) for g in (1,.1,.03) for up in (False,True)}
     for name,hear in engines():
-        line=[]
-        for label,rows in(('',data),(' noise',loud)):
+        if 'levels' in sys.argv and name!='kroko modified_beam_search':continue
+        for label,rows in tests.items():
             e=collections.Counter();n=collections.Counter();start=time.time();sec=0
             for i,(k,t,x) in enumerate(rows):
                 got=hear(x);a,b=words(t),words(got);e[k]+=distance(a,b);n[k]+=len(a);sec+=len(x)/16000
-                if not label and k=='east' and i<25:shown[t].append((name,got))
-            line+=[f'{k}{label} {100*e[k]/n[k]:.1f}%' for k in n]+[f'speed {(time.time()-start)/sec:.3f}']
-        print('WER',name,'|',' | '.join(line),flush=True)
+                if not label and k=='east':shown[t].append((name,got))
+            print('WER',name+label,'|',' | '.join([f'{k} {100*e[k]/n[k]:.1f}%' for k in n]+[f'all {100*sum(e.values())/sum(n.values()):.1f}%',f'speed {(time.time()-start)/sec:.3f}']),flush=True)
     for t,v in shown.items():
         print('\n#',t)
         for a,b in v:print('   ',a[:22].ljust(23),b)
