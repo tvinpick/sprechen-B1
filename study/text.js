@@ -38,6 +38,7 @@ const flows={
  self:[['waving-hand','Имя'],['house','Город'],['office-worker','Работа'],['red-question-mark','Спроси']],
  photo:[['eyes','Что видно'],['thinking-face','Догадка'],['person-standing','Мой опыт'],['world-map','Моя страна']],
  discuss:[['open-book','Мой текст'],['speech-balloon','Моё мнение'],['person-standing','Пример'],['red-question-mark','Спроси']]};
+const meEnd=['Und Sie? Woher kommen Sie?','А вы? Откуда вы?'];
 const praise=t=>t.fb?.[1]||'Mir hat Ihr Vortrag gefallen, besonders das Beispiel aus Ihrem Alltag. Eine Frage habe ich noch: '+t.a[0][4];
 const praiseRu=t=>t.fb?.[2]||'Мне понравился ваш доклад, особенно пример из жизни. У меня ещё есть вопрос: '+t.a[0][5];
 function sentences(s){
@@ -65,6 +66,12 @@ function allGerman(){
  for(const e of Object.values(xp.exams))for(const x of e.say)out.push(x[1]);
  for(const x of xp.phrases)out.push(x[1]);
  for(const x of [...xp.level,...xp.grammar])out.push(x[2]);
+ for(const x of xp.call)out.push(x[1]);
+ for(const m of training.me)out.push(...m[3].map(x=>x[0]));
+ for(const x of training.follow)out.push(x[0],x[2]);
+ for(const g of training.sound)out.push(g[2],...g[4].flatMap(x=>[x[0],x[2]]));
+ for(const h of training.hard)out.push(...h[5].map(x=>x[3]));
+ out.push(meEnd[0]);
  for(const m of Object.values(moves).flat())out.push(...m[2]);
  for(const c of Object.values(checks).flat())out.push(c[1]);
  out.push(...Object.values(replies.sie).flat().map(x=>x[0]));

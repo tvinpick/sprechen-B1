@@ -56,3 +56,12 @@ living|In der Stadt ist viel Leute.|In der Stadt gibt es viele Leute.|В гор�
 food|Das Essen ist geschmackvoll.|Das Essen schmeckt gut.|Еда вкусная.|Geschmackvoll — «со вкусом» об интерьере или одежде. О еде — schmeckt gut или ist lecker.
 reisen|Ich fahre nach die Türkei.|Ich fahre in die Türkei.|Я еду в Турцию.|Страны с артиклем: in die Türkei, in die Schweiz. Без артикля: nach Deutschland, nach Kasachstan.
 animals|Ich liebe die Tiere sehr.|Ich mag Tiere sehr.|Я очень люблю животных.|Lieben — сильное слово, для людей. О животных, еде и хобби — mögen.
+fourday|Ich arbeite in Montag.|Ich arbeite am Montag.|Я работаю в понедельник.|Дни недели — am: am Montag, am Wochenende. Месяцы — im: im Mai.
+carfree|Ich gehe mit den Füßen.|Ich gehe zu Fuß.|Я иду пешком.|«Пешком» — zu Fuß, без артикля. Транспорт — mit dem Bus.
+bio|Ich esse viele Obst.|Ich esse viel Obst.|Я ем много фруктов.|Obst бывает только в единственном числе: viel Obst. Яблоки можно посчитать: viele Äpfel.
+solotrip|Ich war allein nach Prag gefahren.|Ich bin allein nach Prag gefahren.|Я ездил один в Прагу.|О поездке в прошлом рассказывают с ich bin … gefahren.
+cinema|Ich sehe den Film in Deutsch.|Ich sehe den Film auf Deutsch.|Я смотрю фильм на немецком.|На языке — auf Deutsch, auf Russisch: фильм, книга, разговор.
+allday|Ich nehme mein Kind von der Schule.|Ich hole mein Kind von der Schule ab.|Я забираю ребёнка из школы.|Забирать — abholen. Приставка ab уходит в конец.
+latelearn|Mein Bruder ist alter als ich.|Mein Bruder ist älter als ich.|Мой брат старше меня.|В сравнении у alt и jung появляется умлаут: älter, jünger.
+oldage|Ich helfe meine Oma.|Ich helfe meiner Oma.|Я помогаю бабушке.|Helfen требует дательного: meiner Oma, meinem Vater, den Kindern.
+extreme|Ich habe Angst von Hunden.|Ich habe Angst vor Hunden.|Я боюсь собак.|Angst haben vor: vor Hunden, vor der Prüfung.

@@ -23,3 +23,11 @@ kidsday|Wo spielen?:где играть|Welche Spiele?:чем занять|Essen
 grandma|Zug oder Bus?:поезд или автобус|Wer fährt mit?:кто поедет с ней|Gepäck:багаж|Wo wohnt sie dort?:где она там живёт
 vienna|Wann und wie lange?:когда и на сколько|Wie hinfahren?:как ехать|Wo schlafen?:где ночевать|Was ansehen?:что посмотреть
 classroom|Welche Ideen?:какие идеи|Was besorgen?:что достать|Wer bezahlt?:кто платит|Wann und mit wem?:когда и с кем
+cleanup|Wann?:когда|Wer hilft?:кто поможет|Was brauchen wir?:что нужно|Wohin mit dem Müll?:куда мусор
+guest|Wer holt sie ab?:кто встретит|Wo schläft sie?:где ночует|Was zeigen wir ihr?:что покажем|Was kochen wir?:что приготовим
+newcol|Erster Tag?:первый день|Wer zeigt was?:кто что покажет|Welche Aufgaben?:какие задачи|Welches Geschenk?:какой подарок
+flat|Wo suchen?:где искать|Was schreiben?:что писать|Welche Papiere?:какие бумаги|Wer geht mit?:кто пойдёт с ним
+gamenight|Wann?:когда|Bei wem?:у кого|Welche Spiele?:какие игры|Was essen wir?:что едим
+concert|Welche Musik?:какая музыка|Wann?:когда|Wer kauft die Karten?:кто купит билеты|Wie nach Hause?:как домой
+xmasparty|Wann?:когда|Wo?:где|Welches Programm?:что делаем|Wer bezahlt?:кто платит
+cookeve|Wann und wo?:когда и где|Wer kocht was?:кто что готовит|Was einkaufen?:что купить|Wer spült ab?:кто моет посуду

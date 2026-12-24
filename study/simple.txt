@@ -880,3 +880,112 @@ Arbeiten Sie viel?|Вы много работаете?|Ja, manchmal zu viel.|Д�
 Brauchen Sie viel Geld?|Вам нужно много денег?|Nein, genug für Miete und Essen.|Нет, лишь бы хватало на жильё и еду.
 Wann haben Sie frei?|Когда у вас выходной?|Am Sonntag.|В воскресенье.
 Was ist wichtiger, Geld oder Zeit?|Что важнее, деньги или время?|Die Familie ist am wichtigsten.|Важнее всего семья.
+@fourday
+Arbeiten Sie fünf Tage?|Вы работаете пять дней?|Ja, von Montag bis Freitag.|Да, с понедельника по пятницу.
+Was machen Sie an einem freien Tag?|Что вы делаете в свободный день?|Ich schlafe länger und koche.|Сплю подольше и готовлю.
+Wer muss auch am Sonntag arbeiten?|Кто должен работать и в воскресенье?|Ärzte und Busfahrer.|Врачи и водители автобусов.
+Sind vier Tage genug?|Четырёх дней достаточно?|Ja, ich glaube schon.|Да, думаю, да.
+@carfree
+Sind Sie oft in der Innenstadt?|Вы часто бываете в центре?|Ja, am Wochenende.|Да, по выходным.
+Wann kommen die Lieferwagen?|Когда приезжают фургоны?|Früh am Morgen.|Рано утром.
+Sind die Geschäfte dafür?|Магазины за это?|Manche ja, manche nein.|Одни да, другие нет.
+Gehen Sie viel zu Fuß?|Вы много ходите пешком?|Ja, jeden Tag.|Да, каждый день.
+@bio
+Kaufen Sie Bio-Milch?|Вы покупаете биомолоко?|Ja, für die Kinder.|Да, для детей.
+Wo steht, dass es Bio ist?|Где написано, что это био?|Auf der Packung.|На упаковке.
+Ist Bio gesund?|Био полезно?|Ich glaube schon.|Думаю, да.
+Wo kaufen Sie Gemüse?|Где вы покупаете овощи?|Am Samstag auf dem Markt.|В субботу на рынке.
+@solotrip
+Fahren Sie gern allein weg?|Вы любите уезжать одни?|Nein, lieber mit Freunden.|Нет, лучше с друзьями.
+Haben Sie Angst?|Вам страшно?|Ja, ein bisschen.|Да, немного.
+Ist das Hotel teuer?|Гостиница дорогая?|Ja, für eine Person schon.|Да, для одного дорого.
+Wohin möchten Sie fahren?|Куда вы хотите поехать?|Ich möchte ans Meer.|Хочу на море.
+@cinema
+Gehen Sie oft ins Kino?|Вы часто ходите в кино?|Nein, zweimal im Jahr.|Нет, два раза в год.
+Sehen Sie gern Komödien?|Вы любите комедии?|Ja, sehr gern.|Да, очень.
+Lesen Sie die Untertitel?|Вы читаете субтитры?|Ja, das hilft mir.|Да, это мне помогает.
+Gibt es bei Ihnen ein Kino?|У вас есть кинотеатр?|Ja, im Zentrum.|Да, в центре.
+@allday
+Wann kommt Ihr Kind nach Hause?|Когда ваш ребёнок приходит домой?|Um vier Uhr.|В четыре часа.
+Was macht es am Nachmittag?|Что он делает после обеда?|Es spielt und lernt.|Играет и учится.
+Isst es in der Schule?|Он ест в школе?|Ja, jeden Tag.|Да, каждый день.
+Ist es am Abend müde?|Вечером он устаёт?|Ja, sehr oft.|Да, очень часто.
+@latelearn
+Lernt Ihre Mutter noch etwas?|Ваша мама ещё чему-то учится?|Ja, sie lernt Englisch.|Да, она учит английский.
+Was möchten Sie lernen?|Чему вы хотите научиться?|Ich möchte schwimmen lernen.|Хочу научиться плавать.
+Lernen Kinder schnell?|Дети быстро учатся?|Ja, sehr schnell.|Да, очень быстро.
+Was hilft beim Lernen?|Что помогает учиться?|Zeit und eine kleine Gruppe.|Время и маленькая группа.
+@oldage
+Wohnen Ihre Großeltern allein?|Ваши бабушка и дедушка живут одни?|Nein, bei meiner Tante.|Нет, у моей тёти.
+Ist ein Aufzug wichtig?|Лифт важен?|Ja, sehr wichtig.|Да, очень важен.
+Wer hilft den Eltern?|Кто помогает родителям?|Meine Schwester und ich.|Моя сестра и я.
+Möchten Sie mit Freunden wohnen?|Вы хотели бы жить с друзьями?|Ja, das wäre schön.|Да, было бы хорошо.
+@extreme
+Machen Sie Sport?|Вы занимаетесь спортом?|Ja, ich laufe im Park.|Да, бегаю в парке.
+Ist Klettern gefährlich?|Лазать опасно?|Ja, ohne Trainer schon.|Да, без тренера опасно.
+Hatten Sie schon einen Unfall?|У вас уже был несчастный случай?|Nein, zum Glück nicht.|Нет, к счастью.
+Fahren Sie Ski?|Вы катаетесь на лыжах?|Nein, ich habe Angst.|Нет, мне страшно.
+@cleanup
+Hast du am Samstag Zeit?|У тебя есть время в субботу?|Ja, am Vormittag.|Да, до обеда.
+Wer hilft uns?|Кто нам поможет?|Die Nachbarn aus dem Haus.|Соседи по дому.
+Was brauchen wir?|Что нам нужно?|Handschuhe und Säcke.|Перчатки и мешки.
+Wo treffen wir uns?|Где встретимся?|Um zehn am Eingang.|В десять у входа.
+Wer holt den Müll?|Кто заберёт мусор?|Die Stadt, am Montag.|Город, в понедельник.
+Kommen auch Kinder?|Дети тоже придут?|Ja, mit ihren Eltern.|Да, с родителями.
+Und wenn es regnet?|А если пойдёт дождь?|Dann machen wir es später.|Тогда сделаем позже.
+@guest
+Wann kommt sie an?|Когда она приезжает?|Am Freitag um sechs.|В пятницу в шесть.
+Hast du ein Bett für sie?|У тебя есть для неё кровать?|Ja, ein großes Sofa.|Да, большой диван.
+Was sehen wir uns an?|Что посмотрим?|Das Schloss und den Markt.|Дворец и рынок.
+Ist alles fertig?|Всё готово?|Ja, ich hole sie ab.|Да, я её встречу.
+Was macht sie am Montag?|Что она делает в понедельник?|Sie geht in die Stadt.|Идёт в город.
+Spricht sie Deutsch?|Она говорит по-немецки?|Nein, nur ein paar Wörter.|Нет, только несколько слов.
+Was essen wir?|Что будем есть?|Suppe und Braten.|Суп и жаркое.
+@newcol
+Wann fängt sie an?|Когда она начинает?|Am Montag um acht.|В понедельник в восемь.
+Zeigst du ihr das Büro?|Ты покажешь ей офис?|Ja, sehr gern.|Да, с удовольствием.
+Was macht sie zuerst?|Что она делает сначала?|Sie schaut uns zu.|Смотрит, как работаем мы.
+Wo treffen wir uns?|Где встретимся?|Unten am Eingang.|Внизу у входа.
+Wo essen wir?|Где поедим?|In der Kantine.|В столовой.
+Was schenken wir ihr?|Что ей подарим?|Eine kleine Pflanze.|Маленький цветок.
+Wer hilft ihr später?|Кто ей потом поможет?|Du und ich.|Ты и я.
+@flat
+Wo sucht er?|Где он ищет?|Im Internet und in der Zeitung.|В интернете и в газете.
+Schreibst du mit ihm?|Ты напишешь с ним вместе?|Ja, heute Abend.|Да, сегодня вечером.
+Was braucht er?|Что ему нужно?|Papiere von der Arbeit.|Бумаги с работы.
+Wer geht mit?|Кто пойдёт с ним?|Wir beide zusammen.|Мы оба вместе.
+Ist die Heizung wichtig?|Отопление важно?|Ja, im Winter sehr.|Да, зимой очень.
+Ist die Wohnung teuer?|Квартира дорогая?|Ja, in der Stadt schon.|Да, в городе дорогая.
+Wie geht es ihm?|Как у него дела?|Er ist ein bisschen traurig.|Он немного грустит.
+@gamenight
+Passt dir der Freitag?|Тебе подходит пятница?|Ja, ab sieben Uhr.|Да, с семи часов.
+Spielst du gern Karten?|Ты любишь играть в карты?|Ja, sehr gern.|Да, очень.
+Wo spielen wir?|Где играем?|Bei dir am großen Tisch.|У тебя за большим столом.
+Was fehlt noch?|Чего ещё не хватает?|Nur die Getränke.|Только напитков.
+Wer kommt?|Кто придёт?|Acht gute Freunde.|Восемь хороших друзей.
+Und was macht Thomas?|А что делает Томас?|Er macht die Musik.|Он ставит музыку.
+Ist das zu laut?|Это не слишком громко?|Nein, die Fenster sind zu.|Нет, окна закрыты.
+@concert
+Welche Musik magst du?|Какую музыку ты любишь?|Ich mag ruhige Musik.|Люблю спокойную музыку.
+Hast du am Samstag Zeit?|У тебя есть время в субботу?|Ja, am Abend.|Да, вечером.
+Kaufst du die Karten?|Ты купишь билеты?|Ja, noch heute.|Да, ещё сегодня.
+Wann treffen wir uns?|Когда встретимся?|Um sieben bei dir.|В семь у тебя.
+Fährt nachts ein Bus?|Ночью ходит автобус?|Ja, um halb zwölf.|Да, в половине двенадцатого.
+Ist das teuer?|Это дорого?|Nein, nur zwanzig Euro.|Нет, всего двадцать евро.
+Und bei Regen?|А в дождь?|Wir nehmen Jacken mit.|Возьмём куртки.
+@xmasparty
+Wann feiern wir?|Когда празднуем?|Am ersten Freitag im Dezember.|В первую пятницу декабря.
+Wo feiern wir?|Где празднуем?|Im Restaurant am Markt.|В ресторане на рыночной площади.
+Gibt es Geschenke?|Будут подарки?|Ja, kleine Geschenke.|Да, маленькие.
+Wer schreibt die Einladung?|Кто напишет приглашение?|Das mache ich gern.|Я с удовольствием.
+Zahlt die Firma?|Фирма заплатит?|Ja, einen Teil.|Да, часть.
+Kommen alle?|Придут все?|Ja, fast alle.|Да, почти все.
+Gibt es etwas ohne Fleisch?|Есть что-нибудь без мяса?|Ja, Nudeln mit Gemüse.|Да, лапша с овощами.
+@cookeve
+Wann kochen wir?|Когда готовим?|Am Mittwoch um sechs.|В среду в шесть.
+Was kochst du?|Что ты приготовишь?|Ich mache eine Suppe.|Сварю суп.
+Gibt es dort eine Küche?|Там есть кухня?|Ja, eine kleine.|Да, маленькая.
+Wer schreibt die Liste?|Кто напишет список?|Das mache ich heute.|Я сегодня сделаю.
+Sind da Nüsse drin?|Там есть орехи?|Nein, keine Nüsse.|Нет, без орехов.
+Wer spült danach?|Кто потом моет посуду?|Wir alle zusammen.|Мы все вместе.
+Kommt deine Familie mit?|Твоя семья придёт?|Ja, sehr gern.|Да, с удовольствием.

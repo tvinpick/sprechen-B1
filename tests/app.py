@@ -46,12 +46,18 @@ with sync_playwright() as pw:
     views=0
     for w,size in WIDTHS:
         p=start({'scale':size},w,w!=412)
-        shots=["home()","open_('xmain')",*(f"home();open_('xstories');swap({{f:'{f}'}})" for f in ('all','no','goethe','telc','dtz')),*(f"home();st.kind='{k}';open_('xscores')" for k in ('goethe','telc','dtz')),*(f"home();open_('{x}')" for x in ('xphrases','xlevel','xdont','xtopics','xplan')),"home();open_('themes')","open_('pairStart')","open_('phrases')","open_('easy')","open_('vocab')","findWord('aus')","home();drillNew(1)","swap({i:5})","swap({won:true})","swap({i:20,won:false})","swap({won:true})","swap({i:view.q.length})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
+        shots=["home()","open_('xmain')",*(f"home();open_('xstories');swap({{f:'{f}'}})" for f in ('all','no','goethe','telc','dtz')),*(f"home();st.kind='{k}';open_('xscores')" for k in ('goethe','telc','dtz')),*(f"home();open_('{x}')" for x in ('xphrases','xlevel','xdont','xtopics','xplan','xwhich','me','ears','hard')),"home();open_('themes')","open_('pairStart')","open_('phrases')","open_('easy')","open_('vocab')","findWord('aus')","home();drillNew(1)","swap({i:5})","swap({won:true})","swap({i:20,won:false})","swap({won:true})","swap({i:view.q.length})","open_('secrets')","open_('sheet')","open_('reports')","open_('settings')","open_('plan')","st.date='2099-01-01';st.done.kita=1;st.due.kita=[1,0];home()","open_('plan')","st.date='';st.done={};st.due={};home()","open_('about')","startExam()"]
         shots+=["open_('group',{g:'%s'})"%g for g in p.evaluate('groups.map(g=>g[0])')]
         shots+=["open_('wordSet',{g:%d})"%g for g in range(p.evaluate('sets.length'))]
         shots+=["open_('phraseList',{g:%s})"%json.dumps(g,ensure_ascii=False) for g in p.evaluate('[...new Set(phrases.map(p=>p[0]))]')]
         shots+=["open_('guide',{k:'%s',i:%d})"%(k,i) for k,n in p.evaluate("themes.filter(t=>t.type==='guide').map(t=>[t.id,t.c.length])") for i in range(n)]
         shots+=["open_('better',{i:%d,pick:%d})"%(i,j) for i in range(p.evaluate('mistakes().length')) for j in (0,1,2)]
+        # Exercises: about yourself, quick questions, a difficult partner, sounds
+        shots+=["home();open_('mePick',{m:%d})"%i for i in range(p.evaluate('training.me.length'))]
+        shots+=["st.name='Ivan';st.me={from:0,since:3,home:1,family:1,work:0,german:'Ich lerne mit einer App.',langs:2,free:6,goal:0};home();open_('me')","open_('meTell')","view.memo=true;render()","home();open_('blitz',{i:-1})"]
+        shots+=["blitzNew(%s)"%o for o in ('true','false')]+["swap({i:%d,said:%s})"%(i,s) for i in range(10) for s in ('null',"{text:'ich finde das gut weil es hilft',sec:4}",'{}')]+["view.log=[{text:'ich finde das gut weil es hilft',sec:4}];swap({i:10,said:null})"]
+        shots+=["home();open_('hardDo',{h:%d,i:%d,good:0,said:%s})"%(h,i,s) for h in range(p.evaluate('training.hard.length')) for i in range(6) for s in ('null',"{text:'darf ich etwas fragen',sec:4}",'{}')]
+        for g in range(p.evaluate('training.sound.length')):shots+=["home();open_('earDo',{g:%d,i:-1})"%g,"earNew()","earPick(0)","swap({i:3,pick:undefined});earPick(1)","swap({i:8})"]
         for js in shots:
             p.evaluate(js);bad=p.evaluate(check);assert not bad,(w,js,bad);views+=1
         n=p.evaluate("()=>{const check=%s,bad=[];let n=0;const see=k=>{n++;const x=check();if(x.length)bad.push([k,view.page,view.i,x])};"%check+"""
@@ -125,6 +131,26 @@ with sync_playwright() as pw:
     p.click(me+'.t-tip');assert p.locator(me+'.p-tip').is_visible() and not p.locator(me+'.p-ru').is_visible()
     p.click(big);assert p.locator(me+'.p-tip').is_visible() and p.locator(me+'.t-tip').get_attribute('aria-expanded')=='true'
     p.click(me+'.t-tip');assert not p.locator('.panel:visible').count()
+    # A talk from memory shows the picture and the first words, keeps silent and opens a sentence on a tap (reported by the user: no pictures there)
+    p.evaluate("home();openTheme('kita');openStep('speech')");p.click('.pill.wide');n=p.evaluate('calls.length')
+    assert p.locator('.slide>.stage').is_visible() and p.locator('.recall .start').count()==p.locator('.recall .say').count()>3 and not p.locator('.recall .de:visible').count()
+    p.locator('.recall .say').nth(1).click();assert p.locator('.recall .de:visible').count()==1 and p.locator('.recall .s.on').count()==1
+    p.click(big);assert 'Слайд 2' in p.inner_text('.slide') and not p.locator('.recall .de:visible').count() and p.locator('.s.on').count()==0
+    assert p.evaluate("Promise.all([0,1,2,3,4].map(i=>{swap({i});return document.querySelector('.slide>.stage').src})).then(x=>new Set(x).size)")==4
+    p.click('.pill.wide');assert not p.locator('.recall').count()
+    # About yourself: choose sentences, keep an own one, hear the whole story
+    p.evaluate("home();open_('me')");assert not p.locator(big).count();p.fill('.ask-name input','Ivan')
+    for i in (0,1,4):p.locator('.row').nth(i).click();p.locator('.card .pill').first.click()
+    p.locator('.row').nth(2).click();p.fill('textarea','Ich wohne in Bayreuth.');p.click(big);assert p.evaluate("JSON.parse(box).me.home==='Ich wohne in Bayreuth.'&&JSON.parse(box).me.from===0")
+    p.click(big);assert all(x in p.inner_text('.slide') for x in ('Ich heiße Ivan.','aus Kasachstan','Ich wohne in Bayreuth.','Woher kommen Sie?'));p.locator('.sounds .ear').first.click()
+    assert speech[p.evaluate('calls.at(-1)[0]')]=='Ich komme aus Kasachstan.'
+    p.click(big);assert p.evaluate("view.page==='blitz'&&view.list.length===10&&new Set(view.list.map(x=>x[0])).size===10")
+    # Sounds: eight words, one mistake, the best result stays
+    p.evaluate("home();open_('ears')");p.locator('.row').nth(3).click();p.click(big);voices=set()
+    for i in range(8):
+        k=p.evaluate('view.q[view.i][1]');c=p.evaluate('calls.at(-1)[0]');voices.add(p.locator('.hear[data-voice]').count());w=p.locator('.words2 button b').nth(k).inner_text()
+        assert speech[c]==w and not p.locator(big).count();p.locator('.words2 button').nth(k if i else 1-k).click();assert p.locator('.words2 .good').count()==1 and p.locator('.words2 .wrong').count()==(0 if i else 1);p.click(big)
+    assert voices=={0,1} and '7 из 8' in p.inner_text('h1') and p.evaluate("JSON.parse(box).ears[3]===7");p.click(big);assert p.evaluate("view.page==='ears'")
     # 3. Voice: the first phrase plays by itself, a tap plays one sentence, a button plays the block, a second tap stops it
     p.evaluate("st.tapped=false;home();openTheme('kita');openStep('speech')");assert speech[p.evaluate('calls.at(-1)[0]')]==p.locator('.say .s').first.inner_text()
     p.evaluate('spoken(calls.at(-1)[2],false)');assert not p.inner_text('#toast') and not p.locator('.s.on').count()
@@ -203,6 +229,16 @@ with sync_playwright() as pw:
     assert 'Gehen Sie gern in den Zoo?' in p.inner_text('#root');p.click('.talkbtn');speak('ja mit meiner tochter');assert p.evaluate("view.reply")=='ok'
     p.click('.t-how') if p.locator('.t-how').count() else None;p.click(big);p.evaluate('soloNext()');assert 'Вы любите фильмы о животных?' in p.inner_text('#root')
     p.click('.t-how');assert 'Sehen Sie gern Filme über Tiere?' in p.inner_text('.p-how');p.click('.talkbtn');speak('sehen sie gern filme über tiere');assert 'im Zoo ist es schöner' in p.inner_text('#root')
+    # A difficult partner: the right move is recognised, every sample contains it
+    lost=p.evaluate("training.hard.flatMap(h=>h[5].filter(x=>!hardWords[h[0]].test(' '+clean(x[3])+' ')).map(x=>x[3]))");assert not lost,lost
+    p.evaluate("home();open_('hard')");p.locator('.tile').nth(2).click();p.click('.talkbtn');speak('entschuldigung darf ich etwas fragen');assert 'Вход в разговор' in p.inner_text('.verdict');p.click(big)
+    p.click('.talkbtn');speak('ja');assert 'не услышан' in p.inner_text('.verdict');p.click(big)
+    for i in range(3):p.evaluate('swap({said:{}})');p.click(big)
+    assert '1 из 5' in p.inner_text('#root') and p.evaluate("!!st.steps['hard-talker']")
+    # Quick questions: the answer is counted
+    p.evaluate("home();open_('blitz',{i:-1})");p.click(big);p.click('.talkbtn');speak('ich finde das gut weil kinder dort freunde finden');assert 'weil' in p.inner_text('.chips');p.click(big)
+    for i in range(9):p.evaluate('swap({said:{}})');p.click(big)
+    assert '9 слов' in p.inner_text('#root') and 'weil' in p.inner_text('#root')
     # Words: new ones are shown first, a mistake asks the word again and leaves it unknown, the others come back later
     p.evaluate("home();open_('vocab')");p.fill('.find','umzug');assert p.locator('.entry').count()>=1 and 'переезд' in p.inner_text('#found') and not p.locator('#sets').is_visible();p.fill('.find','')
     assert p.locator('#sets').is_visible();p.evaluate('drillNew(3)');w=p.evaluate('view.list');assert len(w)==10 and p.evaluate('view.q.map(x=>x[0]).join()')==','.join((['card']*5+['mean']*5)*2+['back']*10)

@@ -60,7 +60,7 @@ def ready(name):
     print('Screen',name,'fonts',fonts,'pictures',all_,'missing',bad,'after',round(time.time()-at,1),'s');assert fonts and not bad and all_,'Pictures or letters are missing: '+name
     time.sleep(4);shot(name)
 ready('1-home')
-for name,code in (('a-themes',"open_('group',{g:'plan'})"),('b-lesson',"home();openTheme('hike')"),('c-experience',"home();open_('xmain')"),('d-light',"home();st.light=true;home()")):js(code);ready(name)
+for name,code in (('a-themes',"open_('group',{g:'plan'})"),('b-lesson',"home();openTheme('hike')"),('c-experience',"home();open_('xmain')"),('e-memory',"home();openTheme('kita');openStep('speech');view.memo=true;render()"),('f-exercises',"home();open_('pairStart');scrollTo(0,420)"),('d-light',"home();st.light=true;home()")):js(code);ready(name)
 js("st.light=false;home()")
 # Recordings of both voices
 for who in ('',"p"):

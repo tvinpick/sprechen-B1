@@ -119,5 +119,7 @@ function partnerGerman(){
   for(const x of dialog(t)){out.push(x.q);if(x.ask)out.push(x.v[1])}
   for(const x of dialog(t,true))out.push(x.ask?x.v[1]:x.q)
  }
+ for(const h of training.hard)out.push(...h[5].map(x=>x[0]));
+ for(const g of training.sound)for(const x of g[4])out.push(x[0],x[2]);
  return out.filter(Boolean)
 }

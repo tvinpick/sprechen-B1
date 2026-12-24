@@ -212,13 +212,21 @@ for part in Path('study/experience.txt').read_text().strip().split('@')[1:]:
 xp['sources']=dict(xp['sources'])
 assert all(len(x)==8 and x[1] in xp['exams'] and x[3] in('ok','no','wait') and x[6] in xp['sources'] for x in xp['stories'])
 assert not [k for x in [*(s[7] for s in xp['stories']),*(t[2] for t in xp['topics']),*(t[1] for t in xp['ideas'])] for k in x.split() if k not in by_id]
+# Exercises: about yourself, sounds, a difficult partner
+training=dict(me=[],follow=[],sound=[],hard=[])
+for part in Path('study/training.txt').read_text().strip().split('@')[1:]:
+    (kind,*top),*body=[l.split('|') for l in part.strip().split('\n')]
+    if kind=='follow':training[kind]=body
+    else:training[kind].append(top+[body])
+    assert len(top)==dict(me=3,follow=0,sound=4,hard=5)[kind] and {len(x) for x in body}=={dict(me=2,follow=4,sound=4,hard=6)[kind]},part[:200]
+assert not [x for x in [m[2] for m in training['me']]+[h[3] for h in training['hard']] if x not in signs]
 # Drawings without their first and last tag, which are the same in all of them
 pics={f.stem:re.sub(r'^<svg[^>]*>|</svg>$','',f.read_text()) for f in sorted(Path('study/scenes').glob('*.svg'))}
 assert not [a['id'] for a in all_topics if 'pic' not in a and a['id'] not in pics]
 def build():
     css=Path('study/style.css').read_text().replace('HEAD_DATA',uri('src/www/head.woff','font/woff')).replace('TEXT_DATA',uri('src/www/text.woff','font/woff'))
     html=Path('study/page.html').read_text().replace('/*STYLES*/',css+''.join('.a-'+k+'{--i:url('+uri('study/signs/'+k+'.svg','image/svg+xml')+')}\n' for k in sorted(signs)))
-    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words),('BANK',bank),('VOCAB',vocab),('XP',xp),('PICS',pics)]:
+    for name,obj in [('THEMES',all_topics),('PHRASES',phrases),('REPORTS',reports),('SOURCES',sources),('BETTER',better),('TRANSLATIONS',translations),('RULES',rules),('COVERS',covers),('WORDS',words),('BANK',bank),('VOCAB',vocab),('XP',xp),('TRAINING',training),('PICS',pics)]:
         html=html.replace('/*'+name+'*/',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
     html=html.replace("</body>",'<template id="licences">'+Path("src/www/OFL.txt").read_text().replace("&","&amp;").replace("<","&lt;")+'\n'+Path('src/notices/Info.txt').read_text().split('Sofia Sans')[-1]+'</template></body>')
     html=html.replace('/*TEXT*/',Path('study/text.js').read_text()).replace('/*TALK*/',Path('study/talk.js').read_text())

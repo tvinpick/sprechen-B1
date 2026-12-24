@@ -141,3 +141,22 @@ phomework|Pencil|Books|Soccer ball
 pcamping|Tent|Hotel|Mountain
 pki|Robot|Teacher|Mobile phone
 pstress|Balance scale|Alarm clock|House
+fourday|Calendar|Alarm clock|Couch and lamp
+carfree|Cityscape|Running shoe|Bicycle
+bio|Carrot|Seedling|Egg
+solotrip|Backpack|Compass|Airplane
+cinema|Clapper board|Popcorn|Couch and lamp
+allday|School|Alarm clock|Fork and knife with plate
+latelearn|Old woman|Laptop|Graduation cap
+oldage|Old man|House with garden|Two hearts
+extreme|Man climbing|Skis|Mountain
+cleanup|Deciduous tree|Broom|Recycling symbol
+guest|Airplane|Luggage|Castle
+newcol|Office worker|Briefcase|Potted plant
+flat|Key|House|Magnifying glass tilted left
+gamenight|Game die|Pizza|Friends
+concert|Musical notes|Ticket|Guitar
+xmasparty|Christmas tree|Wrapped gift|Wine glass
+cookeve|Cooking|Globe with meridians|Bowl with spoon
+alive|Speech balloon|Smiling face with smiling eyes|Star
+asked|Red question mark|Teacher|Speech balloon

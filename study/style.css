@@ -47,7 +47,9 @@ header{display:flex;align-items:center;gap:12px;padding:12px 0 10px;min-height:6
 .sounds{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 /* A sentence with its sign */
 .lines{display:grid;gap:12px}.say{display:flex;align-items:center;gap:13px;min-height:50px;cursor:pointer}.say .de{flex:1;min-width:0}.say>svg{color:var(--sub);opacity:.7}.say>.art{width:2.7rem;height:2.7rem}.duo{position:relative;width:2.7rem;height:3.1rem;flex:none}.duo .art{position:absolute;width:1.75rem;height:1.75rem;left:0;top:0}.duo .art+.art{left:auto;top:auto;right:0;bottom:0;width:1.6rem;height:1.6rem;opacity:.7}
-.memo .de{visibility:hidden}.memo .say:has(.on) .de{visibility:visible}
+.stage.strip{aspect-ratio:3/1;object-position:50% 45%}
+/* Telling from memory */
+.recall .say .de{display:none}.recall .say.open .de,.recall .say:has(.on) .de{display:block}.recall .say.open .start,.recall .say:has(.on) .start{display:none}.start{font-weight:650;color:var(--sub)}.sounds .wide{flex:1 1 100%;justify-content:center}
 /* Tabs: the open one grows into its panel */
 .tabs{margin-top:14px;--tone:var(--soft)}.tabbar{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3px}.tabbar.n1{grid-auto-columns:auto;justify-content:start}
 .tab{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:7px;min-width:0;min-height:48px;padding:6px 8px;font-weight:650;font-size:min(.94rem,3.9vw);line-height:1.1;text-align:center;background:var(--tone)}.n1 .tab{padding:6px 18px 6px 14px}.n3 .tab,.n4 .tab{flex-direction:column;gap:5px;min-height:60px;font-size:min(.9rem,3.7vw)}
@@ -104,7 +106,7 @@ textarea{width:100%;font:inherit;color:inherit;background:var(--paper);border:0;
 @media(max-width:350px){.two .cover .art+.art{display:none}main{padding-left:12px;padding-right:12px}.tile{padding:12px}.three .tile{gap:9px;padding:10px}.three .tile>.art{width:2rem;height:2rem}.three .tile b{font-size:1.3rem}.face{width:44px;height:44px}.face .art{width:38px;height:38px}.talk{gap:6px}.bubble{padding:12px}.node b{font-size:.9rem}.node .art{width:1.7rem;height:1.7rem}.say{gap:9px}.exams .art{width:1.9rem;height:1.9rem}.say>svg{display:none}}
 /* Experience of those who took the exam */
 .three .row3{grid-column:1/-1}.three .row3 small{display:block;margin:3px 0 0}
-.lead{font-size:1.12rem;font-weight:600;margin:14px 0 16px}
+p.lead{font-size:1.12rem;font-weight:600;margin:14px 0 16px}
 .filter{display:grid;grid-template-columns:repeat(5,auto);gap:3px;margin-bottom:14px}.filter.three{grid-template-columns:repeat(3,1fr)}.filter button{min-height:50px;padding:6px 4px;background:var(--paper);text-align:center;font-weight:650;font-size:min(.95rem,3.7vw)}.filter .on{background:var(--slab);color:var(--onslab)}
 .mark{min-width:66px;min-height:62px;padding:6px 8px;display:grid;place-items:center;align-content:center;background:var(--soft);flex:none}.mark b{font-family:Schild,Sofia,sans-serif;font-weight:800;font-size:1.75rem;line-height:.95}.mark small{font-size:.76rem;color:inherit;opacity:.85}
 .r-ok .mark{background:var(--das);color:#fff}.r-no .mark{background:var(--die);color:#fff}.card h2{margin:0 0 8px}.story h2,.day h2{margin:0}.story p{margin-top:12px}.lesson{display:flex;gap:12px;align-items:center;border-top:1.5px solid var(--line);padding-top:12px}.lesson .art{width:1.9rem;height:1.9rem}.lesson b{font-weight:650}.story .copy{display:block;margin-top:12px;color:var(--sub);font-weight:450;font-size:.8rem}
@@ -115,3 +117,10 @@ textarea{width:100%;font:inherit;color:inherit;background:var(--paper);border:0;
 .pts{padding:12px 0;border-top:1.5px solid var(--line)}.pts b{font-weight:700;font-size:1.05rem}.pts .n{font-family:Schild,Sofia,sans-serif;font-weight:800;font-size:1.6rem;line-height:1}.pts .bar{margin:6px 0 9px}.pts small{display:block;margin-top:3px}
 .marks p,.swap p,.short{display:flex;gap:12px;align-items:flex-start}.marks svg{color:var(--yesline);margin-top:2px}.swap .bad{color:var(--red)}.swap .bad b{font-weight:700}.swap .good_{margin-top:9px}.good_ svg{color:var(--yesline)}.short{color:var(--red);margin:0 0 12px}.short span{text-decoration:line-through}
 .day .line{margin-bottom:10px}.day .pill{margin-top:12px}.day.done{opacity:.7}.tick{width:50px;height:50px;border:3px solid var(--line);display:grid;place-items:center;flex:none;color:transparent}.done .tick{background:var(--slab);border-color:var(--slab);color:var(--onslab)}
+/* Exercises: about yourself, quick questions, a difficult partner, sounds */
+.own{font-weight:650;flex:1}.say.plain{cursor:default}.lines+.lines,.lines .lines{margin:0}.ask-name{display:block}.ask-name .find{margin:6px 0 0;background:var(--soft)}
+.card>.line+.pill,.which .pill{margin-top:12px}.which p{margin-top:10px}.which small{display:block;color:var(--accent);font-weight:700}
+.fuse{height:12px;background:var(--soft);margin:6px 0 4px!important;display:block!important;overflow:hidden}.fuse i{display:block;height:100%;background:var(--accent);animation:fuse 5s linear forwards}@keyframes fuse{to{width:0}}.fuse i{width:100%}
+.words2{grid-template-columns:1fr 1fr}.choice.words2 button{flex-direction:column;align-items:flex-start;gap:3px;min-height:92px}.words2 b{font-size:1.35rem}.two-words{display:grid;gap:12px}.rule{font-weight:600}
+.ab h2{margin:0 0 8px;font-size:1.3rem}.ab p{display:flex;gap:12px}.ab p b{flex:none;width:2rem;color:var(--sub)}.ab .b1 b{color:var(--accent)}
+.slide>.stage+div{padding-top:14px}
