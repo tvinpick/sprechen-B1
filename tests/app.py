@@ -149,6 +149,7 @@ with sync_playwright() as pw:
     # Mistakes in a spoken answer: shown with the repair, counted once, listed among one's own mistakes, gone after a tap
     p.evaluate("()=>{home();st.slips={};st.easy=false;solo('kita');swap({i:0,said:{text:'Ich finde das gut, weil die Kinder sind dort zusammen.',sec:9},reply:'why'});render()}")
     assert p.locator('.slip').count()==1 and 'weil die Kinder dort zusammen sind' in p.locator('.slip b').text_content() and p.evaluate("st.slips.last[0]")==1
+    p.evaluate("()=>{st.slips={};swap({said:{text:'Wir treffen am Montag. Wir treffen am Samstag. Ich finde das gut, weil es ist billig.',sec:9}})}");assert p.locator('.slip').count()==2 and p.evaluate("JSON.stringify(Object.values(st.slips).map(x=>x[0]))")=='[1,1]';p.evaluate("st.slips={last:[1,'a','b']}")
     p.evaluate("()=>{swap({said:{text:'Ich finde das gut, weil die Kinder dort zusammen sind.',sec:9}})}");assert not p.locator('.slip').count() and p.evaluate("Object.keys(st.slips).join()")=='last'
     p.evaluate("home();open_('better',{i:0})");p.locator('.again.top').click();assert p.evaluate("view.page")=='slips' and p.locator('.slip').count()==1
     p.locator('.card>.pill').click();assert not p.locator('.slip').count() and p.evaluate("Object.keys(st.slips).length")==0;p.evaluate("st.easy=true")

@@ -64,7 +64,7 @@ e|Danke. Herr Beck, was sagen Sie zu dem Vortrag?|Спасибо. Господи
 t|Danke, Anna, das war sehr interessant. Mir hat gefallen, dass du mit deinem Sohn zusammen spielst. Das machen nur wenige Eltern. Ich möchte dich etwas fragen: Was machst du, wenn er nach einer Stunde nicht aufhören will?|Спасибо, Анна, было очень интересно. Мне понравилось, что ты играешь вместе с сыном. Так делают немногие родители. Хочу тебя спросить: что ты делаешь, если через час он не хочет заканчивать?
 a|Das passiert natürlich auch. Dann darf er am nächsten Tag nicht spielen. Am Anfang war er böse, aber jetzt weiß er, dass die Regel wirklich gilt.|Такое, конечно, тоже бывает. Тогда на следующий день ему играть нельзя. Сначала он злился, но теперь знает, что правило действует всерьёз.
 e|Und was haben Sie als Kind gespielt, Frau Weber?|А во что вы играли в детстве, госпожа Вебер?
-a|Als ich klein war, hatten wir keinen Computer. Wir haben im Hof Verstecken gespielt, bis es dunkel wurde. Das war eine schöne Zeit.|Когда я была маленькой, компьютера у нас не было. Мы играли во дворе в прятки, пока не стемнеет. Хорошее было время.
+a|Als ich klein war, hatten wir keinen Computer. Wir haben im Hof Verstecken gespielt, bis es dunkel wurde. Das war eine schöne Zeit.|Когда я была маленькой, компьютера у нас не было. Мы играли во дворе в прятки до самой темноты. Хорошее было время.
 +|На вопрос о детстве отвечай с als: один период в прошлом.
 e|Vielen Dank. Die Prüfung ist jetzt zu Ende. Ich wünsche Ihnen alles Gute!|Большое спасибо. Экзамен окончен. Желаю вам всего доброго!
 t|Vielen Dank und auf Wiedersehen!|Большое спасибо и до свидания!

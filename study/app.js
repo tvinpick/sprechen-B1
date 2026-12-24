@@ -126,9 +126,9 @@ function sameBox(h,text){
 }
 // Free answer: the words, their number, links and key words of the sample
 // Advice about reasons and linking words only for answers, not for questions or answers whose sample is short itself
-// Mistakes in a spoken answer. Every kind is counted once per answer for the list of one's own mistakes
+// Mistakes in a spoken answer, one of every kind, and the count of each kind for the list of one's own mistakes
 function slipsOf(h){
- if(!h.slips){h.slips=slipsIn(h.text);for(const k of new Set(h.slips.map(s=>s.id))){const s=h.slips.find(x=>x.id===k);st.slips[k]=[(st.slips[k]?.[0]||0)+1,s.said,s.right]}if(h.slips.length)save()}
+ if(!h.slips){h.slips=slipsIn(h.text).filter((s,i,l)=>l.findIndex(x=>x.id===s.id)===i);for(const s of h.slips)st.slips[s.id]=[(st.slips[s.id]?.[0]||0)+1,s.said,s.right];if(h.slips.length)save()}
  return h.slips
 }
 const slipRow=s=>`<div class="slip" lang="de"><p class="bad">${ic('x',20)}<span>${esc(s.said)}</span></p><p class="good_">${ic('yes',20)}<b>${esc(s.right)}</b></p><small lang="ru">${esc(s.why)}</small></div>`;
