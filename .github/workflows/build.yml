@@ -24,7 +24,13 @@ jobs:
           KEY_P12: ${{ secrets.KEY_P12 }}
         run: |
           mkdir -p local
-          if [ -n "$KEY_P12" ]; then printf %s "$KEY_P12" | base64 -d > local/testkey.p12; fi
+          if [ -n "$KEY_P12" ]; then
+            printf %s "$KEY_P12" | tr -d ' \r\n' | base64 -d > local/testkey.p12 || true
+            # study/signer.txt holds the public fingerprint, so a wrong key stops the build
+            found=$(keytool -list -v -keystore local/testkey.p12 -storepass localtest | sed -n 's/.*SHA256: //p' || true)
+            [ "$found" = "$(cat study/signer.txt)" ] || { echo "::error::KEY_P12 holds another key or was copied incompletely"; exit 1; }
+            echo "Signed with the permanent key $found"
+          else echo "::warning::No KEY_P12: this build cannot update an installed app"; fi
       - name: Page and list of sentences
         run: python3 study/data.py && node study/speech.js && node tests/talk.js
       # Recordings live in the voice branch, so only new sentences are recorded.
