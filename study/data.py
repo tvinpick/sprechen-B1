@@ -1,5 +1,5 @@
 from pathlib import Path
-import base64, json,runpy,re
+import base64,hashlib,json,runpy,re
 d=runpy.run_path("src/lessons.py")
 def uri(path,typ):
     return "data:"+typ+";base64,"+base64.b64encode(Path(path).read_bytes()).decode()
@@ -223,8 +223,10 @@ for part in Path('study/training.txt').read_text().strip().split('@')[1:]:
     # A last column k or d marks what fits only before or after moving to Germany
     assert len(top)==dict(me=3,follow=0,sound=4,hard=5)[kind] and all(len(x)==n or len(x)==n+1 and x[n] in ('k','d') for x in body),part[:200]
 assert not [x for x in [m[2] for m in training['me']]+[h[3] for h in training['hard']] if x not in signs]
-# Drawings without their first and last tag, which are the same in all of them
-pics={f.stem:re.sub(r'^<svg[^>]*>|</svg>$','',f.read_text()) for f in sorted(Path('study/scenes').glob('*.svg'))}
+# The drawing of every topic as a ready picture
+pics={f.stem:base64.b64encode(f.read_bytes()).decode() for f in sorted(Path('study/shots').glob('*.webp'))}
+drawings=''.join(f'{f.stem} {hashlib.sha1(f.read_bytes()).hexdigest()[:12]}\n' for f in sorted(Path('study/scenes').glob('*.svg')))
+assert Path('study/shots/list.txt').read_text()==drawings and drawings.count('\n')==len(pics),'A drawing changed: run python3 tools/shots.py'
 assert not [a['id'] for a in all_topics if 'pic' not in a and a['id'] not in pics]
 def build():
     css=Path('study/style.css').read_text().replace('HEAD_DATA',uri('src/www/head.woff','font/woff')).replace('TEXT_DATA',uri('src/www/text.woff','font/woff'))

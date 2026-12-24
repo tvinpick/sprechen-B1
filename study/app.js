@@ -141,8 +141,8 @@ function repeatTap(b){
 // ---- Building blocks
 const art=(k,c='')=>`<i class="art a-${k} ${c}" role="img"></i>`;
 const cover=(id,c='')=>`<span class="cover ${c}">${covers[id].map(k=>art(k)).join('')}</span>`;
-// The drawn picture of a topic. Drawings are kept as text and become an address when they are first shown
-const address={},drawn=k=>address[k]??=URL.createObjectURL(new Blob(['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none" stroke-linecap="round" stroke-linejoin="round">',pics[k],'</svg>'],{type:'image/svg+xml'}));
+// The drawn picture of a topic. It becomes an address when it is first shown
+const address={},drawn=k=>address[k]??=URL.createObjectURL(new Blob([Uint8Array.from(atob(pics[k]),c=>c.charCodeAt(0))],{type:'image/webp'}));
 for(const t of themes)if(t.type==='photo'&&!t.pic)Object.defineProperty(t,'pic',{get:()=>drawn(t.id)});
 const view_=(k,c='')=>`<img class="stage ${c}" src="${by[k]?.pic||drawn(k)}" alt="" decoding="async" loading="lazy">`,scene=(t,c='')=>view_(t.id,c);
 const spare=t=>t?covers[t.id][0]:'speech-balloon';
