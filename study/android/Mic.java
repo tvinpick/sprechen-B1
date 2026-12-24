@@ -13,6 +13,8 @@ final class Mic {
     interface Out{void tell(int token,String type,String data);}
     private static final String TAG="NemeckijB1";
     private static final int RATE=16000;
+    /** Silence after a recording in tenths of a second, checked by tests/ending.py. */
+    private static final int TAIL=20;
     private final Context context;
     private final Out out;
     private final ExecutorService decoder=Executors.newSingleThreadExecutor();
@@ -89,8 +91,8 @@ final class Mic {
         }
         private void finish(boolean recorded){
             boolean ready=rec!=null;
-            // Silence at the end brings out the last word
-            if(ready&&!cancelled)try{rec.acceptWaveform(new float[RATE*4/5],RATE);rec.inputFinished();keep(decode());}catch(RuntimeException e){ready=false;}
+            // Silence at the end brings out the last words. With 0.8 seconds 43 of 100 sentences lost their end, with 2 none
+            if(ready&&!cancelled)try{rec.acceptWaveform(new float[RATE/10*TAIL],RATE);rec.inputFinished();keep(decode());}catch(RuntimeException e){ready=false;}
             release();
             if(!recorded)tell("error","");
             else tell(ready?"text":"sound",text.toString());
@@ -116,7 +118,9 @@ final class Mic {
                     if(mic.getRecordingState()!=AudioRecord.RECORDSTATE_RECORDING)throw new IOException("busy");
                     tell("on","");
                     VoiceGate gate=new VoiceGate(pause);
-                    while(!stop&&!cancelled&&total<seconds*2*RATE){
+                    // The learner often taps while the last sound is still in the air, so three more tenths of a second are kept
+                    int after=0;
+                    while((!stop||after++<3)&&!cancelled&&total<seconds*2*RATE){
                         byte[] pcm=new byte[3200];
                         int n=mic.read(pcm,0,pcm.length);
                         if(n<=0)throw new IOException("read");

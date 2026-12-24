@@ -59,6 +59,7 @@ jobs:
             curl -fsSL --retry 8 --retry-delay 15 --retry-all-errors "$base-${x#*:}.tar.bz2" | tar -xj -C "local/clear/${x%%:*}" --strip-components 1
           done
           python3 study/clear.py
+          python3 tests/ending.py
           cp -r local/voice "$RUNNER_TEMP/voice" && cd "$RUNNER_TEMP/voice"
           git init -q -b voice && git add -A
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Записи фраз"
