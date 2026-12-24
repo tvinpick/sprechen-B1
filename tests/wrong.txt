@@ -1,0 +1,62 @@
+last|Ich komme nicht, weil ich habe keine Zeit.|weil ich keine Zeit habe
+last|Ich denke, dass es ist gut.|dass es gut ist
+last|Ich bleibe zu Hause, weil ich muss am Samstag arbeiten.|weil ich am Samstag arbeiten muss
+last|Ich finde das gut, weil die Kinder sind glücklich.|weil die Kinder glücklich sind
+last|Ich glaube, dass die Leute haben zu wenig Zeit.|dass die Leute zu wenig Zeit haben
+last|Wenn das Wetter ist schlecht, bleiben wir zu Hause.|Wenn das Wetter schlecht ist
+last|Ich fahre mit dem Bus, obwohl ich habe ein Auto.|obwohl ich ein Auto habe
+last|Ich lerne Deutsch, weil ich möchte in Deutschland leben.|weil ich in Deutschland leben möchte
+last|Als ich war klein, haben wir auf dem Dorf gewohnt.|Als ich klein war
+second|Deshalb ich fahre mit dem Bus.|Deshalb fahre ich
+second|Am Montag ich arbeite lange.|Am Montag arbeite ich
+second|In meinem Heimatland die Leute feiern viel.|In meinem Heimatland feiern die Leute
+second|Heute wir haben wenig Zeit.|Heute haben wir
+second|Manchmal ich gehe ins Kino.|Manchmal gehe ich
+second|Meiner Meinung nach es ist wichtig.|Meiner Meinung nach ist es
+second|Jeden Tag ich koche für meine Familie.|Jeden Tag koche ich
+after|Wenn ich Zeit habe, ich gehe ins Kino.|habe, gehe ich
+after|Wenn das Wetter schön ist, wir fahren an den See.|ist, fahren wir
+also|Ich auch finde das gut.|Ich finde auch
+also|Ich immer koche am Abend.|Ich koche immer
+also|Ich oft fahre mit dem Fahrrad.|Ich fahre oft
+sein|Ich habe nach Hause gegangen.|bin nach Hause gegangen
+sein|Letztes Jahr habe ich nach Italien gefahren.|bin ich nach Italien gefahren
+sein|Wir haben zwei Wochen am Meer geblieben.|sind zwei Wochen am Meer geblieben
+haben|Ich bin gestern viel gearbeitet.|Ich habe gestern viel gearbeitet
+haben|Wir sind zusammen gekocht.|Wir haben zusammen gekocht
+mich|Ich interessiere für Sport.|Ich interessiere mich für
+mich|Ich freue auf den Urlaub.|Ich freue mich auf
+uns|Wir treffen am Samstag vor dem Kino.|Wir treffen uns am
+uns|Können wir am Samstag treffen?|Können wir uns am Samstag treffen
+age|Ich habe fünfunddreißig Jahre.|Ich bin fünfunddreißig Jahre alt
+more|Das ist mehr billig.|billiger
+more|Mit dem Zug ist es mehr bequem.|bequemer
+wie|Das ist besser wie mit dem Auto.|besser als mit
+day|Ich arbeite in Montag.|am Montag
+day|Im Samstag habe ich frei.|Am Samstag
+clock|Wir treffen uns in zehn Uhr.|um zehn Uhr
+house|Nach der Arbeit gehe ich zu Hause.|gehe ich nach Hause
+house|Am Abend bin ich nach Hause.|bin ich zu Hause
+to|Am Wochenende fahre ich nach meinen Eltern.|fahre ich zu meinen
+nach|Ich möchte mit meiner Familie in Deutschland umziehen.|möchte mit meiner Familie nach Deutschland umziehen
+from|Ich komme von Kasachstan.|komme aus Kasachstan
+week|Ich mache zweimal in Woche Sport.|zweimal pro Woche
+viele|In der Stadt gibt es viel Leute.|viele Leute
+viel|Ich habe viele Zeit für meine Kinder.|viel Zeit
+cold|Ich bin kalt.|Mir ist kalt
+twice|Ich bin arbeite in einer Schule.|Ich arbeite
+twice|Ich bin wohne in Almaty.|Ich wohne
+zu|Ich möchte in Deutschland zu arbeiten.|Ich möchte in Deutschland arbeiten
+zu|Wir müssen Brot zu kaufen.|Wir müssen Brot kaufen
+long|Ich lerne Deutsch zwei Jahre.|Ich lerne Deutsch seit zwei Jahren
+meine|Mein Frau arbeitet im Krankenhaus.|Meine Frau
+meine|Mein Familie ist groß.|Meine Familie
+meine|Meine Mann kocht gern.|Mein Mann
+mit|Ich feiere mit meine Familie.|mit meiner Familie
+mit|Ich wohne mit mein Mann in Almaty.|mit meinem Mann
+dem|Ich fahre mit der Bus zur Arbeit.|mit dem Bus
+das|Die Problem ist die Zeit.|Das Problem
+das|Der Auto ist sehr teuer.|Das Auto
+ein|Das ist eine Problem.|ein Problem
+eine|Ich habe ein Frage.|eine Frage
+eine|Ich habe ein Idee.|eine Idee
