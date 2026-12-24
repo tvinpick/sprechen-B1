@@ -279,7 +279,7 @@ Wer hilft uns noch?|Кто ещё нам поможет?|Ich frage die Nachbarn.
 @gift
 Was mag er?|Что он любит?|Er kocht gern.|Он любит готовить.
 Wie viel Geld geben wir?|Сколько денег даём?|Zehn Euro pro Person.|По десять евро с человека.
-Wer nimmt das Geld?|Кто собирает деньги?|Das mache ich.|Я.
+Wer nimmt das Geld?|Кто собирает деньги?|Das mache ich.|Это сделаю я.
 Wann bekommt er das Geschenk?|Когда он получит подарок?|Am Freitag in der Pause.|В пятницу в перерыв.
 Ist er am Freitag da?|Он будет в пятницу?|Nein, wir warten bis Montag.|Нет, подождём до понедельника.
 Kaufen wir ein Buch?|Купим книгу?|Lieber einen Kochkurs.|Лучше кулинарный курс.
