@@ -125,10 +125,11 @@ function sameBox(h,text){
  return `<p class="same" lang="de">${w.map(x=>`<span class="${x.ok?'yes':'no'}">${esc(x.w)}</span>`).join(' ')}</p><p class="verdict">${art(good?'star':'flexed-biceps')}<b>${good?'Отлично слышно':'Ещё разок'}: ${n} из ${w.length}</b></p>`
 }
 // Free answer: the words, their number, links and key words of the sample
-function freeBox(h,text){
+// Advice about reasons and linking words only for answers, not for questions or answers whose sample is short itself
+function freeBox(h,text,quiet=!text){
  if(noWords(h))return `<p class="note">${noWords(h)}</p>`;
  const links=linksIn(h.text),keys=text?keysOf(text).filter(k=>saidKey(k,h.text)):[],chip=(a,b)=>`<span class="chip">${a}${b}</span>`;
- return `<b class="label">Приложение услышало</b><p class="said" lang="de">${esc(h.text)}</p><div class="chips">${chip(plural(count(h.text),'слово','слова','слов'),h.sec?' за '+h.sec+' сек':'')}${links.length?chip('Связки: ',`<i lang="de">${links.join(', ')}</i>`):''}${keys.length?chip('Как в образце: ',`<i lang="de">${keys.map(esc).join(', ')}</i>`):''}</div>${count(h.text)<6?'<p class="note">Коротко. Добавь причину: weil …</p>':links.length?'':'<p class="note">Попробуй связать мысли: weil, aber, deshalb.</p>'}`
+ return `<b class="label">Приложение услышало</b><p class="said" lang="de">${esc(h.text)}</p><div class="chips">${chip(plural(count(h.text),'слово','слова','слов'),h.sec?' за '+h.sec+' сек':'')}${links.length?chip('Связки: ',`<i lang="de">${links.join(', ')}</i>`):''}${keys.length?chip('Как в образце: ',`<i lang="de">${keys.map(esc).join(', ')}</i>`):''}</div>${quiet?'':count(h.text)<Math.min(6,count(text))?'<p class="note">Коротко. Добавь причину: weil …</p>':links.length||count(text)<6?'':'<p class="note">Попробуй связать мысли: weil, aber, deshalb.</p>'}`
 }
 // Microphone under a sample: repeat it and see the words
 function repeatTap(b){
@@ -240,7 +241,7 @@ function tasks(t){
  if(memo[t.id])return memo[t.id];
  const all=lines(t).flatMap(({v})=>sentences(v[1]).map((s,i)=>({s,r:russian(v[1],v[2])[i],p:picturesOf(s)}))).filter(x=>x.r&&!x.s.includes('…'));
  const hear=[],order=[];
- for(const x of all.filter(x=>x.p.length)){
+ for(const x of all.filter(x=>x.p.length&&x.s.split(' ').length>2)){
   const other=all.filter(y=>y.p.length&&!y.p.some(k=>x.p.includes(k)));
   const two=other.find(y=>other.some(z=>z!==y&&!z.p.some(k=>y.p.includes(k))));if(!two)continue;
   const three=other.find(z=>z!==two&&!z.p.some(k=>two.p.includes(k))),n=parseInt(clip(x.s).slice(0,4),16)%3,o=[two,three];o.splice(n,0,x);
@@ -360,7 +361,7 @@ build(){
  const put=view.put||[],bank=x.w.map((w,i)=>i).sort((a,b)=>clip(x.w[a]+x.s)<clip(x.w[b]+x.s)?-1:1);
  return ['',`<div class="exercise"><h1 class="ask">Составь фразу</h1><section class="cue"><div>${(x.p.length?x.p:[spare(t)]).map(k=>art(k)).join('')}</div><p class="ru">${esc(x.r)}</p></section>
   <div class="slots ${view.won?'good':view.bad?'wrong':''}" lang="de" data-say ${view.won?'data-auto':''}>${view.won?`<p class="de mid"><span class="s">${esc(x.s)}</span></p>`:put.map((n,j)=>`<button class="word" onclick="wordBack(${j})">${esc(x.w[n])}</button>`).join('')||'<small>Нажимай слова по порядку</small>'}</div>
-  ${view.won?'':`<div class="words" lang="de">${bank.map(n=>`<button class="word" ${put.includes(n)?'disabled':''} onclick="wordPut(${n})">${esc(x.w[n])}</button>`).join('')}</div>`}${view.bad?`<p class="ru">В примере порядок другой. Переставь слова или посмотри ответ.</p>`:''}</div>`,view.won?next:view.bad?second('Показать ответ','swap({won:true,bad:false})'):'']
+  ${view.won?'':`<div class="words" lang="de">${bank.map(n=>`<button class="word" ${put.includes(n)?'disabled':''} onclick="wordPut(${n})">${esc(x.w[n])}</button>`).join('')}</div>`}${view.bad?`<p class="ru gap">В примере порядок другой. Переставь слова или посмотри ответ.</p>`:''}</div>`,view.won?next:view.bad?second('Показать ответ','swap({won:true,bad:false})'):'']
 },
 speech(){
  const t=by[view.k],v=t.slides[view.i],last=view.i===4,[pic]=flows.talk[view.i];
@@ -398,7 +399,7 @@ solo(){
   foot=h?main('Дальше','soloNext()'):canHear()?second('Готово',"soloAsked({text:'',sec:0})"):main('Готово',"soloAsked({text:'',sec:0})")
  }else{
   const unit=(d,r)=>`<div class="unit" data-say>${lines_(d,t)}${sounds()}${ruText(r)}</div>`;
-  const helps=easy?[['how','Что ответить','bulb',unit(x.v[1],x.v[2])],['eg','Уровень B1','chat',unit(x.full.v[1],x.full.v[2])]]:[T.tip(x.v[3]&&`<p>${esc(x.v[3])}</p>`),easyTab(unit(x.e[2],x.e[3])),['eg','Пример','chat',unit(x.v[1],x.v[2])]];
+  const helps=easy?[['how','Что ответить','bulb',unit(x.v[1],x.v[2])],['eg','Уровень B1','chat',easyPair([x.full.q,x.full.r,x.full.v[1],x.full.v[2]])]]:[T.tip(x.v[3]&&`<p>${esc(x.v[3])}</p>`),easyTab(easyPair(x.e)),['eg','Пример','chat',unit(x.v[1],x.v[2])]];
   const again=['lost','more','again'].includes(k);
   body=(intro?`<div class="mini">${says('hello',1)}</div>`:'')+asks(who,x.q,x.r,!h||k==='again','mid')
    +(h?(h.text?bubble('me',`${freeBox(h,x.v[1])}<div class="sounds">${replayPill()}</div>`):h.text===null&&!h.skip?`<p class="note">${noWords(h)}</p>`:'')+says(k,k!=='again'):'')
@@ -433,7 +434,7 @@ mePick(){
 meTell(){
  const own=s=>`<div class="say plain">${art('person-standing')}<p lang="de" class="own">${esc(s)}</p></div>`,rows=training.me.map(m=>[m,meLine(m)]).filter(x=>x[1]);
  const part=(d,m)=>view.memo?recall(d,null).replace(/a-[a-z-]+ /,`a-${m[2]} `):lines_(d,null,ic('sound',18)).replace(/a-[a-z-]+ /,`a-${m[2]} `);
- return ['Мой рассказ',`<section class="slide">${view_('xme',view.memo?'':'strip')}<div data-say ${view.memo?'':'data-auto'}>${view.memo?'<p class="sub">Рассказывай вслух. Забыл — нажми на строку.</p>':''}<div class="lines">${st.name?own(`Guten Tag! Ich heiße ${st.name}.`):''}${rows.map(([m,v])=>v[1]?part(v[0],m):own(v[0])).join('')}${part(meEnd[0],['','','red-question-mark'])}</div>${sounds(memoPill())}${tabs([T.ru(ruText([...rows.map(x=>x[1][1]).filter(Boolean),meEnd[1]].join(' ')))])}</div></section>
+ return ['Мой рассказ',`<section class="slide">${view_('xme',view.memo?'':'strip')}<div data-say ${view.memo?'':'data-auto'}>${view.memo?'<p class="sub">Рассказывай вслух. Забыл — нажми на строку.</p>':''}<div class="lines">${st.name?own(`Guten Tag! Ich heiße ${st.name}.`):''}${rows.map(([m,v])=>v[1]?part(v[0],m):own(v[0])).join('')}${part(meEnd[0],['','','red-question-mark'])}</div>${sounds(memoPill())}${tabs([T.ru(ruText([st.name&&`Добрый день! Меня зовут ${st.name}.`,...rows.map(x=>x[1][1]||'(Твоя фраза.)'),meEnd[1]].filter(Boolean).join(' ')))])}</div></section>
  <h2>Что спросит экзаменатор</h2><p class="sub">Ответь сам, потом открой пример.</p>${training.follow.filter(x=>fits(x[4])).map(([q,r,a,ar])=>`<section class="card" data-say><div class="line"><div class="grow">${de(q)}</div>${ear()}</div>${tabs([T.ru(ruText(r)),T.eg(sample(a,ar))])}</section>`).join('')}`,main('Ответить на 10 вопросов',"blitzNew(true)")]
 },
 blitz(){
@@ -469,7 +470,7 @@ hardDo(){
  if(view.i>=n)return ['',cheer('Ты справился',canHear()&&view.good?`Нужный ход прозвучал ${view.good} из ${n} раз`:'Эти фразы подойдут к любой теме')+rows.map(x=>`<section class="card">${phraseRow(x[3],x[4])}</section>`).join(''),main('К партнёрам','back()','yes')];
  const [d,r,task,a,ar,tip]=rows[view.i],h=view.said,hit=h?.text&&hardWords[k].test(' '+clean(h.text)+' ');progress(view.i+1,n);
  return ['',`<div class="topic">${art(pic)}<b>${t}</b></div>${asks('woman-student',d,r,!h,'mid')}
- ${h?`${h.text!==undefined?`<section class="card">${freeBox(h,a)}${h.text?`<p class="verdict">${art(hit?'star':'flexed-biceps')}<b>${hit?ok:'Нужный ход не услышан, сравни с примером'}</b></p>`:''}<div class="sounds">${replayPill()}</div></section>`:''}<p class="or">Пример</p>${bubble('me',`${lines_(a,null)}${sounds()}${tabs([T.ru(ruText(ar)),T.tip(`<p>${esc(tip)}</p>`)],1)}`)}`
+ ${h?`${h.text!==undefined?`<section class="card">${freeBox(h,a,1)}${h.text?`<p class="verdict">${art(hit?'star':'flexed-biceps')}<b>${hit?ok:'Нужный ход не услышан, сравни с примером'}</b></p>`:''}<div class="sounds">${replayPill()}</div></section>`:''}<p class="or">Пример</p>${bubble('me',`${lines_(a,null)}${sounds()}${tabs([T.ru(ruText(ar)),T.tip(`<p>${esc(tip)}</p>`)],1)}`)}`
   :`<section class="cue"><b>${esc(task)}</b>${canHear()?micBox('Нажми и скажи','micTap(this,h=>hardSaid(h))'):''}</section>`}`,
  h?main(view.i+1===n?'Закончить':'Дальше','hardNext()'):canHear()?second('Показать пример','swap({said:{}})'):main('Показать пример','swap({said:{}})','')]
 },
@@ -520,7 +521,7 @@ sheet(){
 phraseList(){return [view.g,`${hint()}${phrases.filter(p=>p[0]===view.g).map(p=>{const [eg,er]=(p[5]||'').split('~');return `<section class="card" data-say><div class="line">${art(picturesOf(eg||p[2],'speech-balloon')[0])}<div class="grow"><small>${esc(p[1])}</small>${de(p[2],'mid')}</div>${ear()}</div>${tabs([T.ru(ruText(p[3])),T.eg(eg&&sample(eg,er)),T.tip(p[1]!==view.g&&p[4]&&!p[4].startsWith('Используй, когда нужно выиграть')&&`<p>${esc(p[4])}</p>`)])}</section>`}).join('')}`]},
 guide(){
  const t=by[view.k],v=t.c[view.i],last=view.i+1===t.c.length;
- return [progress(view.i+1,t.c.length),`${big(view.i?art(picturesOf(v[1],spare(t))[0]):scene(t,'wide'),esc(v[0]),esc(v[3]))}${v[4]?asks('woman-student',v[4],v[5]):''}${bubble('me',`${lines_(v[1],t)}${sounds()}${tabs([T.ru(ruText(v[2]))],1)}`,1)}`,
+ return [progress(view.i+1,t.c.length),`${big(view.i?art((guidePics[t.id]||'').split(' ')[view.i-1]||picturesOf(v[1],spare(t))[0]):scene(t,'wide'),esc(v[0]),esc(v[3]))}${v[4]?asks('woman-student',v[4],v[5]):''}${bubble('me',`${lines_(v[1],t)}${sounds()}${tabs([T.ru(ruText(v[2]))],1)}`,1)}`,
  (view.i?side('Предыдущий','swap({i:view.i-1})','back'):'')+(last?main('Готово',`(st.steps['${t.id}']??={}).read=1;save();back()`,'yes'):main('Дальше','swap({i:view.i+1})'))]
 },
 better(){
@@ -576,7 +577,7 @@ settings(){
  const flip=(k,a,b)=>`<button class="row" role="switch" aria-checked="${!!st[k]}" onclick="st['${k}']=!st['${k}'];save();view.y=scrollY;render()"><span class="grow"><b>${a}</b><small>${b}</small></span><i class="switch ${st[k]?'on':''}"></i></button>`;
  return ['Настройки',`<div class="sizes">${[[15,'Мелкий'],[17,'Обычный'],[20,'Крупный']].map(([n,l])=>`<button class="${st.scale===n?'on':''}" onclick="st.scale=${n};save();render()"><b style="font-size:${n+2}px">Аа</b>${l}</button>`).join('')}</div>
  ${flip('tr','Сразу показывать перевод','Иначе он откроется по кнопке')}${flip('auto','Озвучивать сразу','Фраза звучит, когда открывается')}${flip('slow','Говорить медленнее','Все фразы звучат медленно')}${flip('light','Светлая тема','Для яркого солнца')}
- <h2>Твой экзамен</h2><div class="filter three">${Object.entries({goethe:'Goethe / ÖSD',telc:'telc B1',dtz:'DTZ'}).map(([k,l])=>`<button class="${st.exam===k?'on':''}" aria-pressed="${st.exam===k}" onclick="st.exam='${k}';save();view.y=scrollY;render()">${l}</button>`).join('')}</div><p class="note">От него зависят темы, план и пробный экзамен. В письме «B1 Sprechen» — это Goethe или ÖSD.</p>
+ <h2>Твой экзамен</h2><div class="filter three">${Object.entries({goethe:'Goethe / ÖSD',telc:'telc B1',dtz:'DTZ'}).map(([k,l])=>`<button class="${st.exam===k?'on':''}" aria-pressed="${st.exam===k}" onclick="st.exam='${k}';save();view.y=scrollY;render()">${l}</button>`).join('')}</div><p class="note">От него зависят темы, план и пробный экзамен. «B1 Sprechen» в письме — почти наверняка Goethe или ÖSD.</p>
  ${second('Об экзамене и приложении',"open_('about')")}`]
 },
 about(){return ['О приложении',`<section class="card"><p>Это неофициальное пособие. Примеры придуманы, баллов оно не ставит. На экзамене и в документах говори о себе только правду.</p><p>Речь распознаёт сам телефон, без интернета. Запись никуда не отправляется, новая стирает старую. Приложение понимает слова, но не оценивает произношение и грамматику и может ошибаться.</p><p>Отметки и твои тексты хранятся только в этом телефоне. Если удалить приложение, они пропадут.</p></section>
@@ -607,6 +608,11 @@ exam(){
  return ['',`<h1 class="ask">${title}</h1><p class="sub">${examDo[kind]}</p>${flow(kind)}<section class="timer"><span id="clock" role="timer">${showTime()}</span>${kind==='prep'||!canHear()?`<button id="tick" class="pill on" onclick="toggleClock()">${ic(clock?'stop':'play',20)}<span>${clock?'Пауза':'Старт'}</span></button>`:micBox(takeNote(ex.i),'examTalk(this)')}</section>${['plan','discuss'].includes(kind)?second('Говорить с телефоном',`solo('${key}',${ex.i})`):''}${task}`,
  main(ex.i+1===ex.steps.length?'Закончить':'Дальше','examNext()')]
 }};
+const guidePics={goethe:'friends waving-hand microphone red-question-mark teacher speech-balloon smiling-face-with-smiling-eyes',prep:'microphone calendar red-question-mark waving-hand memo',
+ day:'identification-card worried-face counterclockwise-arrows-button hourglass-not-done waving-hand',points:'microphone speech-balloon mouth hourglass-not-done hundred-points warning shushing-face bullseye',
+ first:'person-standing world-map balance-scale clapping-hands',help:'light-bulb man-gesturing-no person-shrugging',stories:'mobile-phone pot-of-food package link bullseye',
+ unknown:'friends magnifying-glass-tilted-left plus thinking-face balance-scale',together:'ear shushing-face megaphone person-shrugging plus handshake',
+ react:'person-standing counterclockwise-arrows-button light-bulb teacher ear thinking-face',sounds:'mouth mouth mouth mouth megaphone mouth musical-notes'};
 const topicLink=k=>`<button class="pill" onclick="openTheme('${k}')"><span>${esc(by[k].t)}</span></button>`.replace(/openTheme\('(\w+)'\)/,(m,k)=>by[k].type==='guide'?`open_('guide',{k:'${k}',i:0})`:m);
 const planGo={exam:'startExam()',easy:"open_('easy')",pair:"open_('pairStart')",themes:"open_('themes')",unknown:"open_('guide',{k:'unknown',i:0})",sheet:"open_('sheet')"};
 function lessonNext(){
@@ -641,7 +647,7 @@ function drillNext(){
 }
 const wordCard=w=>`<section class="card entry" data-say><div class="line"><div class="grow"><p lang="de" class="de"><span class="s" role="button" tabindex="0">${wordText(w.de)}</span></p>${ruText(w.ru)}</div>${knows(w)?`<i class="known">${ic('yes',18)}</i>`:''}${ear()}</div>${w.ex?`<div class="eg">${de(w.ex)}${ruText(w.er)}</div>`:''}</section>`;
 function findWord(text){
- const k=text.trim().toLowerCase(),hits=k.length<2?[]:deck.filter(w=>w.de.toLowerCase().includes(k)||w.ru.toLowerCase().includes(k)).sort((a,b)=>a.de.length-b.de.length).slice(0,20);
+ const k=text.trim().toLowerCase(),from=w=>[w.de.replace(/^(der|die|das|sich) /,''),...w.ru.split(/[,;(] */)].some(x=>x.toLowerCase().startsWith(k))?0:1,hits=k.length<2?[]:deck.filter(w=>w.de.toLowerCase().includes(k)||w.ru.toLowerCase().includes(k)).sort((a,b)=>from(a)-from(b)||a.de.length-b.de.length).slice(0,20);
  $('sets').hidden=k.length>1;$('found').innerHTML=k.length<2?'':hits.length?hits.map(wordCard).join(''):'<p class="sub">Такого слова нет в списке.</p>'
 }
 function hearPick(j){
