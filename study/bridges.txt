@@ -1,0 +1,31 @@
+lernen|Warum lernen Sie gerade abends?|Почему вы занимаетесь именно вечером?|Was haben Sie zuletzt geübt?|Что вы практиковали в последний раз?|Funktioniert das auch ohne Kurs?|Получается и без курсов?|1
+shopping|Was ist daran so praktisch?|А что в этом такого удобного?|Haben Sie online schon mal etwas Besonderes gefunden?|Вам попадалось в интернете что-нибудь особенное?|Bestellen Sie denn alles online?|Вы всё заказываете онлайн?|2
+car|Wie schaffen Sie das?|Как вам это удаётся?|Wie lange sind Sie denn morgens unterwegs?|Сколько времени у вас занимает дорога утром?|Gibt es Tage, an denen Ihnen ein Auto fehlt?|Бывают дни, когда вам не хватает машины?|2
+office|Was würde sich dadurch ändern?|Что бы от этого изменилось?|Wie lange fahren Sie denn jetzt zur Arbeit?|А сколько вы сейчас едете на работу?|Wofür lohnt sich der Weg ins Büro trotzdem?|Ради чего всё-таки стоит ехать в офис?|0
+sports|Was bringt Ihnen die Verabredung?|Чем помогает такая договорённость?|Wann hat Ihnen Ihr Freund zuletzt geholfen?|Когда друг помог вам в последний раз?|Hat es auch Vorteile, allein zu laufen?|А у пробежек в одиночку есть плюсы?|1
+kids|Wofür brauchen Kinder es unterwegs?|Для чего детям телефон в дороге?|Haben Sie das schon einmal erlebt?|Сталкивались с этим в жизни?|Wann sollte man das Handy weglegen?|Когда стоит отложить телефон?|2
+living|Was gefällt Ihnen an einer kleinen Stadt?|Что вам нравится в небольшом городе?|Warum ist Ihnen die Ruhe so wichtig?|Почему тишина для вас так важна?|Was spricht denn für eine große Stadt?|А что говорит в пользу большого города?|1
+food|Warum kochen Sie selbst?|Почему вы готовите сами?|Wie sparen Sie dabei Zeit?|Как вы при этом экономите время?|Gibt es bei Ihnen auch Ausnahmen?|Бывают у вас исключения?|0
+reisen|Was gefällt Ihnen an solchen Reisen?|Что вам нравится в таких поездках?|Wo waren Sie denn zuletzt?|А где вы были в последний раз?|Käme ein längerer Urlaub für Sie auch infrage?|Рассмотрели бы вы и более долгий отпуск?|2
+animals|Was sollte man vorher bedenken?|О чём нужно подумать заранее?|Haben Sie sich schon einmal um ein Tier gekümmert?|Вам уже доводилось ухаживать за животным?|Und wie wäre es mit einem Hund?|А как насчёт собаки?|0
+roots|Was verbinden Sie mit Ihrer Kindheit?|С чем у вас связано детство?|Was haben Sie zusammen gemacht?|Что вы делали вместе?|Wie halten Sie heute Kontakt?|Как вы поддерживаете связь сейчас?|1
+papers|Möchten Sie noch mehr über Ihre Familie wissen?|Вы хотите узнать о своей семье больше?|Was haben Sie bisher dafür getan?|Что вы уже для этого сделали?|||0
+settle|Warum ist Ihnen die Nähe so wichtig?|Почему вам так важно быть рядом?|Wie würde das im Alltag aussehen?|Как это выглядело бы в повседневной жизни?|Wie bereiten Sie sich auf den Umzug vor?|Как вы готовитесь к переезду?|2
+kita|Was lernen die Kinder dort?|Чему дети там учатся?|Waren Sie selbst im Kindergarten?|Вы сами ходили в детский сад?|Ist das für alle Kinder richtig?|Это подходит всем детям?|0
+dinner|Warum gerade das Abendessen?|Почему именно ужин?|Wie sieht das bei Ihnen aus?|Как это выглядит у вас?|Klappt das jeden Tag?|Каждый день получается?|2
+smoke|Warum sind Sie dafür?|Почему вы за?|Haben Sie das schon einmal erlebt?|У вас был такой случай?|Und was ist mit den Rauchern?|А как же курящие?|0
+veggie|Warum nicht jeden Tag?|Почему не каждый день?|Haben Sie es schon einmal ohne Fleisch probiert?|Вы уже пробовали обходиться без мяса?|Ist es denn gesund, ganz ohne Fleisch zu leben?|А полезно ли жить совсем без мяса?|0
+mama|Warum ziehen viele nicht früher aus?|Почему многие не съезжают раньше?|Wie war das bei Ihnen?|А как было у вас?|Hat das auch Nachteile?|Есть ли и минусы?|1
+nap|Warum ist das sinnvoll?|Почему это разумно?|Haben Sie das selbst schon gemacht?|Вы сами так делали?|Geht das in jedem Beruf?|Это возможно в любой профессии?|1
+chores|Warum alle und nicht nur einer?|Почему все, а не кто-то один?|Wie ist das bei Ihnen zu Hause?|А как у вас дома?|Helfen Kinder wirklich gut?|Дети правда хорошо помогают?|0
+infonet|Warum muss man vorsichtig sein?|Почему нужно быть осторожным?|Haben Sie schon einmal etwas Falsches gelesen?|Вам попадалось что-то неверное?|Ist das Internet also schlecht?|Получается, интернет — это плохо?|0
+fastfood|Warum nicht öfter?|Почему не чаще?|Wann haben Sie zuletzt etwas Fertiges gegessen?|Когда вы в последний раз ели готовое?|Warum kochen nicht alle frisch?|Почему не все готовят свежее?|2
+dream|Was braucht man dafür?|Что для этого нужно?|Haben Sie das schon einmal gesehen oder gemacht?|Вы это видели или пробовали?|Möchten Sie auch Profi werden?|Вы хотели бы стать профессионалом?|0
+feste|Warum nicht im Restaurant?|Почему не в ресторане?|Wie war Ihre letzte Feier?|Как прошёл ваш последний праздник?|Ist das nicht viel Arbeit?|Разве это не много хлопот?|0
+studium|Was bringt eine Ausbildung?|Что даёт образование?|Kennen Sie jemanden, der gleich gearbeitet hat?|Вы знаете кого-то, кто сразу пошёл работать?|Hat das auch Vorteile?|А плюсы в этом есть?|1
+pcschool|Warum braucht man sie überhaupt?|Зачем они вообще нужны?|Haben Sie ein Beispiel?|У вас есть пример?|Gibt es auch Probleme?|Бывают ли и проблемы?|0
+fremd|Welche Vorteile hat das?|Какие в этом плюсы?|Was war Ihr schönstes Erlebnis beim Lernen?|Какой был самый приятный момент в учёбе?|Ist das für Erwachsene schwer?|Взрослым это трудно?|2
+clothes|Was lernen Kinder dabei?|Чему дети при этом учатся?|Gab es bei Ihnen schon einmal Streit?|У вас бывали споры?|Wo ist für Sie die Grenze?|Где для вас граница?|0
+coed|Warum finden Sie das besser?|Почему вы считаете, что так лучше?|Wie war das in Ihrer Schule?|А как было в вашей школе?|Gilt das für jedes Fach?|Это касается любого предмета?|1
+music|Was haben Kinder davon?|Что это даёт детям?|Haben Sie selbst ein Instrument gelernt?|Вы сами учились играть на инструменте?|Kann es auch zu viel werden?|А может стать слишком много?|0
+dating|Warum suchen Leute im Internet?|Почему люди ищут в интернете?|Kennen Sie so ein Paar?|Вы знаете такую пару?|Ist das nicht gefährlich?|Это не опасно?|0

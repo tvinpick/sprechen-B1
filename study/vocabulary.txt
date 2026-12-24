@@ -1,0 +1,1448 @@
+@Люди и семья|family
+der Familienname, die Familiennamen|фамилия|Wie ist Ihr Familienname?|Как ваша фамилия?
+die Dame, die Damen|дама|Die Dame wartet draußen.|Дама ждёт на улице.
+der Opa, die Opas|дедушка|Mein Opa ist achtzig.|Моему дедушке восемьдесят.
+der Neffe, die Neffen|племянник|Mein Neffe geht zur Schule.|Мой племянник ходит в школу.
+die Ehe, die Ehen|брак|Die Ehe ist glücklich.|Брак счастливый.
+das Ehepaar, die Ehepaare|супружеская пара|Neben uns wohnt ein Ehepaar.|Рядом с нами живёт супружеская пара.
+die Scheidung, die Scheidungen|развод|Die Scheidung war schwer.|Развод был тяжёлым.
+die Trennung, die Trennungen|расставание|Die Trennung tut weh.|Расставание причиняет боль.
+die Freundschaft, die Freundschaften|дружба|Unsere Freundschaft ist alt.|Наша дружба давняя.
+die Partnerin, die Partnerinnen|партнёрша|Meine Partnerin kommt aus Polen.|Моя партнёрша из Польши.
+die Jugend|молодость, молодёжь|In meiner Jugend war das anders.|В моей молодости было иначе.
+die Senioren|пенсионеры, пожилые|Senioren zahlen weniger.|Пожилые платят меньше.
+der Angehörige, die Angehörigen|родственник, близкий|Nur Angehörige dürfen ins Zimmer.|В палату можно только близким.
+die Hausfrau, die Hausfrauen|домохозяйка|Meine Mutter war Hausfrau.|Моя мама была домохозяйкой.
+die Erziehung|воспитание|Erziehung braucht Geduld.|Воспитание требует терпения.
+die Schwangerschaft, die Schwangerschaften|беременность|In der Schwangerschaft raucht man nicht.|Во время беременности не курят.
+der Babysitter, die Babysitter|няня|Wir suchen einen Babysitter.|Мы ищем няню.
+das Heimweh|тоска по дому|Am Anfang hatte ich Heimweh.|Вначале я тосковал по дому.
+der Kuss, die Küsse|поцелуй|Zum Abschied gab es einen Kuss.|На прощание был поцелуй.
+der Tod|смерть|Nach dem Tod blieb das Haus leer.|После его смерти дом опустел.
+der Tote, die Toten|погибший|Bei dem Unfall gab es einen Toten.|В аварии был один погибший.
+der Typ, die Typen|тип, парень|Er ist ein ruhiger Typ.|Он спокойный парень.
+ledig|не состоящий в браке|Ich bin noch ledig.|Я ещё не в браке.
+geschieden|в разводе|Sie ist seit einem Jahr geschieden.|Она год как в разводе.
+schwanger|беременная|Meine Schwester ist schwanger.|Моя сестра беременна.
+gestorben|умерший|Mein Großvater ist früh gestorben.|Дедушка рано умер.
+tot|мёртвый|Der Baum ist tot.|Дерево засохло.
+männlich|мужской|Kreuzen Sie „männlich“ an.|Отметьте «мужской».
+weiblich|женский|Das Tier ist weiblich.|Это самка.
+die Erinnerung, die Erinnerungen|воспоминание|Das ist eine schöne Erinnerung.|Это приятное воспоминание.
+die Vergangenheit|прошлое|Er spricht nie über die Vergangenheit.|Он никогда не говорит о прошлом.
+die Zukunft|будущее|In Zukunft lerne ich mehr.|В будущем буду учиться больше.
+erziehen, hat erzogen|воспитывать|Sie erzieht zwei Kinder allein.|Она одна воспитывает двоих детей.
+küssen, hat geküsst|целовать|Sie küsst ihr Kind.|Она целует ребёнка.
+umarmen, hat umarmt|обнимать|Zum Abschied umarmen wir uns.|На прощание мы обнимаемся.
+sich verlieben, hat sich verliebt|влюбиться|Er hat sich sofort verliebt.|Он сразу влюбился.
+sich verabschieden, hat sich verabschiedet|прощаться|Ich muss mich jetzt verabschieden.|Мне пора прощаться.
+begegnen, ist begegnet|случайно встретить|Ich bin ihm gestern begegnet.|Я вчера его встретил.
+begrüßen, hat begrüßt|приветствовать|Der Chef begrüßt die Gäste.|Начальник приветствует гостей.
+grüßen, hat gegrüßt|здороваться, передавать привет|Grüß bitte deine Frau.|Передай привет жене.
+stammen, hat gestammt|происходить, быть родом|Ich stamme aus Kasachstan.|Я родом из Казахстана.
+verliebt|влюблённый|Die beiden sind verliebt.|Эти двое влюблены.
+treu|верный|Ein Hund ist treu.|Собака верная.
+@Характер и внешность|smiling-face-with-smiling-eyes
+das Haar, die Haare|волосы|Sie hat lange Haare.|У неё длинные волосы.
+der Bart, die Bärte|борода|Mein Vater trägt einen Bart.|Мой отец носит бороду.
+die Frisur, die Frisuren|причёска|Deine neue Frisur ist schön.|Твоя новая причёска красивая.
+der Friseur, die Friseure|парикмахер|Ich gehe morgen zum Friseur.|Завтра иду к парикмахеру.
+die Figur, die Figuren|фигура|Sie hat eine gute Figur.|У неё хорошая фигура.
+die Laune, die Launen|настроение|Heute hat er gute Laune.|Сегодня у него хорошее настроение.
+der Mut|смелость|Dafür braucht man Mut.|Для этого нужна смелость.
+das Verhalten|поведение|Sein Verhalten war nicht richtig.|Он вёл себя неправильно.
+die Fähigkeit, die Fähigkeiten|способность|Jeder hat andere Fähigkeiten.|У каждого свои способности.
+das Talent, die Talente|талант|Sie hat Talent für Musik.|У неё талант к музыке.
+die Fantasie, die Fantasien|фантазия|Kinder haben viel Fantasie.|У детей богатая фантазия.
+blond|светловолосый|Meine Tochter ist blond.|Моя дочь светловолосая.
+dick|толстый|Das Buch ist sehr dick.|Книга очень толстая.
+dünn|худой, тонкий|Der Junge ist zu dünn.|Мальчик слишком худой.
+schlank|стройный|Sie ist groß und schlank.|Она высокая и стройная.
+hässlich|некрасивый|Das Haus ist hässlich.|Дом некрасивый.
+hübsch|симпатичный|Das ist ein hübsches Kleid.|Это симпатичное платье.
+wunderschön|прекрасный|Der See ist wunderschön.|Озеро прекрасное.
+elegant|элегантный|Er trägt einen eleganten Anzug.|На нём элегантный костюм.
+intelligent|умный|Sie ist sehr intelligent.|Она очень умная.
+klug|умный, толковый|Das war eine kluge Entscheidung.|Это было умное решение.
+dumm|глупый|Das war dumm von mir.|Это было глупо с моей стороны.
+fleißig|прилежный|Du bist sehr fleißig.|Ты очень прилежный.
+faul|ленивый|Am Sonntag bin ich faul.|В воскресенье я ленюсь.
+sympathisch|приятный|Der neue Kollege ist sympathisch.|Новый коллега приятный.
+frech|дерзкий|Das Kind ist manchmal frech.|Ребёнок иногда дерзит.
+fröhlich|весёлый|Sie ist immer fröhlich.|Она всегда весёлая.
+neugierig|любопытный|Kinder sind neugierig.|Дети любопытны.
+witzig|остроумный|Dein Bruder ist witzig.|Твой брат остроумный.
+komisch|странный, смешной|Das finde ich komisch.|Мне это кажется странным.
+kreativ|творческий|Für diesen Job muss man kreativ sein.|Для этой работы нужно быть творческим.
+optimistisch|оптимистичный|Ich bin optimistisch.|Я оптимист.
+vernünftig|разумный|Das ist ein vernünftiger Preis.|Это разумная цена.
+verantwortlich|ответственный|Wer ist dafür verantwortlich?|Кто за это отвечает?
+zuverlässig|надёжный|Er ist immer zuverlässig.|Он всегда надёжен.
+sparsam|экономный|Meine Oma ist sparsam.|Моя бабушка экономная.
+tolerant|терпимый|Man sollte tolerant sein.|Нужно быть терпимым.
+verrückt|сумасшедший|Das ist eine verrückte Idee.|Это сумасшедшая идея.
+ordentlich|аккуратный|Sein Zimmer ist ordentlich.|В его комнате порядок.
+locker|непринуждённый, расслабленный|Die Stimmung ist locker.|Обстановка непринуждённая.
+musikalisch|музыкальный|Die ganze Familie ist musikalisch.|Вся семья музыкальная.
+sportlich|спортивный|Ich bin nicht sehr sportlich.|Я не очень спортивный.
+berühmt|знаменитый|Die Stadt ist berühmt.|Этот город знаменит.
+@Чувства|red-heart
+das Gefühl, die Gefühle|чувство|Ich habe ein gutes Gefühl.|У меня хорошее предчувствие.
+der Ärger|неприятности, злость|Ich hatte Ärger mit dem Chef.|У меня были неприятности с начальником.
+die Enttäuschung, die Enttäuschungen|разочарование|Der Film war eine Enttäuschung.|Фильм разочаровал.
+die Hoffnung, die Hoffnungen|надежда|Ich habe noch Hoffnung.|Я ещё надеюсь.
+die Langeweile|скука|Er isst aus Langeweile.|Он ест от скуки.
+der Schreck|испуг|Das war ein Schreck!|Ну и испугался же я!
+die Träne, die Tränen|слеза|Sie hatte Tränen in den Augen.|У неё были слёзы на глазах.
+der Traum, die Träume|мечта, сон|Das ist mein Traum.|Это моя мечта.
+das Vergnügen|удовольствие|Viel Vergnügen!|Приятно провести время!
+das Verständnis|понимание|Danke für Ihr Verständnis.|Спасибо за понимание.
+das Wunder, die Wunder|чудо|Das ist kein Wunder.|Неудивительно.
+das Pech|невезение|Heute habe ich nur Pech.|Сегодня мне не везёт.
+die Stimme, die Stimmen|голос|Du hast eine schöne Stimme.|У тебя красивый голос.
+ängstlich|боязливый|Der Hund ist ängstlich.|Собака боязливая.
+ärgerlich|досадный|Das ist wirklich ärgerlich.|Это правда досадно.
+begeistert|в восторге|Die Kinder waren begeistert.|Дети были в восторге.
+böse|злой|Bist du mir böse?|Ты на меня злишься?
+dankbar|благодарный|Ich bin Ihnen sehr dankbar.|Я вам очень благодарен.
+ernst|серьёзный|Das meine ich ernst.|Я говорю серьёзно.
+erschöpft|измотанный|Nach der Arbeit bin ich erschöpft.|После работы я без сил.
+gespannt|в нетерпеливом ожидании|Ich bin gespannt auf den Film.|Мне очень интересно, какой будет фильм.
+schrecklich|ужасный|Das Wetter ist schrecklich.|Погода ужасная.
+furchtbar|ужасный|Ich habe furchtbare Schmerzen.|У меня ужасные боли.
+fantastisch|фантастический|Das Essen war fantastisch.|Еда была фантастическая.
+wunderbar|чудесный|Das ist eine wunderbare Idee.|Это чудесная идея.
+aufregend|захватывающий|Die Reise war aufregend.|Поездка была захватывающей.
+romantisch|романтичный|Der Abend war romantisch.|Вечер был романтичным.
+stressig|напряжённый|Die Woche war stressig.|Неделя была напряжённой.
+entspannend|расслабляющий|Musik ist entspannend.|Музыка расслабляет.
+unglaublich|невероятный|Das ist ja unglaublich!|Это невероятно!
+unheimlich|жуткий|Der Wald ist nachts unheimlich.|Лес ночью жуткий.
+seltsam|странный|Das Auto macht seltsame Geräusche.|Машина издаёт странные звуки.
+sich ärgern, hat sich geärgert|злиться|Ich ärgere mich über den Lärm.|Меня злит шум.
+sich fürchten, hat sich gefürchtet|бояться|Das Kind fürchtet sich vor Hunden.|Ребёнок боится собак.
+sich langweilen, hat sich gelangweilt|скучать|Ohne Freunde langweile ich mich.|Без друзей мне скучно.
+sich wundern, hat sich gewundert|удивляться|Ich wundere mich über den Preis.|Меня удивляет цена.
+enttäuschen, hat enttäuscht|разочаровывать|Bitte enttäusch mich nicht.|Не разочаруй меня.
+erschrecken, ist erschrocken|пугаться|Ich bin sehr erschrocken.|Я очень испугался.
+hoffen, hat gehofft|надеяться|Ich hoffe, du kommst.|Надеюсь, ты придёшь.
+hassen, hat gehasst|ненавидеть|Ich hasse Staus.|Ненавижу пробки.
+genießen, hat genossen|наслаждаться|Wir genießen den Urlaub.|Мы наслаждаемся отпуском.
+leiden, hat gelitten|страдать|Sie leidet unter dem Lärm.|Она страдает от шума.
+träumen, hat geträumt|мечтать, видеть сны|Ich träume von einem Garten.|Я мечтаю о саде.
+überraschen, hat überrascht|удивлять|Der Brief hat mich überrascht.|Письмо меня удивило.
+sich aufregen, hat sich aufgeregt|волноваться|Reg dich nicht auf!|Не волнуйся!
+schreien, hat geschrien|кричать|Das Baby schreit.|Малыш кричит.
+@Тело и здоровье|stethoscope
+der Arm, die Arme|рука|Mein Arm tut weh.|У меня болит рука.
+das Bein, die Beine|нога|Er hat sich das Bein gebrochen.|Он сломал ногу.
+der Bauch, die Bäuche|живот|Mir tut der Bauch weh.|У меня болит живот.
+die Brust, die Brüste|грудь|Ich habe Schmerzen in der Brust.|У меня боли в груди.
+der Finger, die Finger|палец|Ich habe mir in den Finger geschnitten.|Я порезал палец.
+das Gesicht, die Gesichter|лицо|Er wäscht sich das Gesicht.|Он умывается.
+der Hals, die Hälse|горло, шея|Mein Hals tut weh.|У меня болит горло.
+die Haut, die Häute|кожа (человека)|Ich habe trockene Haut.|У меня сухая кожа.
+das Herz, die Herzen|сердце|Mein Herz schlägt schnell.|У меня быстро бьётся сердце.
+der Knochen, die Knochen|кость|Der Knochen ist gebrochen.|Кость сломана.
+der Körper, die Körper|тело|Der ganze Körper tut mir weh.|У меня болит всё тело.
+die Lippe, die Lippen|губа|Meine Lippen sind trocken.|У меня сухие губы.
+der Magen, die Mägen|желудок|Kaffee ist schlecht für den Magen.|Кофе вреден для желудка.
+der Mund, die Münder|рот|Machen Sie bitte den Mund auf.|Откройте рот, пожалуйста.
+der Muskel, die Muskeln|мышца|Schwimmen ist gut für die Muskeln.|Плавание полезно для мышц.
+die Nase, die Nasen|нос|Meine Nase läuft.|У меня течёт нос.
+das Ohr, die Ohren|ухо|Ich habe Schmerzen im Ohr.|У меня болит ухо.
+die Schulter, die Schultern|плечо|Die rechte Schulter tut weh.|Болит правое плечо.
+das Blut|кровь|Der Arzt nimmt Blut ab.|Врач берёт кровь.
+der Atem|дыхание|Beim Laufen war ich außer Atem.|На бегу я запыхался.
+der Nerv, die Nerven|нерв|Der Lärm geht mir auf die Nerven.|Шум действует мне на нервы.
+das Gewicht, die Gewichte|вес|Mein Gewicht ist normal.|У меня нормальный вес.
+die Brille, die Brillen|очки|Ohne Brille sehe ich schlecht.|Без очков я плохо вижу.
+die Besserung|выздоровление|Gute Besserung!|Выздоравливай!
+die Diät, die Diäten|диета|Sie macht eine Diät.|Она на диете.
+die Grippe|грипп|Er liegt mit Grippe im Bett.|Он лежит с гриппом.
+der Husten|кашель|Der Husten ist besser geworden.|Кашель стал лучше.
+der Schnupfen|насморк|Ich habe Schnupfen.|У меня насморк.
+die Infektion, die Infektionen|инфекция|Es ist nur eine kleine Infektion.|Это лишь лёгкая инфекция.
+der Virus, die Viren|вирус|Im Moment geht ein Virus um.|Сейчас ходит вирус.
+das Medikament, die Medikamente|лекарство|Nehmen Sie Medikamente?|Вы принимаете лекарства?
+das Schmerzmittel, die Schmerzmittel|обезболивающее|Ich brauche ein Schmerzmittel.|Мне нужно обезболивающее.
+die Pille, die Pillen|таблетка|Die Pille ist klein und rot.|Таблетка маленькая и красная.
+die Tropfen|капли|Nehmen Sie zehn Tropfen.|Примите десять капель.
+die Salbe, die Salben|мазь|Die Salbe hilft gegen Schmerzen.|Мазь помогает от боли.
+das Pflaster, die Pflaster|пластырь|Haben Sie ein Pflaster?|У вас есть пластырь?
+die Spritze, die Spritzen|укол|Ich habe Angst vor Spritzen.|Я боюсь уколов.
+das Vitamin, die Vitamine|витамин|Obst hat viele Vitamine.|Во фруктах много витаминов.
+die Operation, die Operationen|операция|Die Operation war erfolgreich.|Операция прошла успешно.
+die Untersuchung, die Untersuchungen|обследование|Morgen habe ich eine Untersuchung.|Завтра у меня обследование.
+die Therapie, die Therapien|лечение, терапия|Die Therapie dauert drei Monate.|Лечение длится три месяца.
+die Wunde, die Wunden|рана|Die Wunde ist sauber.|Рана чистая.
+die Klinik, die Kliniken|клиника|Er liegt in der Klinik.|Он лежит в клинике.
+die Station, die Stationen|отделение, станция|Sie liegt auf Station drei.|Она в третьем отделении.
+die Notaufnahme, die Notaufnahmen|приёмный покой|Wir waren in der Notaufnahme.|Мы были в приёмном покое.
+der Krankenwagen, die Krankenwagen|скорая помощь|Rufen Sie einen Krankenwagen!|Вызовите скорую!
+die Krankenkasse, die Krankenkassen|больничная касса|Die Krankenkasse bezahlt das.|Это оплачивает больничная касса.
+die Krankenschwester, die Krankenschwestern|медсестра|Die Krankenschwester ist freundlich.|Медсестра приветливая.
+der Krankenpfleger, die Krankenpfleger|медбрат|Er arbeitet als Krankenpfleger.|Он работает медбратом.
+der Pfleger, die Pfleger|сиделец, санитар|Der Pfleger hilft beim Waschen.|Санитар помогает мыться.
+der Kranke, die Kranken|больной|Der Kranke braucht Ruhe.|Больному нужен покой.
+die Droge, die Drogen|наркотик|Drogen sind gefährlich.|Наркотики опасны.
+der Alkohol|алкоголь|Ich trinke keinen Alkohol.|Я не пью алкоголь.
+die Zigarette, die Zigaretten|сигарета|Eine Packung Zigaretten ist teuer.|Пачка сигарет дорогая.
+das Gift, die Gifte|яд, отрава|Vorsicht, das ist Gift!|Осторожно, это яд!
+die Wirkung, die Wirkungen|действие|Das Medikament hat keine Wirkung.|Лекарство не действует.
+körperlich|физический|Die Arbeit ist körperlich schwer.|Работа физически тяжёлая.
+blass|бледный|Du bist ganz blass.|Ты совсем бледный.
+blind|слепой|Mein Hund ist blind.|Моя собака слепая.
+taub|глухой|Er ist auf einem Ohr taub.|Он глух на одно ухо.
+stumm|немой|Er blieb stumm.|Он молчал.
+behindert|с инвалидностью|Der Platz ist für behinderte Menschen.|Место для людей с инвалидностью.
+giftig|ядовитый|Diese Pflanze ist giftig.|Это растение ядовитое.
+schädlich|вредный|Rauchen ist schädlich.|Курить вредно.
+süchtig|зависимый|Er ist süchtig nach Spielen.|Он зависим от игр.
+schwach|слабый|Nach dem Fieber bin ich schwach.|После температуры я слаб.
+bluten, hat geblutet|кровоточить|Dein Finger blutet.|У тебя палец кровоточит.
+husten, hat gehustet|кашлять|Das Kind hustet die ganze Nacht.|Ребёнок кашляет всю ночь.
+schwitzen, hat geschwitzt|потеть|Im Sommer schwitze ich viel.|Летом я много потею.
+frieren, hat gefroren|мёрзнуть|Ich friere, mach bitte zu.|Мне холодно, закрой, пожалуйста.
+sich erholen, hat sich erholt|отдыхать, восстанавливаться|Ich habe mich gut erholt.|Я хорошо отдохнул.
+sich ausruhen, hat sich ausgeruht|отдыхать|Ruh dich ein bisschen aus.|Отдохни немного.
+sich verbrennen, hat sich verbrannt|обжечься|Ich habe mich am Herd verbrannt.|Я обжёгся о плиту.
+sich stoßen, hat sich gestoßen|удариться|Er hat sich am Kopf gestoßen.|Он ударился головой.
+sich ernähren, hat sich ernährt|питаться|Wir ernähren uns gesund.|Мы питаемся здоровой пищей.
+behandeln, hat behandelt|лечить, обращаться|Der Arzt behandelt mich gut.|Врач хорошо меня лечит.
+untersuchen, hat untersucht|обследовать|Der Arzt untersucht das Kind.|Врач осматривает ребёнка.
+operieren, hat operiert|оперировать|Sie wird morgen operiert.|Завтра её оперируют.
+verschreiben, hat verschrieben|выписывать|Er hat mir Tabletten verschrieben.|Он выписал мне таблетки.
+pflegen, hat gepflegt|ухаживать|Sie pflegt ihre Mutter.|Она ухаживает за мамой.
+spüren, hat gespürt|чувствовать|Ich spüre meinen Rücken.|У меня ноет спина.
+zunehmen, hat zugenommen|набирать вес|Im Winter nehme ich zu.|Зимой я поправляюсь.
+abnehmen, hat abgenommen|худеть|Ich möchte zwei Kilo abnehmen.|Хочу похудеть на два кило.
+aufwachen, ist aufgewacht|просыпаться|Ich wache um sechs auf.|Я просыпаюсь в шесть.
+wecken, hat geweckt|будить|Weck mich bitte um sieben.|Разбуди меня в семь.
+wiegen, hat gewogen|весить, взвешивать|Der Koffer wiegt zwanzig Kilo.|Чемодан весит двадцать кило.
+@Дом и вещи|house
+das Apartment, die Apartments|небольшая квартира|Das Apartment hat zwei Zimmer.|В квартире две комнаты.
+das Schlafzimmer, die Schlafzimmer|спальня|Das Schlafzimmer ist klein.|Спальня маленькая.
+die Toilette, die Toiletten|туалет|Wo ist die Toilette?|Где туалет?
+die Badewanne, die Badewannen|ванна|Wir haben keine Badewanne.|У нас нет ванны.
+die Heizung, die Heizungen|отопление|Die Heizung funktioniert nicht.|Отопление не работает.
+die Terrasse, die Terrassen|терраса|Wir frühstücken auf der Terrasse.|Мы завтракаем на террасе.
+das Stockwerk, die Stockwerke|этаж|Das Haus hat drei Stockwerke.|В доме три этажа.
+der Gang, die Gänge|коридор, проход|Der Gang ist dunkel.|В коридоре темно.
+die Garderobe, die Garderoben|гардероб, вешалка|Die Jacken sind an der Garderobe.|Куртки на вешалке.
+der Mieter, die Mieter|жилец, съёмщик|Der Mieter bezahlt pünktlich.|Жилец платит вовремя.
+der Vermieter, die Vermieter|арендодатель|Der Vermieter wohnt im gleichen Haus.|Хозяин живёт в том же доме.
+die Vermietung|сдача внаём|Die Vermietung läuft über eine Firma.|Сдачей занимается фирма.
+der Hausmeister, die Hausmeister|завхоз, комендант|Der Hausmeister repariert die Tür.|Комендант чинит дверь.
+der Bewohner, die Bewohner|жилец|Alle Bewohner kennen sich.|Все жильцы знакомы.
+die Einrichtung, die Einrichtungen|обстановка|Die Einrichtung ist modern.|Обстановка современная.
+die Klingel, die Klingeln|звонок|Die Klingel ist kaputt.|Звонок сломан.
+die Couch, die Couchs|диван|Er schläft auf der Couch.|Он спит на диване.
+der Stuhl, die Stühle|стул|Der Stuhl ist frei.|Стул свободен.
+der Teppich, die Teppiche|ковёр|Der Teppich ist weich.|Ковёр мягкий.
+der Spiegel, die Spiegel|зеркало|Der Spiegel hängt im Bad.|Зеркало висит в ванной.
+die Vase, die Vasen|ваза|Stell die Blumen in die Vase.|Поставь цветы в вазу.
+der Wecker, die Wecker|будильник|Der Wecker klingelt um sechs.|Будильник звонит в шесть.
+die Steckdose, die Steckdosen|розетка|Wo ist hier eine Steckdose?|Где здесь розетка?
+der Stecker, die Stecker|вилка (для розетки)|Zieh den Stecker raus.|Выдерни вилку.
+das Kabel, die Kabel|провод|Das Kabel ist zu kurz.|Провод слишком короткий.
+die Batterie, die Batterien|батарейка|Die Batterie ist leer.|Батарейка села.
+die Klimaanlage, die Klimaanlagen|кондиционер|Im Büro gibt es eine Klimaanlage.|В офисе есть кондиционер.
+das Geschirr|посуда|Ich spüle das Geschirr.|Я мою посуду.
+die Gabel, die Gabeln|вилка (для еды)|Mir fehlt eine Gabel.|Мне не хватает вилки.
+der Löffel, die Löffel|ложка|Einen Löffel Zucker, bitte.|Ложку сахара, пожалуйста.
+das Messer, die Messer|нож|Das Messer ist scharf.|Нож острый.
+die Schüssel, die Schüsseln|миска|Der Salat ist in der Schüssel.|Салат в миске.
+die Kanne, die Kannen|чайник, кувшин|Ich mache eine Kanne Tee.|Я заварю чайник чая.
+die Schachtel, die Schachteln|коробка|Die Fotos sind in einer Schachtel.|Фотографии в коробке.
+die Schere, die Scheren|ножницы|Gib mir bitte die Schere.|Дай мне ножницы.
+die Nadel, die Nadeln|игла|Ich brauche Nadel und Faden.|Мне нужны иголка и нитка.
+der Nagel, die Nägel|гвоздь, ноготь|Das Bild hängt an einem Nagel.|Картина висит на гвозде.
+der Hammer, die Hämmer|молоток|Hast du einen Hammer?|У тебя есть молоток?
+die Zange, die Zangen|клещи|Mit der Zange geht es leichter.|Клещами легче.
+das Feuerzeug, die Feuerzeuge|зажигалка|Ich habe kein Feuerzeug.|У меня нет зажигалки.
+der Dreck|грязь|Hier liegt überall Dreck.|Здесь везде грязь.
+der Schmutz|грязь|Der Schmutz geht nicht weg.|Грязь не отходит.
+der Staub|пыль|Auf dem Schrank liegt Staub.|На шкафу пыль.
+der Fleck, die Flecken|пятно|Auf dem Hemd ist ein Fleck.|На рубашке пятно.
+das Waschmittel, die Waschmittel|стиральный порошок|Das Waschmittel ist leer.|Порошок закончился.
+die Reinigung, die Reinigungen|химчистка, уборка|Der Anzug ist in der Reinigung.|Костюм в химчистке.
+der Abfall, die Abfälle|отходы, мусор|Bitte trennen Sie den Abfall.|Пожалуйста, разделяйте мусор.
+der Abfalleimer, die Abfalleimer|мусорное ведро|Der Abfalleimer ist voll.|Мусорное ведро полное.
+die Mülltonne, die Mülltonnen|мусорный бак|Die Mülltonne steht vor dem Haus.|Мусорный бак стоит перед домом.
+die Müllabfuhr|вывоз мусора|Die Müllabfuhr kommt am Montag.|Мусор вывозят в понедельник.
+die Tüte, die Tüten|пакет|Brauchen Sie eine Tüte?|Вам нужен пакет?
+das Tuch, die Tücher|платок, тряпка|Nimm ein sauberes Tuch.|Возьми чистую тряпку.
+das Zuhause|дом, домашний очаг|Das ist mein neues Zuhause.|Это мой новый дом.
+die Fernbedienung, die Fernbedienungen|пульт|Wo ist die Fernbedienung?|Где пульт?
+das Zeug|вещи, барахло|Räum dein Zeug weg!|Убери свои вещи!
+möbliert|меблированный|Das Zimmer ist möbliert.|Комната с мебелью.
+schmutzig|грязный|Die Schuhe sind schmutzig.|Обувь грязная.
+hell|светлый|Die Küche ist hell.|Кухня светлая.
+eng|тесный, узкий|Das Bad ist sehr eng.|Ванная очень тесная.
+nebenan|рядом, по соседству|Meine Tante wohnt nebenan.|Тётя живёт по соседству.
+vermieten, hat vermietet|сдавать|Wir vermieten ein Zimmer.|Мы сдаём комнату.
+einziehen, ist eingezogen|въезжать|Wir ziehen im Mai ein.|Мы въезжаем в мае.
+bauen, hat gebaut|строить|Sie bauen ein Haus.|Они строят дом.
+renovieren, hat renoviert|делать ремонт|Wir renovieren die Küche.|Мы делаем ремонт на кухне.
+dekorieren, hat dekoriert|украшать|Die Kinder dekorieren das Zimmer.|Дети украшают комнату.
+heizen, hat geheizt|отапливать|Wir heizen mit Gas.|Мы отапливаемся газом.
+spülen, hat gespült|мыть посуду|Wer spült heute?|Кто сегодня моет посуду?
+trocknen, hat getrocknet|сушить, сохнуть|Die Wäsche trocknet draußen.|Бельё сохнет на улице.
+staubsaugen, hat gestaubsaugt|пылесосить|Ich muss noch staubsaugen.|Мне ещё надо пропылесосить.
+reinigen, hat gereinigt|чистить|Das Bad wird täglich gereinigt.|Ванную чистят ежедневно.
+klingeln, hat geklingelt|звонить|Es klingelt an der Tür.|Звонят в дверь.
+klopfen, hat geklopft|стучать|Bitte klopfen Sie laut.|Стучите, пожалуйста, громче.
+einschalten, hat eingeschaltet|включать|Schalte bitte das Licht ein.|Включи, пожалуйста, свет.
+anmachen, hat angemacht|включать|Mach bitte das Licht an.|Включи свет, пожалуйста.
+kaputtmachen, hat kaputtgemacht|ломать|Wer hat das kaputt gemacht?|Кто это сломал?
+kaputtgehen, ist kaputtgegangen|ломаться|Die Lampe ist kaputtgegangen.|Лампа сломалась.
+kleben, hat geklebt|клеить|Kleb den Zettel an die Tür.|Приклей записку на дверь.
+@Еда и напитки|fork-and-knife-with-plate
+der Appetit|аппетит|Guten Appetit!|Приятного аппетита!
+der Durst|жажда|Ich habe großen Durst.|Я очень хочу пить.
+die Bäckerei, die Bäckereien|пекарня|Die Bäckerei öffnet um sechs.|Пекарня открывается в шесть.
+das Gebäck, die Gebäcke|выпечка|Zum Tee gibt es Gebäck.|К чаю есть выпечка.
+die Birne, die Birnen|груша|Die Birne ist süß.|Груша сладкая.
+die Orange, die Orangen|апельсин|Orangen haben viele Vitamine.|В апельсинах много витаминов.
+die Pflaume, die Pflaumen|слива|Die Pflaumen sind reif.|Сливы спелые.
+die Zitrone, die Zitronen|лимон|Tee mit Zitrone, bitte.|Чай с лимоном, пожалуйста.
+die Frucht, die Früchte|фрукт, плод|Diese Frucht kenne ich nicht.|Этот фрукт я не знаю.
+die Bohne, die Bohnen|фасоль|Ich mag grüne Bohnen.|Я люблю зелёную фасоль.
+die Zwiebel, die Zwiebeln|лук|Beim Zwiebelschneiden weine ich.|Когда режу лук, я плачу.
+die Pommes frites|картофель фри|Einmal Pommes frites, bitte.|Одну картошку фри, пожалуйста.
+der Schinken, die Schinken|ветчина|Ein Brot mit Schinken.|Хлеб с ветчиной.
+die Wurst, die Würste|колбаса|Ich esse gern Wurst.|Я люблю колбасу.
+das Schwein, die Schweine|свинья, свинина|Ich esse kein Schwein.|Я не ем свинину.
+das Rind, die Rinder|корова, говядина|Das Fleisch ist vom Rind.|Это говядина.
+der Braten, die Braten|жаркое|Am Sonntag gibt es Braten.|В воскресенье будет жаркое.
+das Schnitzel, die Schnitzel|шницель|Ich nehme das Schnitzel.|Я возьму шницель.
+die Soße, die Soßen|соус|Die Soße ist scharf.|Соус острый.
+die Margarine|маргарин|Butter oder Margarine?|Масло или маргарин?
+das Mehl|мука|Für den Kuchen brauche ich Mehl.|Для пирога нужна мука.
+das Öl, die Öle|масло растительное|Gib etwas Öl in den Topf.|Налей в кастрюлю немного масла.
+der Essig|уксус|Salat mit Essig und Öl.|Салат с уксусом и маслом.
+der Pfeffer|перец|Salz und Pfeffer stehen auf dem Tisch.|Соль и перец на столе.
+das Gewürz, die Gewürze|пряность|Welches Gewürz ist das?|Что это за пряность?
+das Nahrungsmittel, die Nahrungsmittel|продукты питания|Nahrungsmittel werden teurer.|Продукты дорожают.
+die Limonade, die Limonaden|лимонад|Die Kinder trinken Limonade.|Дети пьют лимонад.
+das Mineralwasser|минеральная вода|Ein Mineralwasser, bitte.|Минеральную воду, пожалуйста.
+der Saft, die Säfte|сок|Ich trinke gern Saft.|Я люблю сок.
+der Kakao, die Kakaos|какао|Morgens trinkt sie Kakao.|Утром она пьёт какао.
+das Bier, die Biere|пиво|Das Bier ist kalt.|Пиво холодное.
+der Wein, die Weine|вино|Trinken Sie Wein?|Вы пьёте вино?
+die Flüssigkeit, die Flüssigkeiten|жидкость|Trinken Sie viel Flüssigkeit.|Пейте больше жидкости.
+die Portion, die Portionen|порция|Die Portion ist groß.|Порция большая.
+das Menü, die Menüs|комплексный обед, меню|Das Menü kostet zwölf Euro.|Комплексный обед стоит двенадцать евро.
+die Speisekarte, die Speisekarten|меню|Die Speisekarte, bitte.|Меню, пожалуйста.
+das Buffet, die Buffets|шведский стол|Zum Frühstück gibt es ein Buffet.|На завтрак шведский стол.
+die Kantine, die Kantinen|столовая на работе|Mittags esse ich in der Kantine.|Обедаю в столовой.
+die Mensa, die Mensas|студенческая столовая|Die Mensa ist billig.|Студенческая столовая дешёвая.
+das Lokal, die Lokale|кафе, ресторанчик|Das Lokal ist gemütlich.|В этом кафе уютно.
+der Grill, die Grills|гриль|Wir essen heute vom Grill.|Сегодня едим с гриля.
+der Koch, die Köche|повар|Mein Bruder ist Koch.|Мой брат повар.
+der Wirt, die Wirte|хозяин трактира|Der Wirt kennt alle Gäste.|Хозяин знает всех гостей.
+die Reservierung, die Reservierungen|бронь|Ich habe eine Reservierung.|У меня бронь.
+bitter|горький|Der Kaffee ist bitter.|Кофе горький.
+sauer|кислый|Die Milch ist sauer.|Молоко скисло.
+salzig|солёный|Die Suppe ist zu salzig.|Суп слишком солёный.
+scharf|острый (нож, еда)|Ich esse nicht gern scharf.|Я не люблю острое.
+roh|сырой|Das Fleisch ist noch roh.|Мясо ещё сырое.
+haltbar|долго хранящийся|Die Milch ist bis Freitag haltbar.|Молоко годно до пятницы.
+durstig|испытывающий жажду|Bist du durstig?|Хочешь пить?
+backen, hat gebacken|печь|Wir backen einen Kuchen.|Мы печём пирог.
+mischen, hat gemischt|смешивать|Misch das Mehl mit Milch.|Смешай муку с молоком.
+zubereiten, hat zubereitet|готовить|Das Gericht ist schnell zubereitet.|Блюдо быстро готовится.
+@Одежда и уход|t-shirt
+der Anzug, die Anzüge|костюм (мужской)|Er trägt einen Anzug.|На нём костюм.
+die Bluse, die Blusen|блузка|Die Bluse passt gut.|Блузка хорошо сидит.
+der Rock, die Röcke|юбка|Der Rock ist zu kurz.|Юбка слишком короткая.
+der Mantel, die Mäntel|пальто|Im Winter trage ich einen Mantel.|Зимой ношу пальто.
+die Mütze, die Mützen|шапка|Setz bitte eine Mütze auf.|Надень, пожалуйста, шапку.
+der Hut, die Hüte|шляпа|Der Hut steht dir gut.|Шляпа тебе идёт.
+der Stiefel, die Stiefel|сапог|Ich brauche neue Stiefel.|Мне нужны новые сапоги.
+der Strumpf, die Strümpfe|чулок, носок|Der Strumpf hat ein Loch.|В носке дырка.
+das Kostüm, die Kostüme|костюм (на праздник)|Zum Karneval trägt sie ein Kostüm.|На карнавал она в костюме.
+der Knopf, die Knöpfe|пуговица, кнопка|Mir fehlt ein Knopf.|У меня не хватает пуговицы.
+das Leder|кожа (материал)|Die Tasche ist aus Leder.|Сумка из кожи.
+der Schmuck|украшения|Sie trägt wenig Schmuck.|Она носит мало украшений.
+die Kette, die Ketten|цепочка|Die Kette ist aus Gold.|Цепочка золотая.
+das Gold|золото|Gold ist teuer.|Золото дорогое.
+die Größe, die Größen|размер|Welche Größe haben Sie?|Какой у вас размер?
+die Bürste, die Bürsten|щётка|Die Bürste liegt im Bad.|Щётка в ванной.
+die Creme, die Cremes|крем|Ich brauche eine Creme.|Мне нужен крем.
+das Parfüm, die Parfüms|духи|Dieses Parfüm riecht gut.|Эти духи приятно пахнут.
+die Seife, die Seifen|мыло|Wir haben keine Seife mehr.|Мыло закончилось.
+die Zahnbürste, die Zahnbürsten|зубная щётка|Ich habe meine Zahnbürste vergessen.|Я забыл зубную щётку.
+die Zahncreme, die Zahncremes|зубная паста|Wir brauchen Zahncreme.|Нам нужна зубная паста.
+das Taschentuch, die Taschentücher|носовой платок|Hast du ein Taschentuch?|У тебя есть платок?
+die Drogerie, die Drogerien|магазин бытовой химии|Shampoo gibt es in der Drogerie.|Шампунь есть в бытовой химии.
+bunt|пёстрый|Sie trägt gern bunte Sachen.|Она любит яркие вещи.
+farbig|цветной|Das Papier ist farbig.|Бумага цветная.
+weich|мягкий (на ощупь)|Der Pullover ist weich.|Свитер мягкий.
+sich rasieren, hat sich rasiert|бриться|Er rasiert sich jeden Morgen.|Он бреется каждое утро.
+sich schminken, hat sich geschminkt|краситься|Sie schminkt sich nicht oft.|Она редко красится.
+@Покупки и деньги|credit-card
+das Angebot, die Angebote|предложение, акция|Diese Woche ist Käse im Angebot.|На этой неделе сыр по акции.
+das Sonderangebot, die Sonderangebote|специальное предложение|Das ist ein Sonderangebot.|Это спецпредложение.
+der Rabatt, die Rabatte|скидка|Bekomme ich Rabatt?|Есть скидка?
+die Ermäßigung, die Ermäßigungen|льгота, скидка|Gibt es Ermäßigung für Kinder?|Есть скидка для детей?
+das Kaufhaus, die Kaufhäuser|универмаг|Das Kaufhaus ist im Zentrum.|Универмаг в центре.
+das Einkaufszentrum, die Einkaufszentren|торговый центр|Wir treffen uns im Einkaufszentrum.|Встретимся в торговом центре.
+der Kiosk, die Kioske|киоск|Zeitungen gibt es am Kiosk.|Газеты есть в киоске.
+die Kasse, die Kassen|касса|Bitte zahlen Sie an der Kasse.|Платите на кассе.
+das Schaufenster, die Schaufenster|витрина|Das Kleid hängt im Schaufenster.|Платье висит в витрине.
+der Käufer, die Käufer|покупатель|Wir suchen einen Käufer.|Ищем покупателя.
+der Händler, die Händler|торговец|Der Händler gibt Garantie.|Продавец даёт гарантию.
+der Handel|торговля|Er arbeitet im Handel.|Он работает в торговле.
+der Hersteller, die Hersteller|производитель|Der Hersteller ist aus Italien.|Производитель из Италии.
+der Katalog, die Kataloge|каталог|Ich bestelle aus dem Katalog.|Заказываю по каталогу.
+die Lieferung, die Lieferungen|доставка|Die Lieferung ist kostenlos.|Доставка бесплатная.
+der Umtausch|обмен|Umtausch nur mit Rechnung.|Обмен только с чеком.
+die Quittung, die Quittungen|квитанция|Ich brauche eine Quittung.|Мне нужна квитанция.
+der Beleg, die Belege|чек|Heben Sie den Beleg auf.|Сохраните чек.
+die Qualität, die Qualitäten|качество|Die Qualität ist gut.|Качество хорошее.
+die Werbung|реклама|Ich mag keine Werbung.|Я не люблю рекламу.
+die Reklame, die Reklamen|реклама|Im Briefkasten ist nur Reklame.|В ящике одна реклама.
+die Kreditkarte, die Kreditkarten|кредитная карта|Kann ich mit Kreditkarte zahlen?|Можно заплатить кредиткой?
+das Girokonto, die Girokonten|расчётный счёт|Ich möchte ein Girokonto eröffnen.|Хочу открыть расчётный счёт.
+die Überweisung, die Überweisungen|перевод (денег)|Die Überweisung dauert einen Tag.|Перевод идёт один день.
+die Einzahlung, die Einzahlungen|взнос на счёт|Die Einzahlung ist kostenlos.|Внесение денег бесплатно.
+die Zahlung, die Zahlungen|оплата|Die Zahlung war gestern.|Оплата была вчера.
+der Betrag, die Beträge|сумма|Der Betrag ist zu hoch.|Сумма слишком большая.
+die Gebühr, die Gebühren|сбор|Die Gebühr beträgt zehn Euro.|Сбор десять евро.
+der Kredit, die Kredite|кредит|Er hat einen Kredit aufgenommen.|Он взял кредит.
+die Schulden|долги|Ich möchte keine Schulden machen.|Не хочу делать долгов.
+die Zinsen|проценты|Die Zinsen sind niedrig.|Проценты низкие.
+das Einkommen, die Einkommen|доход|Sein Einkommen ist gut.|У него хороший доход.
+die Einnahme, die Einnahmen|выручка|Die Einnahmen steigen.|Выручка растёт.
+die Ausgabe, die Ausgaben|расход|Wir haben hohe Ausgaben.|У нас большие расходы.
+die Mahnung, die Mahnungen|напоминание об оплате|Ich habe eine Mahnung bekommen.|Мне пришло напоминание об оплате.
+die Mehrwertsteuer, die Mehrwertsteuern|НДС|Der Preis ist mit Mehrwertsteuer.|Цена с НДС.
+die Steuer, die Steuern|налог|Die Steuern sind hoch.|Налоги высокие.
+preiswert|недорогой|Das Hotel ist preiswert.|Гостиница недорогая.
+umsonst|бесплатно; напрасно|Der Eintritt ist heute umsonst.|Вход сегодня бесплатный.
+wertvoll|ценный|Die Uhr ist wertvoll.|Часы ценные.
+wertlos|не имеющий ценности|Das alte Handy ist wertlos.|Старый телефон ничего не стоит.
+inklusive|включая|Das Frühstück ist inklusive.|Завтрак включён.
+finanziell|финансовый|Finanziell geht es uns gut.|С деньгами у нас всё хорошо.
+zahlen, hat gezahlt|платить|Wir möchten bitte zahlen.|Мы хотим заплатить.
+überweisen, hat überwiesen|переводить деньги|Ich überweise die Miete.|Я перевожу плату за жильё.
+einzahlen, hat eingezahlt|вносить деньги|Ich zahle hundert Euro ein.|Вношу сто евро.
+umtauschen, hat umgetauscht|обменивать|Kann ich die Hose umtauschen?|Можно обменять брюки?
+anschaffen, hat angeschafft|приобретать|Wir schaffen ein neues Bett an.|Мы покупаем новую кровать.
+ausgezeichnet|отличный|Der Service war ausgezeichnet.|Обслуживание было отличным.
+@Работа|briefcase
+der Angestellte, die Angestellten|служащий|Er ist Angestellter bei der Bank.|Он служащий банка.
+der Arbeiter, die Arbeiter|рабочий|Die Fabrik hat hundert Arbeiter.|На фабрике сто рабочих.
+die Arbeitsstelle, die Arbeitsstellen|место работы|Ich suche eine Arbeitsstelle.|Ищу место работы.
+die Arbeitslosigkeit|безработица|Die Arbeitslosigkeit steigt.|Безработица растёт.
+die Arbeitserlaubnis, die Arbeitserlaubnisse|разрешение на работу|Haben Sie eine Arbeitserlaubnis?|У вас есть разрешение на работу?
+das Vorstellungsgespräch, die Vorstellungsgespräche|собеседование|Morgen habe ich ein Vorstellungsgespräch.|Завтра у меня собеседование.
+die Kündigung, die Kündigungen|увольнение|Die Kündigung kam per Post.|Уведомление об увольнении пришло почтой.
+die Entlassung, die Entlassungen|увольнение|Nach der Entlassung suchte er Arbeit.|После увольнения он искал работу.
+der Lohn, die Löhne|зарплата|Der Lohn kommt am Monatsende.|Зарплата приходит в конце месяца.
+die Überstunde, die Überstunden|сверхурочный час|Ich mache oft Überstunden.|Я часто работаю сверхурочно.
+die Vollzeit|полный день|Sie arbeitet in Vollzeit.|Она работает полный день.
+die Teilzeit|неполный день|Ich möchte Teilzeit arbeiten.|Хочу работать неполный день.
+die Aushilfe, die Aushilfen|временный помощник|Wir suchen eine Aushilfe.|Ищем временного помощника.
+der Betrieb, die Betriebe|предприятие|Der Betrieb hat zehn Mitarbeiter.|На предприятии десять работников.
+der Betriebsrat, die Betriebsräte|производственный совет|Fragen Sie den Betriebsrat.|Спросите производственный совет.
+die Gewerkschaft, die Gewerkschaften|профсоюз|Er ist in der Gewerkschaft.|Он в профсоюзе.
+der Streik, die Streiks|забастовка|Wegen Streik fahren keine Busse.|Из-за забастовки нет автобусов.
+die Abteilung, die Abteilungen|отдел|In welcher Abteilung arbeiten Sie?|В каком отделе вы работаете?
+das Personal|персонал|Das Hotel sucht Personal.|Гостинице нужен персонал.
+das Team, die Teams|команда|Unser Team ist klein.|Наша команда маленькая.
+der Auftrag, die Aufträge|заказ, поручение|Wir haben einen großen Auftrag.|У нас большой заказ.
+die Konferenz, die Konferenzen|конференция|Die Konferenz beginnt um neun.|Конференция начинается в девять.
+die Karriere, die Karrieren|карьера|Karriere ist mir nicht wichtig.|Карьера для меня не важна.
+der Erfolg, die Erfolge|успех|Viel Erfolg bei der Prüfung!|Успеха на экзамене!
+die Leistung, die Leistungen|результат, достижение|Das ist eine gute Leistung.|Это хороший результат.
+die Tätigkeit, die Tätigkeiten|деятельность|Die Tätigkeit ist interessant.|Работа интересная.
+die Beschäftigung, die Beschäftigungen|занятие, работа|Ich suche eine neue Beschäftigung.|Ищу новую работу.
+die Fabrik, die Fabriken|фабрика|Mein Vater arbeitet in einer Fabrik.|Мой отец работает на фабрике.
+die Industrie, die Industrien|промышленность|Hier gibt es viel Industrie.|Здесь много промышленности.
+die Wirtschaft|экономика|Der Wirtschaft geht es gut.|Экономика в порядке.
+die Produktion, die Produktionen|производство|Die Produktion ist teuer.|Производство дорогое.
+die Konkurrenz, die Konkurrenzen|конкуренция|Die Konkurrenz ist groß.|Конкуренция большая.
+der Unternehmer, die Unternehmer|предприниматель|Mein Onkel ist Unternehmer.|Мой дядя предприниматель.
+der Direktor, die Direktoren|директор|Der Direktor hat keine Zeit.|У директора нет времени.
+der Sekretär, die Sekretäre|секретарь|Fragen Sie den Sekretär.|Спросите секретаря.
+der Vertreter, die Vertreter|представитель, заместитель|Mein Vertreter hilft Ihnen.|Вам поможет мой заместитель.
+der Fachmann, die Fachleute|специалист|Das muss ein Fachmann machen.|Это должен делать специалист.
+die Fachleute|специалисты|Es fehlen Fachleute.|Не хватает специалистов.
+der Experte, die Experten|эксперт|Er ist Experte für Computer.|Он эксперт по компьютерам.
+der Architekt, die Architekten|архитектор|Der Architekt zeigt den Plan.|Архитектор показывает план.
+der Ingenieur, die Ingenieure|инженер|Sie ist Ingenieurin.|Она инженер.
+der Mechaniker, die Mechaniker|механик|Der Mechaniker repariert mein Auto.|Механик чинит мою машину.
+die Handwerkerin, die Handwerkerinnen|мастер (женщина)|Die Handwerkerin kommt morgen.|Мастер придёт завтра.
+der Bauer, die Bauern|фермер|Der Bauer verkauft Eier.|Фермер продаёт яйца.
+die Landwirtschaft|сельское хозяйство|Viele arbeiten in der Landwirtschaft.|Многие работают в сельском хозяйстве.
+der Praktikant, die Praktikanten|практикант|Unser Praktikant ist nett.|Наш практикант приятный.
+der Lehrling, die Lehrlinge|ученик на производстве|Der Lehrling lernt schnell.|Ученик быстро учится.
+die Lehrstelle, die Lehrstellen|место обучения профессии|Sie hat eine Lehrstelle gefunden.|Она нашла место ученицы.
+die Fortbildung, die Fortbildungen|повышение квалификации|Die Fortbildung bezahlt der Chef.|Повышение квалификации оплачивает начальник.
+die Weiterbildung, die Weiterbildungen|дополнительное обучение|Ich mache eine Weiterbildung.|Прохожу дополнительное обучение.
+die Kenntnisse|знания|Gute Kenntnisse in Deutsch sind wichtig.|Хорошее знание немецкого важно.
+die Qualifikation, die Qualifikationen|квалификация|Welche Qualifikation haben Sie?|Какая у вас квалификация?
+die Visitenkarte, die Visitenkarten|визитка|Hier ist meine Visitenkarte.|Вот моя визитка.
+der Ordner, die Ordner|папка|Die Rechnung ist im Ordner.|Счёт в папке.
+die Zusammenarbeit|сотрудничество|Danke für die gute Zusammenarbeit.|Спасибо за хорошую совместную работу.
+arbeitslos|безработный|Er ist seit Mai arbeitslos.|Он без работы с мая.
+beruflich|по работе|Was machen Sie beruflich?|Кем вы работаете?
+berufstätig|работающий|Beide Eltern sind berufstätig.|Оба родителя работают.
+ausgebildet|обученный|Er ist ausgebildeter Koch.|Он дипломированный повар.
+halbtags|полдня|Sie arbeitet halbtags.|Она работает полдня.
+freiwillig|добровольно|Ich helfe freiwillig.|Я помогаю добровольно.
+erfolgreich|успешный|Die Firma ist erfolgreich.|Фирма успешная.
+zuständig|ответственный, компетентный|Wer ist für mich zuständig?|Кто занимается моим вопросом?
+sich bewerben, hat sich beworben|подавать заявление о приёме|Ich bewerbe mich um die Stelle.|Я претендую на это место.
+kündigen, hat gekündigt|увольняться, расторгать|Ich habe die Wohnung gekündigt.|Я отказался от квартиры.
+entlassen, hat entlassen|увольнять|Die Firma hat zehn Leute entlassen.|Фирма уволила десять человек.
+streiken, hat gestreikt|бастовать|Die Fahrer streiken heute.|Водители сегодня бастуют.
+leiten, hat geleitet|руководить|Sie leitet ein großes Team.|Она руководит большой командой.
+herstellen, hat hergestellt|производить|Die Firma stellt Möbel her.|Фирма производит мебель.
+produzieren, hat produziert|производить|Hier produziert man Autos.|Здесь производят автомобили.
+sich anstrengen, hat sich angestrengt|стараться|Streng dich ein bisschen an!|Постарайся немного!
+einstellen, hat eingestellt|нанимать, настраивать|Die Firma stellt neue Leute ein.|Фирма нанимает новых людей.
+@Учёба и язык|graduation-cap
+die Bedeutung, die Bedeutungen|значение|Die Bedeutung kenne ich nicht.|Значения я не знаю.
+der Buchstabe, die Buchstaben|буква|Der letzte Buchstabe fehlt.|Нет последней буквы.
+das Alphabet, die Alphabete|алфавит|Meine Tochter lernt das Alphabet.|Дочка учит алфавит.
+die Aussprache, die Aussprachen|произношение|Deine Aussprache ist gut.|У тебя хорошее произношение.
+der Dialekt, die Dialekte|диалект|Den Dialekt verstehe ich schlecht.|Диалект я понимаю плохо.
+der Ausdruck, die Ausdrücke|выражение|Das ist ein schöner Ausdruck.|Это красивое выражение.
+die Übersetzung, die Übersetzungen|перевод (текста)|Die Übersetzung ist falsch.|Перевод неправильный.
+das Wörterbuch, die Wörterbücher|словарь|Darf ich ein Wörterbuch benutzen?|Можно пользоваться словарём?
+das Lexikon, die Lexika|энциклопедия|Das steht im Lexikon.|Это есть в энциклопедии.
+die Überschrift, die Überschriften|заголовок|Lesen Sie zuerst die Überschrift.|Сначала прочитайте заголовок.
+die Zeile, die Zeilen|строка|Das steht in der dritten Zeile.|Это в третьей строке.
+der Abschnitt, die Abschnitte|отрывок, раздел|Lesen Sie den ersten Abschnitt.|Прочитайте первый отрывок.
+das Kapitel, die Kapitel|глава|Das Kapitel ist lang.|Глава длинная.
+das Blatt, die Blätter|лист|Nehmen Sie ein Blatt Papier.|Возьмите лист бумаги.
+die Mappe, die Mappen|папка|Die Papiere sind in der Mappe.|Бумаги в папке.
+der Bleistift, die Bleistifte|карандаш|Schreib mit dem Bleistift.|Пиши карандашом.
+der Kugelschreiber, die Kugelschreiber|ручка|Haben Sie einen Kugelschreiber?|У вас есть ручка?
+der Kuli, die Kulis|ручка|Mein Kuli schreibt nicht.|Моя ручка не пишет.
+der Stift, die Stifte|карандаш, ручка|Ich brauche einen roten Stift.|Мне нужна красная ручка.
+der Test, die Tests|тест|Der Test war leicht.|Тест был лёгким.
+das Zertifikat, die Zertifikate|сертификат|Das Zertifikat kommt per Post.|Сертификат придёт почтой.
+das Diplom, die Diplome|диплом|Mein Diplom ist aus Kasachstan.|Мой диплом из Казахстана.
+der Abschluss, die Abschlüsse|окончание, диплом|Welchen Abschluss haben Sie?|Какое у вас образование?
+das Semester, die Semester|семестр|Das Semester beginnt im Oktober.|Семестр начинается в октябре.
+das Seminar, die Seminare|семинар|Das Seminar dauert zwei Tage.|Семинар длится два дня.
+das Referat, die Referate|реферат, доклад|Ich halte morgen ein Referat.|Завтра я делаю доклад.
+der Studierende, die Studierenden|студент|Studierende zahlen weniger.|Студенты платят меньше.
+das Stipendium, die Stipendien|стипендия|Sie hat ein Stipendium bekommen.|Она получила стипендию.
+der Professor, die Professoren|профессор|Der Professor erklärt es gut.|Профессор хорошо объясняет.
+die Lehre, die Lehren|обучение профессии|Er macht eine Lehre als Koch.|Он учится на повара.
+der Teilnehmer, die Teilnehmer|участник|Der Kurs hat zehn Teilnehmer.|На курсе десять участников.
+die Teilnahme|участие|Die Teilnahme ist kostenlos.|Участие бесплатное.
+die Anmeldung, die Anmeldungen|регистрация|Die Anmeldung ist bis Freitag möglich.|Записаться можно до пятницы.
+die Wiederholung, die Wiederholungen|повторение|Wiederholung ist wichtig.|Повторение важно.
+die Vorbereitung, die Vorbereitungen|подготовка|Die Vorbereitung dauert lange.|Подготовка длится долго.
+die Zweitsprache, die Zweitsprachen|второй язык|Deutsch ist meine Zweitsprache.|Немецкий мой второй язык.
+die Wissenschaft, die Wissenschaften|наука|Die Wissenschaft hat Fortschritte gemacht.|Наука продвинулась вперёд.
+der Wissenschaftler, die Wissenschaftler|учёный|Er ist Wissenschaftler.|Он учёный.
+die Forschung|исследования|Forschung kostet viel Geld.|Исследования стоят дорого.
+die Studie, die Studien|исследование|Eine Studie zeigt das.|Это показывает исследование.
+die Biologie|биология|Biologie war mein Lieblingsfach.|Биология была моим любимым предметом.
+die Theorie, die Theorien|теория|In der Theorie ist es einfach.|В теории это просто.
+die Methode, die Methoden|метод|Diese Methode hilft mir.|Этот метод мне помогает.
+die Erklärung, die Erklärungen|объяснение|Danke für die Erklärung.|Спасибо за объяснение.
+die Beschreibung, die Beschreibungen|описание|Die Beschreibung ist genau.|Описание точное.
+der Zusammenhang, die Zusammenhänge|связь|Ich verstehe den Zusammenhang nicht.|Я не понимаю связи.
+mündlich|устный|Die mündliche Prüfung ist morgen.|Устный экзамен завтра.
+schriftlich|письменный|Bitte antworten Sie schriftlich.|Ответьте, пожалуйста, письменно.
+fließend|свободно|Sie spricht fließend Englisch.|Она свободно говорит по-английски.
+buchstabieren, hat buchstabiert|говорить по буквам|Können Sie das buchstabieren?|Можете сказать по буквам?
+bedeuten, hat bedeutet|означать|Was bedeutet dieses Wort?|Что означает это слово?
+aussprechen, hat ausgesprochen|произносить|Wie spricht man das aus?|Как это произносится?
+korrigieren, hat korrigiert|исправлять|Korrigieren Sie mich bitte.|Исправляйте меня, пожалуйста.
+ankreuzen, hat angekreuzt|отмечать крестиком|Kreuzen Sie die Antwort an.|Отметьте ответ крестиком.
+unterstreichen, hat unterstrichen|подчёркивать|Unterstreichen Sie die Verben.|Подчеркните глаголы.
+markieren, hat markiert|выделять|Ich markiere neue Wörter.|Я выделяю новые слова.
+notieren, hat notiert|записывать|Notieren Sie bitte die Nummer.|Запишите номер, пожалуйста.
+ergänzen, hat ergänzt|дополнять|Ergänzen Sie den Satz.|Дополните предложение.
+ordnen, hat geordnet|приводить в порядок|Ordnen Sie die Bilder.|Расставьте картинки по порядку.
+zusammenfassen, hat zusammengefasst|подводить итог|Ich fasse kurz zusammen.|Я коротко подведу итог.
+unterrichten, hat unterrichtet|преподавать|Sie unterrichtet Deutsch.|Она преподаёт немецкий.
+bestehen, hat bestanden|сдать экзамен|Ich habe die Prüfung bestanden!|Я сдал экзамен!
+teilnehmen, hat teilgenommen|участвовать|Nehmen Sie am Kurs teil?|Вы участвуете в курсе?
+sich anmelden, hat sich angemeldet|записываться|Ich melde mich zur Prüfung an.|Я записываюсь на экзамен.
+unterscheiden, hat unterschieden|различать|Ich kann die Wörter nicht unterscheiden.|Не могу различить эти слова.
+@Дорога и путешествия|luggage
+der Abflug, die Abflüge|вылет|Der Abflug ist um neun.|Вылет в девять.
+die Ankunft, die Ankünfte|прибытие|Ankunft in München um zehn.|Прибытие в Мюнхен в десять.
+der Flughafen, die Flughäfen|аэропорт|Der Bus fährt zum Flughafen.|Автобус идёт в аэропорт.
+die Landung, die Landungen|посадка|Die Landung war ruhig.|Посадка была спокойной.
+der Passagier, die Passagiere|пассажир|Alle Passagiere steigen ein.|Все пассажиры садятся.
+der Anschluss, die Anschlüsse|пересадка|Ich habe den Anschluss verpasst.|Я опоздал на пересадку.
+das Gleis, die Gleise|путь|Der Zug fährt von Gleis drei.|Поезд идёт с третьего пути.
+der Hauptbahnhof, die Hauptbahnhöfe|главный вокзал|Steigen Sie am Hauptbahnhof aus.|Выходите на главном вокзале.
+der Fahrplan, die Fahrpläne|расписание|Der Fahrplan hängt dort.|Расписание висит там.
+die Durchsage, die Durchsagen|объявление (по громкой связи)|Die Durchsage habe ich nicht verstanden.|Я не понял объявление.
+der Schalter, die Schalter|касса, окошко|Fragen Sie am Schalter.|Спросите в кассе.
+die Rückfahrt, die Rückfahrten|обратная дорога|Die Rückfahrt ist am Sonntag.|Обратная дорога в воскресенье.
+der Speisewagen, die Speisewagen|вагон-ресторан|Wir essen im Speisewagen.|Мы едим в вагоне-ресторане.
+die Eisenbahn, die Eisenbahnen|железная дорога|Er arbeitet bei der Eisenbahn.|Он работает на железной дороге.
+das Schiff, die Schiffe|корабль|Das Schiff fährt nach Schweden.|Корабль идёт в Швецию.
+das Boot, die Boote|лодка|Wir mieten ein Boot.|Мы берём лодку напрокат.
+die Fähre, die Fähren|паром|Die Fähre fährt jede Stunde.|Паром ходит каждый час.
+der Hafen, die Häfen|порт|Im Hafen liegen viele Schiffe.|В порту много кораблей.
+die Autobahn, die Autobahnen|автомагистраль|Auf der Autobahn ist Stau.|На автобане пробка.
+die Ausfahrt, die Ausfahrten|выезд, съезд|Nehmen Sie die nächste Ausfahrt.|Сверните на следующем съезде.
+die Einfahrt, die Einfahrten|въезд|Bitte die Einfahrt frei halten.|Не загораживайте въезд.
+die Einbahnstraße, die Einbahnstraßen|улица с односторонним движением|Das ist eine Einbahnstraße.|Это улица с односторонним движением.
+die Umleitung, die Umleitungen|объезд|Wegen der Baustelle gibt es eine Umleitung.|Из-за стройки объезд.
+die Baustelle, die Baustellen|стройка|Vor dem Haus ist eine Baustelle.|Перед домом стройка.
+die Kurve, die Kurven|поворот|Fahr langsam in der Kurve.|На повороте езжай медленно.
+die Vorfahrt|преимущество проезда|Der Bus hat Vorfahrt.|У автобуса преимущество.
+das Verkehrszeichen, die Verkehrszeichen|дорожный знак|Was bedeutet dieses Verkehrszeichen?|Что означает этот дорожный знак?
+das Schild, die Schilder|табличка, знак|Auf dem Schild steht „Ausgang“.|На табличке написано «Выход».
+die Geschwindigkeit, die Geschwindigkeiten|скорость|Die Geschwindigkeit war zu hoch.|Скорость была слишком высокой.
+das Tempo|скорость, темп|Hier gilt Tempo dreißig.|Здесь ограничение тридцать.
+die Bremse, die Bremsen|тормоз|Die Bremse ist kaputt.|Тормоз сломан.
+der Motor, die Motoren|двигатель|Der Motor ist laut.|Двигатель шумный.
+das Motorrad, die Motorräder|мотоцикл|Er fährt gern Motorrad.|Он любит ездить на мотоцикле.
+der Motorroller, die Motorroller|мотороллер|Ich fahre mit dem Motorroller.|Я езжу на мотороллере.
+das Fahrzeug, die Fahrzeuge|транспортное средство|Das Fahrzeug steht im Weg.|Машина стоит на дороге.
+der Wagen, die Wagen|машина, вагон|Mein Wagen ist in der Werkstatt.|Моя машина в мастерской.
+der Lkw, die Lkws|грузовик|Der Lkw bringt die Möbel.|Грузовик везёт мебель.
+die Tankstelle, die Tankstellen|заправка|Die nächste Tankstelle ist weit.|До заправки далеко.
+der Fußgänger, die Fußgänger|пешеход|Achten Sie auf Fußgänger!|Следите за пешеходами!
+das Kennzeichen, die Kennzeichen|номер машины|Notieren Sie das Kennzeichen.|Запишите номер машины.
+der Strafzettel, die Strafzettel|штраф за парковку|Ich habe einen Strafzettel bekommen.|Я получил штраф.
+die Richtung, die Richtungen|направление|In welche Richtung fahren Sie?|В каком направлении вы едете?
+die Entfernung, die Entfernungen|расстояние|Die Entfernung ist klein.|Расстояние небольшое.
+der Tourist, die Touristen|турист|Im Sommer kommen viele Touristen.|Летом приезжает много туристов.
+der Tourismus|туризм|Die Stadt lebt vom Tourismus.|Город живёт туризмом.
+das Reisebüro, die Reisebüros|турагентство|Ich habe im Reisebüro gebucht.|Я забронировал в турагентстве.
+der Reiseführer, die Reiseführer|путеводитель, гид|Der Reiseführer hat viele Fotos.|В путеводителе много фотографий.
+der Stadtplan, die Stadtpläne|план города|Haben Sie einen Stadtplan?|У вас есть план города?
+die Rundfahrt, die Rundfahrten|обзорная поездка|Wir machen eine Rundfahrt.|Мы едем на обзорную экскурсию.
+der Rundgang, die Rundgänge|обход, прогулка|Der Rundgang dauert eine Stunde.|Экскурсия пешком длится час.
+die Führung, die Führungen|экскурсия|Die Führung beginnt um elf.|Экскурсия начинается в одиннадцать.
+die Sehenswürdigkeit, die Sehenswürdigkeiten|достопримечательность|Welche Sehenswürdigkeit gefällt Ihnen?|Какая достопримечательность вам нравится?
+die Unterkunft, die Unterkünfte|жильё|Wir suchen eine Unterkunft.|Мы ищем жильё.
+die Jugendherberge, die Jugendherbergen|молодёжный хостел|Die Jugendherberge ist billig.|Хостел дешёвый.
+das Doppelzimmer, die Doppelzimmer|двухместный номер|Ein Doppelzimmer, bitte.|Двухместный номер, пожалуйста.
+das Einzelzimmer, die Einzelzimmer|одноместный номер|Haben Sie ein Einzelzimmer frei?|Есть свободный одноместный номер?
+die Halbpension|полупансион|Wir haben Halbpension gebucht.|Мы заказали полупансион.
+die Rezeption, die Rezeptionen|стойка администратора|Fragen Sie an der Rezeption.|Спросите на стойке.
+der Empfang, die Empfänge|приём, ресепшен|Der Schlüssel liegt am Empfang.|Ключ на ресепшене.
+der Zoll, die Zölle|таможня|Am Zoll mussten wir warten.|На таможне пришлось ждать.
+das Souvenir, die Souvenirs|сувенир|Ich kaufe ein kleines Souvenir.|Покупаю небольшой сувенир.
+die Wanderung, die Wanderungen|поход|Die Wanderung war schön.|Поход был прекрасным.
+die Aussicht, die Aussichten|вид, перспектива|Die Aussicht ist wunderbar.|Вид чудесный.
+geradeaus|прямо|Gehen Sie immer geradeaus.|Идите всё время прямо.
+vorwärts|вперёд|Es geht langsam vorwärts.|Дело медленно идёт вперёд.
+rückwärts|назад, задним ходом|Er fährt rückwärts aus der Garage.|Он задом выезжает из гаража.
+abfliegen, ist abgeflogen|вылетать|Wir fliegen um acht ab.|Мы вылетаем в восемь.
+landen, ist gelandet|приземляться|Das Flugzeug landet pünktlich.|Самолёт садится вовремя.
+abbiegen, ist abgebogen|сворачивать|Biegen Sie links ab.|Сверните налево.
+bremsen, hat gebremst|тормозить|Er hat zu spät gebremst.|Он затормозил слишком поздно.
+hupen, hat gehupt|сигналить|Warum hupt er?|Почему он сигналит?
+überholen, hat überholt|обгонять|Hier darf man nicht überholen.|Здесь нельзя обгонять.
+überqueren, hat überquert|пересекать|Vorsicht beim Überqueren der Straße.|Осторожно, переходя улицу.
+überfahren, hat überfahren|переезжать|Er hat fast einen Hund überfahren.|Он чуть не переехал собаку.
+tanken, hat getankt|заправляться|Ich muss noch tanken.|Мне ещё надо заправиться.
+sich anschnallen, hat sich angeschnallt|пристёгиваться|Bitte schnallen Sie sich an.|Пристегнитесь, пожалуйста.
+losfahren, ist losgefahren|отправляться|Wir fahren um sechs los.|Мы выезжаем в шесть.
+sich verlaufen, hat sich verlaufen|заблудиться|Wir haben uns verlaufen.|Мы заблудились.
+besichtigen, hat besichtigt|осматривать|Wir besichtigen eine Kirche.|Мы осматриваем церковь.
+transportieren, hat transportiert|перевозить|Wie transportieren wir das Sofa?|Как мы перевезём диван?
+@Город и услуги|cityscape
+die Hauptstadt, die Hauptstädte|столица|Berlin ist die Hauptstadt.|Берлин – столица.
+das Rathaus, die Rathäuser|ратуша|Das Rathaus ist am Markt.|Ратуша у рынка.
+die Kirche, die Kirchen|церковь|Die Kirche ist sehr alt.|Церковь очень старая.
+die Burg, die Burgen|крепость|Auf dem Berg steht eine Burg.|На горе стоит крепость.
+der Turm, die Türme|башня|Vom Turm sieht man die Stadt.|С башни виден город.
+das Denkmal, die Denkmäler|памятник|Vor dem Haus steht ein Denkmal.|Перед домом стоит памятник.
+die Brücke, die Brücken|мост|Gehen Sie über die Brücke.|Идите через мост.
+das Gebäude, die Gebäude|здание|Das Gebäude ist neu.|Здание новое.
+der Bau, die Bauten|строительство|Der Bau dauert zwei Jahre.|Строительство длится два года.
+die Mauer, die Mauern|стена|Hinter der Mauer ist ein Garten.|За стеной сад.
+das Tor, die Tore|ворота, гол|Das Tor ist geschlossen.|Ворота закрыты.
+das Grundstück, die Grundstücke|участок|Das Grundstück ist teuer.|Участок дорогой.
+der Vorort, die Vororte|пригород|Wir wohnen in einem Vorort.|Мы живём в пригороде.
+die Gegend, die Gegenden|местность, район|Die Gegend ist ruhig.|Район тихий.
+das Gebiet, die Gebiete|область|In diesem Gebiet regnet es oft.|В этой местности часто идёт дождь.
+die Lage, die Lagen|расположение|Die Lage der Wohnung ist gut.|Квартира хорошо расположена.
+die Fußgängerzone, die Fußgängerzonen|пешеходная зона|In der Fußgängerzone gibt es Cafés.|В пешеходной зоне есть кафе.
+der Einwohner, die Einwohner|житель|Die Stadt hat wenige Einwohner.|В городе мало жителей.
+die Bevölkerung|население|Die Bevölkerung wird älter.|Население стареет.
+die Metropole, die Metropolen|мегаполис|Almaty ist eine Metropole.|Алматы – мегаполис.
+der Ausgang, die Ausgänge|выход|Der Ausgang ist rechts.|Выход справа.
+der Eintritt, die Eintritte|вход, плата за вход|Der Eintritt kostet fünf Euro.|Вход стоит пять евро.
+der Notausgang, die Notausgänge|аварийный выход|Der Notausgang ist links.|Аварийный выход слева.
+der Zugang, die Zugänge|доступ|Der Zugang ist nur für Mitarbeiter.|Доступ только для сотрудников.
+die Auskunft, die Auskünfte|справка|Ich brauche eine Auskunft.|Мне нужна справка.
+der Brief, die Briefe|письмо|Der Brief ist angekommen.|Письмо пришло.
+die Briefmarke, die Briefmarken|марка|Eine Briefmarke, bitte.|Одну марку, пожалуйста.
+die Postkarte, die Postkarten|открытка|Schreib mir eine Postkarte.|Напиши мне открытку.
+die Postleitzahl, die Postleitzahlen|почтовый индекс|Wie ist Ihre Postleitzahl?|Какой у вас индекс?
+der Absender, die Absender|отправитель|Der Absender fehlt.|Отправитель не указан.
+der Empfänger, die Empfänger|получатель|Der Empfänger ist umgezogen.|Получатель переехал.
+das Einschreiben, die Einschreiben|заказное письмо|Ich schicke es als Einschreiben.|Отправлю заказным письмом.
+das Fundbüro, die Fundbüros|бюро находок|Mein Schirm ist im Fundbüro.|Мой зонт в бюро находок.
+die Fundsachen|найденные вещи|Fundsachen liegen im Büro.|Найденные вещи в конторе.
+der Tierpark, die Tierparks|зоопарк|Der Tierpark öffnet um neun.|Зоопарк открывается в девять.
+das Hallenbad, die Hallenbäder|крытый бассейн|Im Winter gehe ich ins Hallenbad.|Зимой хожу в крытый бассейн.
+die Feuerwehr, die Feuerwehren|пожарная охрана|Die Feuerwehr war schnell da.|Пожарные приехали быстро.
+die Polizei|полиция|Rufen Sie die Polizei!|Вызовите полицию!
+der Polizist, die Polizisten|полицейский|Der Polizist hilft uns.|Полицейский нам помогает.
+der Notruf, die Notrufe|экстренный вызов|Der Notruf ist eins eins zwei.|Номер экстренного вызова 112.
+der Sozialarbeiter, die Sozialarbeiter|социальный работник|Der Sozialarbeiter hilft der Familie.|Соцработник помогает семье.
+die Beratung, die Beratungen|консультация|Die Beratung kostet nichts.|Консультация бесплатная.
+der Dienst, die Dienste|служба, дежурство|Der Arzt hat heute Dienst.|Врач сегодня дежурит.
+der Terminkalender, die Terminkalender|ежедневник|Mein Terminkalender ist voll.|Мой ежедневник заполнен.
+städtisch|городской|Das ist ein städtischer Kindergarten.|Это городской детский сад.
+zentral|в центре|Die Wohnung liegt zentral.|Квартира в центре.
+bedienen, hat bedient|обслуживать|Werden Sie schon bedient?|Вас уже обслуживают?
+@Документы и государство|identification-card
+der Ausweis, die Ausweise|удостоверение личности|Ihren Ausweis, bitte.|Ваше удостоверение, пожалуйста.
+der Pass, die Pässe|паспорт|Mein Pass ist noch gültig.|Мой паспорт ещё действителен.
+das Visum, die Visa|виза|Brauche ich ein Visum?|Мне нужна виза?
+der Aufenthalt, die Aufenthalte|пребывание|Wie lange dauert Ihr Aufenthalt?|Сколько вы пробудете?
+das Konsulat, die Konsulate|консульство|Ich habe einen Termin im Konsulat.|У меня приём в консульстве.
+die Botschaft, die Botschaften|посольство|Die Botschaft ist in Berlin.|Посольство в Берлине.
+die Behörde, die Behörden|ведомство|Die Behörde hat heute zu.|Ведомство сегодня закрыто.
+der Beamte, die Beamten|чиновник|Der Beamte war freundlich.|Чиновник был приветлив.
+das Formular, die Formulare|бланк|Füllen Sie das Formular aus.|Заполните бланк.
+der Antrag, die Anträge|заявление|Ich stelle einen Antrag.|Я подаю заявление.
+die Unterschrift, die Unterschriften|подпись|Hier fehlt Ihre Unterschrift.|Здесь нет вашей подписи.
+der Vertrag, die Verträge|договор|Lesen Sie den Vertrag genau.|Внимательно прочитайте договор.
+die Bestätigung, die Bestätigungen|подтверждение|Ich brauche eine Bestätigung.|Мне нужно подтверждение.
+die Frist, die Fristen|срок|Die Frist endet am Freitag.|Срок истекает в пятницу.
+die Personalien|личные данные|Geben Sie bitte Ihre Personalien an.|Укажите, пожалуйста, личные данные.
+das Geburtsjahr, die Geburtsjahre|год рождения|Ihr Geburtsjahr, bitte.|Ваш год рождения, пожалуйста.
+der Wohnsitz, die Wohnsitze|место жительства|Mein Wohnsitz ist in Bayreuth.|Моё место жительства в Байройте.
+der Stempel, die Stempel|печать|Da fehlt noch ein Stempel.|Здесь ещё нужна печать.
+die Verwaltung, die Verwaltungen|администрация|Fragen Sie in der Verwaltung.|Спросите в администрации.
+das Gesetz, die Gesetze|закон|Das Gesetz ist neu.|Закон новый.
+die Vorschrift, die Vorschriften|предписание|Das ist Vorschrift.|Так положено.
+das Recht, die Rechte|право|Sie haben ein Recht auf Urlaub.|У вас есть право на отпуск.
+die Pflicht, die Pflichten|обязанность|Das ist meine Pflicht.|Это моя обязанность.
+der Anspruch, die Ansprüche|право, притязание|Sie haben Anspruch auf Geld.|Вам положены деньги.
+der Bürger, die Bürger|гражданин|Alle Bürger dürfen wählen.|Все граждане могут голосовать.
+der Ausländer, die Ausländer|иностранец|Der Kurs ist für Ausländer.|Курс для иностранцев.
+der Migrant, die Migranten|мигрант|Viele Migranten lernen Deutsch.|Многие мигранты учат немецкий.
+die Migration|миграция|Das Thema heute ist Migration.|Сегодня тема – миграция.
+die Integration|интеграция|Die Sprache hilft bei der Integration.|Язык помогает интеграции.
+das Asyl|убежище|Die Familie bekam Asyl.|Семья получила убежище.
+die Flucht, die Fluchten|бегство|Auf der Flucht verlor er alles.|Во время бегства он потерял всё.
+die Minderheit, die Minderheiten|меньшинство|Wir sind in der Minderheit.|Мы в меньшинстве.
+die Mehrheit, die Mehrheiten|большинство|Die Mehrheit ist dafür.|Большинство за.
+die Gesellschaft, die Gesellschaften|общество|Die Gesellschaft verändert sich.|Общество меняется.
+die Gemeinschaft, die Gemeinschaften|общность, сообщество|Wir sind eine gute Gemeinschaft.|У нас хорошее сообщество.
+die Politik|политика|Mein Vater redet gern über Politik.|Отец любит говорить о политике.
+der Politiker, die Politiker|политик|Der Politiker spricht im Radio.|Политик выступает по радио.
+die Wahl, die Wahlen|выборы, выбор|Die Wahl ist im Herbst.|Выборы осенью.
+die Reform, die Reformen|реформа|Die Reform kommt nächstes Jahr.|Реформа будет в следующем году.
+der Krieg, die Kriege|война|Im Krieg war mein Opa ein Kind.|В войну дедушка был ребёнком.
+der Frieden|мир|Alle wünschen sich Frieden.|Все хотят мира.
+die Religion, die Religionen|религия|Religion ist Privatsache.|Религия – личное дело.
+der Gott, die Götter|бог|Gott sei Dank!|Слава богу!
+der Anwalt, die Anwälte|адвокат|Ich habe einen guten Anwalt.|У меня хороший адвокат.
+der Richter, die Richter|судья|Der Richter hört beide Seiten.|Судья слушает обе стороны.
+der Prozess, die Prozesse|процесс, суд|Der Prozess dauert lange.|Процесс длится долго.
+das Urteil, die Urteile|приговор, решение|Das Urteil ist gerecht.|Решение справедливое.
+die Strafe, die Strafen|наказание, штраф|Die Strafe war hoch.|Наказание было строгим.
+die Schuld|вина|Das ist meine Schuld.|Это моя вина.
+der Zeuge, die Zeugen|свидетель|Der Zeuge hat alles gesehen.|Свидетель всё видел.
+der Beweis, die Beweise|доказательство|Dafür gibt es keinen Beweis.|Этому нет доказательств.
+der Dieb, die Diebe|вор|Der Dieb kam in der Nacht.|Вор пришёл ночью.
+der Einbrecher, die Einbrecher|взломщик|Der Einbrecher ist weg.|Взломщик сбежал.
+der Einbruch, die Einbrüche|взлом|Nebenan gab es einen Einbruch.|По соседству был взлом.
+der Täter, die Täter|преступник|Die Polizei sucht den Täter.|Полиция ищет преступника.
+der Verbrecher, die Verbrecher|преступник|Der Verbrecher ist im Gefängnis.|Преступник в тюрьме.
+der Verdacht, die Verdächte|подозрение|Es gibt einen Verdacht.|Есть подозрение.
+das Gefängnis, die Gefängnisse|тюрьма|Er war zwei Jahre im Gefängnis.|Он два года был в тюрьме.
+das Opfer, die Opfer|жертва|Das Opfer liegt im Krankenhaus.|Пострадавший в больнице.
+gültig|действительный|Die Karte ist noch gültig.|Билет ещё действителен.
+fällig|подлежащий оплате|Die Rechnung ist heute fällig.|Счёт надо оплатить сегодня.
+illegal|незаконный|Das ist illegal.|Это незаконно.
+strafbar|наказуемый|Das ist strafbar.|Это наказуемо.
+schuldig|виновный|Er ist nicht schuldig.|Он не виновен.
+politisch|политический|Das ist eine politische Frage.|Это политический вопрос.
+gleichberechtigt|равноправный|Frauen und Männer sind gleichberechtigt.|Женщины и мужчины равноправны.
+ausfüllen, hat ausgefüllt|заполнять|Füllen Sie das bitte aus.|Заполните это, пожалуйста.
+unterschreiben, hat unterschrieben|подписывать|Unterschreiben Sie bitte hier.|Подпишите здесь, пожалуйста.
+beantragen, hat beantragt|подавать заявление|Ich beantrage einen neuen Pass.|Я подаю на новый паспорт.
+genehmigen, hat genehmigt|одобрять, разрешать|Der Urlaub ist genehmigt.|Отпуск одобрен.
+anerkennen, hat anerkannt|признавать|Mein Diplom wurde anerkannt.|Мой диплом признали.
+bestätigen, hat bestätigt|подтверждать|Bitte bestätigen Sie den Termin.|Подтвердите, пожалуйста, время приёма.
+verlängern, hat verlängert|продлевать|Ich muss meinen Pass verlängern.|Мне надо продлить паспорт.
+stehlen, hat gestohlen|красть|Jemand hat mein Rad gestohlen.|Кто-то украл мой велосипед.
+einbrechen, ist eingebrochen|вламываться|Bei uns wurde eingebrochen.|К нам вломились в квартиру.
+verhaften, hat verhaftet|арестовывать|Die Polizei hat ihn verhaftet.|Полиция его арестовала.
+fliehen, ist geflohen|бежать, спасаться|Sie musste aus dem Land fliehen.|Ей пришлось бежать из страны.
+integrieren, hat integriert|интегрировать|Er ist gut integriert.|Он хорошо интегрирован.
+@Техника и интернет|laptop
+der Apparat, die Apparate|аппарат|Der Apparat ist sehr alt.|Аппарат очень старый.
+die Maschine, die Maschinen|машина, станок|Die Maschine läuft Tag und Nacht.|Станок работает день и ночь.
+der Drucker, die Drucker|принтер|Der Drucker hat kein Papier.|В принтере нет бумаги.
+der Kopierer, die Kopierer|копир|Der Kopierer ist kaputt.|Копир сломан.
+der Monitor, die Monitore|монитор|Der Monitor ist zu klein.|Монитор слишком маленький.
+der Rechner, die Rechner|компьютер|Mein Rechner ist langsam.|Мой компьютер медленный.
+das Tablet, die Tablets|планшет|Das Tablet gehört meiner Tochter.|Планшет принадлежит моей дочери.
+die Festplatte, die Festplatten|жёсткий диск|Die Festplatte ist voll.|Диск заполнен.
+das Laufwerk, die Laufwerke|дисковод|Mein Laptop hat kein Laufwerk.|В моём ноутбуке нет дисковода.
+die Taste, die Tasten|клавиша|Drücken Sie die rote Taste.|Нажмите красную клавишу.
+die Datei, die Dateien|файл|Ich finde die Datei nicht.|Не нахожу файл.
+die Daten|данные|Meine Daten sind sicher.|Мои данные в безопасности.
+das Passwort, die Passwörter|пароль|Ich habe mein Passwort vergessen.|Я забыл пароль.
+die Webseite, die Webseiten|веб-страница|Die Webseite ist neu.|Сайт новый.
+die Homepage, die Homepages|сайт, главная страница|Das steht auf der Homepage.|Это есть на сайте.
+das Netz, die Netze|сеть|Hier habe ich kein Netz.|Здесь нет сети.
+das Netzwerk, die Netzwerke|сеть|Das Netzwerk im Büro ist schnell.|Сеть в офисе быстрая.
+das Forum, die Foren|форум|Im Forum helfen sich die Leute.|На форуме люди помогают друг другу.
+der Klick, die Klicks|щелчок|Ein Klick genügt.|Достаточно одного щелчка.
+das Mobiltelefon, die Mobiltelefone|мобильный телефон|Mobiltelefone bitte ausschalten.|Выключите мобильные телефоны.
+die Mailbox, die Mailboxen|голосовая почта|Sprich mir auf die Mailbox.|Оставь мне голосовое сообщение.
+der Anrufbeantworter, die Anrufbeantworter|автоответчик|Der Anrufbeantworter ist an.|Автоответчик включён.
+die Rufnummer, die Rufnummern|номер телефона|Unter welcher Rufnummer sind Sie da?|По какому номеру вас найти?
+die Vorwahl, die Vorwahlen|код города|Wie ist die Vorwahl von Bayreuth?|Какой код у Байройта?
+der Hörer, die Hörer|трубка, слушатель|Leg bitte den Hörer auf.|Положи трубку.
+der Lautsprecher, die Lautsprecher|динамик|Der Lautsprecher ist zu laut.|Динамик слишком громкий.
+die Kamera, die Kameras|камера|Die Kamera macht gute Fotos.|Камера делает хорошие снимки.
+der Fotoapparat, die Fotoapparate|фотоаппарат|Ich nehme den Fotoapparat mit.|Возьму фотоаппарат.
+die Bedienungsanleitung, die Bedienungsanleitungen|инструкция по эксплуатации|Lies zuerst die Bedienungsanleitung.|Сначала прочитай инструкцию.
+die Gebrauchsanweisung, die Gebrauchsanweisungen|инструкция по применению|Die Gebrauchsanweisung ist auf Deutsch.|Инструкция на немецком.
+die Anleitung, die Anleitungen|инструкция|Ohne Anleitung geht es nicht.|Без инструкции не получится.
+die Technologie, die Technologien|технология|Neue Technologien sind teuer.|Новые технологии дорогие.
+die Erfindung, die Erfindungen|изобретение|Das Handy ist eine tolle Erfindung.|Телефон – отличное изобретение.
+die Entwicklung, die Entwicklungen|развитие, разработка|Die Entwicklung geht schnell.|Развитие идёт быстро.
+die Störung, die Störungen|помеха, неполадка|Es gibt eine Störung im Netz.|В сети неполадки.
+das System, die Systeme|система|Das System funktioniert gut.|Система работает хорошо.
+digital|цифровой|Heute ist alles digital.|Сегодня всё цифровое.
+elektrisch|электрический|Das Auto fährt elektrisch.|Машина электрическая.
+automatisch|автоматический|Die Tür schließt automatisch.|Дверь закрывается сама.
+technisch|технический|Es gibt ein technisches Problem.|Есть техническая проблема.
+drucken, hat gedruckt|печатать|Kannst du das drucken?|Можешь это распечатать?
+ausdrucken, hat ausgedruckt|распечатывать|Ich drucke die Karten aus.|Я распечатаю билеты.
+drücken, hat gedrückt|нажимать|Drücken Sie hier.|Нажмите здесь.
+speichern, hat gespeichert|сохранять|Hast du den Text gespeichert?|Ты сохранил текст?
+löschen, hat gelöscht|удалять|Ich habe das Foto gelöscht.|Я удалил фотографию.
+herunterladen, hat heruntergeladen|скачивать|Laden Sie das Formular herunter.|Скачайте бланк.
+hochladen, hat hochgeladen|загружать|Ich lade die Fotos hoch.|Я загружаю фотографии.
+installieren, hat installiert|устанавливать (программу)|Ich installiere ein neues Programm.|Устанавливаю новую программу.
+anklicken, hat angeklickt|щёлкать мышкой|Klicken Sie das Bild an.|Щёлкните по картинке.
+klicken, hat geklickt|щёлкать|Klick auf „Weiter“.|Нажми «Далее».
+tippen, hat getippt|печатать на клавиатуре|Ich tippe langsam.|Я печатаю медленно.
+surfen, hat gesurft|сидеть в интернете|Abends surfe ich im Internet.|Вечером сижу в интернете.
+chatten, hat gechattet|переписываться в чате|Sie chattet mit Freunden.|Она переписывается с друзьями.
+anschließen, hat angeschlossen|подключать|Wer schließt den Drucker an?|Кто подключит принтер?
+schalten, hat geschaltet|переключать|Schalte bitte auf das andere Programm.|Переключи на другую программу.
+testen, hat getestet|проверять|Ich teste das neue Handy.|Я проверяю новый телефон.
+erfinden, hat erfunden|изобретать|Wer hat das Telefon erfunden?|Кто изобрёл телефон?
+senden, hat gesendet|отправлять|Senden Sie mir eine E-Mail.|Отправьте мне письмо.
+überprüfen, hat überprüft|проверять|Überprüfen Sie bitte Ihre Daten.|Проверьте, пожалуйста, данные.
+@Природа и погода|mountain
+der Himmel|небо|Der Himmel ist blau.|Небо голубое.
+die Wolke, die Wolken|облако|Heute gibt es viele Wolken.|Сегодня много облаков.
+der Wind, die Winde|ветер|Der Wind ist stark.|Ветер сильный.
+der Sturm, die Stürme|буря|In der Nacht gab es einen Sturm.|Ночью была буря.
+das Gewitter, die Gewitter|гроза|Am Abend kommt ein Gewitter.|Вечером будет гроза.
+der Blitz, die Blitze|молния|Hast du den Blitz gesehen?|Ты видел молнию?
+der Donner|гром|Der Hund hat Angst vor Donner.|Собака боится грома.
+der Nebel|туман|Im Nebel sieht man nichts.|В тумане ничего не видно.
+der Schnee|снег|Im Januar liegt viel Schnee.|В январе много снега.
+die Hitze|жара|Bei dieser Hitze bleibe ich drin.|В такую жару я сижу дома.
+die Kälte|холод|Die Kälte stört mich nicht.|Холод мне не мешает.
+die Wärme|тепло|Die Pflanze braucht Wärme.|Растению нужно тепло.
+die Temperatur, die Temperaturen|температура|Die Temperatur sinkt nachts.|Ночью температура падает.
+das Klima|климат|Das Klima ist hier mild.|Климат здесь мягкий.
+der Wetterbericht, die Wetterberichte|прогноз погоды|Hast du den Wetterbericht gehört?|Ты слышал прогноз погоды?
+die Wettervorhersage, die Wettervorhersagen|прогноз погоды|Die Wettervorhersage ist gut.|Прогноз погоды хороший.
+die Erde, die Erden|земля|Die Erde ist trocken.|Земля сухая.
+der Mond, die Monde|луна|Der Mond scheint hell.|Луна светит ярко.
+der Stern, die Sterne|звезда|Man sieht heute viele Sterne.|Сегодня видно много звёзд.
+der Schatten, die Schatten|тень|Wir sitzen im Schatten.|Мы сидим в тени.
+der Wald, die Wälder|лес|Wir gehen im Wald spazieren.|Мы гуляем в лесу.
+die Landschaft, die Landschaften|пейзаж|Die Landschaft ist wunderschön.|Пейзаж прекрасный.
+das Gebirge, die Gebirge|горы|Im Sommer fahren wir ins Gebirge.|Летом мы едем в горы.
+der Hügel, die Hügel|холм|Das Dorf liegt auf einem Hügel.|Деревня стоит на холме.
+das Tal, die Täler|долина|Im Tal fließt ein Fluss.|В долине течёт река.
+die Insel, die Inseln|остров|Wir machen Urlaub auf einer Insel.|Мы отдыхаем на острове.
+die Küste, die Küsten|побережье|An der Küste ist es windig.|На побережье ветрено.
+das Ufer, die Ufer|берег|Am Ufer stehen Bäume.|На берегу стоят деревья.
+die Ostsee|Балтийское море|Wir fahren an die Ostsee.|Мы едем на Балтийское море.
+die Nordsee|Северное море|Die Nordsee ist kalt.|Северное море холодное.
+der Ozean, die Ozeane|океан|Der Ozean ist tief.|Океан глубокий.
+der Sand|песок|Die Kinder spielen im Sand.|Дети играют в песке.
+der Stein, die Steine|камень|Auf dem Weg liegt ein Stein.|На дороге лежит камень.
+das Feld, die Felder|поле|Auf dem Feld wächst Mais.|На поле растёт кукуруза.
+das Gras, die Gräser|трава|Das Gras ist nass.|Трава мокрая.
+der Rasen|газон|Der Rasen ist frisch geschnitten.|Газон свежескошен.
+die Rose, die Rosen|роза|Er schenkt ihr rote Rosen.|Он дарит ей красные розы.
+der Bauernhof, die Bauernhöfe|ферма|Die Kinder besuchen einen Bauernhof.|Дети посещают ферму.
+das Pferd, die Pferde|лошадь|Das Pferd ist braun.|Лошадь коричневая.
+das Feuer, die Feuer|огонь|Im Wald ist ein Feuer.|В лесу пожар.
+die Katastrophe, die Katastrophen|катастрофа|Der Urlaub war eine Katastrophe.|Отпуск был катастрофой.
+die Abgase|выхлопные газы|Abgase sind schlecht für die Luft.|Выхлопные газы портят воздух.
+die Umweltverschmutzung|загрязнение среды|Umweltverschmutzung ist ein großes Problem.|Загрязнение природы – большая проблема.
+das Kraftwerk, die Kraftwerke|электростанция|Das Kraftwerk macht Strom.|Электростанция даёт ток.
+der Kunststoff, die Kunststoffe|пластмасса|Die Flasche ist aus Kunststoff.|Бутылка из пластмассы.
+das Metall, die Metalle|металл|Der Tisch ist aus Metall.|Стол из металла.
+bewölkt|облачно|Heute ist es bewölkt.|Сегодня облачно.
+kühl|прохладный|Am Abend wird es kühl.|Вечером становится прохладно.
+mild|мягкий (о погоде)|Der Winter ist mild.|Зима мягкая.
+neblig|туманный|Am Morgen ist es neblig.|Утром туманно.
+sonnig|солнечный|Der Balkon ist sonnig.|Балкон солнечный.
+windig|ветреный|Heute ist es sehr windig.|Сегодня очень ветрено.
+feucht|влажный|Die Wände sind feucht.|Стены влажные.
+trocken|сухой|Die Wäsche ist trocken.|Бельё сухое.
+wild|дикий|Hier leben wilde Tiere.|Здесь живут дикие животные.
+blühen, hat geblüht|цвести|Im Frühling blühen die Bäume.|Весной цветут деревья.
+fließen, ist geflossen|течь|Der Fluss fließt langsam.|Река течёт медленно.
+brennen, hat gebrannt|гореть|Das Haus brennt!|Дом горит!
+donnern, hat gedonnert|греметь (о громе)|Es donnert schon.|Уже гремит.
+blitzen, hat geblitzt|сверкать (о молнии)|Es blitzt und donnert.|Гроза: молнии и гром.
+hageln, hat gehagelt|идти (о граде)|Gestern hat es gehagelt.|Вчера шёл град.
+beißen, hat gebissen|кусать|Der Hund beißt nicht.|Собака не кусается.
+fressen, hat gefressen|есть (о животных)|Die Katze frisst Fisch.|Кошка ест рыбу.
+stechen, hat gestochen|жалить|Eine Biene hat mich gestochen.|Меня ужалила пчела.
+stinken, hat gestunken|вонять|Hier stinkt es.|Здесь воняет.
+verschmutzen, hat verschmutzt|загрязнять|Autos verschmutzen die Luft.|Машины загрязняют воздух.
+entsorgen, hat entsorgt|утилизировать|Wo entsorge ich alte Batterien?|Куда сдать старые батарейки?
+@Досуг и культура|musical-notes
+das Hobby, die Hobbys|хобби|Mein Hobby ist Kochen.|Моё хобби – готовить.
+die Veranstaltung, die Veranstaltungen|мероприятие|Die Veranstaltung ist kostenlos.|Мероприятие бесплатное.
+die Ausstellung, die Ausstellungen|выставка|Die Ausstellung war interessant.|Выставка была интересной.
+das Festival, die Festivals|фестиваль|Im Juli gibt es ein Festival.|В июле будет фестиваль.
+das Konzert, die Konzerte|концерт|Das Konzert beginnt um acht.|Концерт начинается в восемь.
+das Orchester, die Orchester|оркестр|Das Orchester spielt Mozart.|Оркестр играет Моцарта.
+die Oper, die Opern|опера|In Bayreuth geht man in die Oper.|В Байройте ходят в оперу.
+das Theater, die Theater|театр|Wir gehen heute ins Theater.|Сегодня идём в театр.
+das Ballett, die Ballette|балет|Meine Tochter tanzt Ballett.|Дочка занимается балетом.
+die Bühne, die Bühnen|сцена|Sie steht gern auf der Bühne.|Она любит выступать на сцене.
+der Schauspieler, die Schauspieler|актёр|Der Schauspieler ist bekannt.|Актёр известный.
+der Sänger, die Sänger|певец|Der Sänger hat eine tolle Stimme.|У певца прекрасный голос.
+der Künstler, die Künstler|художник, артист|Der Künstler kommt aus Wien.|Художник из Вены.
+die Kunst, die Künste|искусство|Ich interessiere mich für Kunst.|Я интересуюсь искусством.
+der Maler, die Maler|художник, маляр|Der Maler streicht die Wand.|Маляр красит стену.
+die Galerie, die Galerien|галерея|Die Galerie zeigt neue Bilder.|Галерея показывает новые картины.
+die Zeichnung, die Zeichnungen|рисунок|Das ist eine Zeichnung von mir.|Это мой рисунок.
+das Publikum|публика|Das Publikum war begeistert.|Публика была в восторге.
+der Zuschauer, die Zuschauer|зритель|Die Zuschauer lachen.|Зрители смеются.
+der Auftritt, die Auftritte|выступление|Ihr Auftritt war super.|Её выступление было отличным.
+die Vorstellung, die Vorstellungen|представление, спектакль|Die Vorstellung ist ausverkauft.|На спектакль нет билетов.
+die Eröffnung, die Eröffnungen|открытие|Zur Eröffnung kamen viele Gäste.|На открытие пришло много гостей.
+die Party, die Partys|вечеринка|Am Samstag ist eine Party.|В субботу вечеринка.
+der Tanz, die Tänze|танец|Dieser Tanz ist einfach.|Этот танец простой.
+das Klavier, die Klaviere|пианино|Sie spielt gut Klavier.|Она хорошо играет на пианино.
+die Flöte, die Flöten|флейта|Mein Sohn lernt Flöte.|Сын учится играть на флейте.
+die Band, die Bands|группа|Die Band spielt heute Abend.|Группа играет сегодня вечером.
+der Roman, die Romane|роман|Ich lese einen langen Roman.|Я читаю длинный роман.
+das Gedicht, die Gedichte|стихотворение|Das Gedicht ist kurz.|Стихотворение короткое.
+die Literatur|литература|Sie mag russische Literatur.|Она любит русскую литературу.
+der Schriftsteller, die Schriftsteller|писатель|Der Schriftsteller ist berühmt.|Писатель знаменит.
+der Autor, die Autoren|автор|Wer ist der Autor?|Кто автор?
+der Leser, die Leser|читатель|Die Zeitung hat viele Leser.|У газеты много читателей.
+die Zeitschrift, die Zeitschriften|журнал|Ich kaufe eine Zeitschrift.|Я покупаю журнал.
+das Magazin, die Magazine|журнал|Das Magazin ist bunt.|Журнал яркий.
+die Presse|пресса|Das stand in der Presse.|Об этом писали в прессе.
+der Reporter, die Reporter|репортёр|Der Reporter stellt Fragen.|Репортёр задаёт вопросы.
+die Reportage, die Reportagen|репортаж|Ich habe eine Reportage gesehen.|Я смотрел репортаж.
+das Interview, die Interviews|интервью|Das Interview war kurz.|Интервью было коротким.
+der Sender, die Sender|канал, станция|Welchen Sender hörst du?|Какую станцию ты слушаешь?
+die Serie, die Serien|сериал|Diese Serie ist lustig.|Этот сериал смешной.
+die Szene, die Szenen|сцена, эпизод|Die Szene ist traurig.|Сцена грустная.
+das Rätsel, die Rätsel|загадка, кроссворд|Meine Oma löst gern Rätsel.|Бабушка любит кроссворды.
+das Quiz|квиз, игра с вопросами|Wir machen ein Quiz.|Мы играем в квиз.
+die Puppe, die Puppen|кукла|Das Mädchen spielt mit der Puppe.|Девочка играет с куклой.
+der Fotograf, die Fotografen|фотограф|Der Fotograf macht Hochzeitsfotos.|Фотограф снимает свадьбу.
+das Plakat, die Plakate|плакат|Das Plakat hängt an der Tür.|Плакат висит на двери.
+das Stadion, die Stadien|стадион|Das Stadion ist voll.|Стадион полный.
+der Sportplatz, die Sportplätze|спортплощадка|Der Sportplatz ist neben der Schule.|Спортплощадка рядом со школой.
+das Tennis|теннис|Spielst du Tennis?|Ты играешь в теннис?
+der Basketball|баскетбол|Er spielt Basketball im Verein.|Он играет в баскетбол в клубе.
+der Spieler, die Spieler|игрок|Der Spieler ist verletzt.|Игрок травмирован.
+der Gegner, die Gegner|соперник|Der Gegner war stark.|Соперник был сильным.
+der Kampf, die Kämpfe|борьба, бой|Der Kampf dauerte lange.|Бой длился долго.
+der Sieg, die Siege|победа|Das war ein wichtiger Sieg.|Это была важная победа.
+der Sieger, die Sieger|победитель|Der Sieger bekommt ein Fahrrad.|Победитель получает велосипед.
+der Gewinn, die Gewinne|выигрыш, прибыль|Der Gewinn war klein.|Выигрыш был маленьким.
+der Verlierer, die Verlierer|проигравший|Der Verlierer war traurig.|Проигравший был расстроен.
+der Rekord, die Rekorde|рекорд|Das ist ein neuer Rekord.|Это новый рекорд.
+der Wettbewerb, die Wettbewerbe|конкурс|Sie hat den Wettbewerb gewonnen.|Она выиграла конкурс.
+der Fan, die Fans|болельщик, фанат|Ich bin ein Fan von Bayern.|Я болею за «Баварию».
+der Held, die Helden|герой|Der Held rettet die Stadt.|Герой спасает город.
+der König, die Könige|король|Der König wohnt im Schloss.|Король живёт в замке.
+der Glückwunsch, die Glückwünsche|поздравление|Herzlichen Glückwunsch!|Поздравляю!
+der Abschied, die Abschiede|прощание|Der Abschied war traurig.|Прощание было грустным.
+die Unterhaltung|беседа, развлечение|Das war eine nette Unterhaltung.|Это была приятная беседа.
+gewinnen, hat gewonnen|выигрывать|Unsere Mannschaft hat gewonnen.|Наша команда выиграла.
+kämpfen, hat gekämpft|бороться|Er kämpft um seinen Platz.|Он борется за своё место.
+zeichnen, hat gezeichnet|рисовать|Mein Sohn zeichnet gern Autos.|Сын любит рисовать машины.
+reiten, ist geritten|ездить верхом|Sie kann gut reiten.|Она хорошо ездит верхом.
+joggen, ist gejoggt|бегать трусцой|Ich jogge im Park.|Я бегаю в парке.
+tauchen, ist getaucht|нырять|Im Urlaub wollen wir tauchen.|В отпуске хотим понырять.
+springen, ist gesprungen|прыгать|Er springt ins Wasser.|Он прыгает в воду.
+rennen, ist gerannt|бежать|Die Kinder rennen zum Bus.|Дети бегут к автобусу.
+gratulieren, hat gratuliert|поздравлять|Ich gratuliere dir!|Поздравляю тебя!
+stattfinden, hat stattgefunden|состояться|Das Fest findet im Park statt.|Праздник состоится в парке.
+unternehmen, hat unternommen|предпринимать|Was wollen wir heute unternehmen?|Чем займёмся сегодня?
+sich amüsieren, hat sich amüsiert|веселиться|Wir haben uns gut amüsiert.|Мы хорошо повеселились.
+faulenzen, hat gefaulenzt|бездельничать|Am Sonntag will ich nur faulenzen.|В воскресенье хочу бездельничать.
+wetten, hat gewettet|спорить на что-то|Wetten, dass er kommt?|Спорим, он придёт?
+international|международный|Das Festival ist international.|Фестиваль международный.
+kulturell|культурный|Die Stadt bietet kulturell viel.|В городе богатая культурная жизнь.
+historisch|исторический|Das ist ein historisches Haus.|Это исторический дом.
+populär|популярный|Diese Musik ist populär.|Эта музыка популярна.
+@Общение и мнение|speech-balloon
+der Dialog, die Dialoge|диалог|Wir üben den Dialog.|Мы тренируем диалог.
+die Aussage, die Aussagen|высказывание|Die Aussage stimmt nicht.|Высказывание неверно.
+die Begründung, die Begründungen|обоснование|Ihre Begründung ist gut.|Ваше обоснование хорошее.
+der Standpunkt, die Standpunkte|точка зрения|Ich verstehe deinen Standpunkt.|Я понимаю твою точку зрения.
+die Überzeugung, die Überzeugungen|убеждение|Das ist meine Überzeugung.|Это моё убеждение.
+der Eindruck, die Eindrücke|впечатление|Der erste Eindruck ist wichtig.|Первое впечатление важно.
+die Kritik|критика|Kritik ist manchmal schwer.|Критику бывает трудно принять.
+der Konflikt, die Konflikte|конфликт|Wir müssen den Konflikt lösen.|Нам надо решить конфликт.
+der Vorwurf, die Vorwürfe|упрёк|Mach mir keine Vorwürfe.|Не упрекай меня.
+die Lüge, die Lügen|ложь|Das ist eine Lüge!|Это ложь!
+der Ratschlag, die Ratschläge|совет|Danke für den Ratschlag.|Спасибо за совет.
+der Tipp, die Tipps|совет, подсказка|Ich habe einen Tipp für dich.|У меня для тебя есть совет.
+die Empfehlung, die Empfehlungen|рекомендация|Das war eine gute Empfehlung.|Это была хорошая рекомендация.
+die Zustimmung|согласие|Ich brauche Ihre Zustimmung.|Мне нужно ваше согласие.
+der Hinweis, die Hinweise|указание, подсказка|Danke für den Hinweis.|Спасибо за подсказку.
+die Meldung, die Meldungen|сообщение|Die Meldung kam im Radio.|Сообщение передали по радио.
+die Ansage, die Ansagen|объявление (голосом)|Hören Sie die Ansage.|Послушайте объявление.
+die Anrede, die Anreden|обращение|Welche Anrede ist richtig?|Какое обращение правильное?
+die Ahnung|представление, понятие|Ich habe keine Ahnung.|Понятия не имею.
+der Gedanke, die Gedanken|мысль|Das ist ein guter Gedanke.|Это хорошая мысль.
+der Einfall, die Einfälle|идея|Das war ein guter Einfall.|Это была хорошая идея.
+das Gegenteil|противоположность|Im Gegenteil!|Напротив!
+die Alternative, die Alternativen|альтернатива|Gibt es eine Alternative?|Есть другой вариант?
+die Diskussion, die Diskussionen|дискуссия|Die Diskussion war lang.|Дискуссия была долгой.
+die Kommunikation|общение|Gute Kommunikation hilft im Team.|Хорошее общение помогает команде.
+die Umfrage, die Umfragen|опрос|Wir machen eine kleine Umfrage.|Мы проводим небольшой опрос.
+die Gelegenheit, die Gelegenheiten|случай, возможность|Das ist eine gute Gelegenheit.|Это хорошая возможность.
+Achtung|внимание|Achtung, der Zug fährt ab!|Внимание, поезд отправляется!
+die Vorsicht|осторожность|Vorsicht, die Suppe ist heiß!|Осторожно, суп горячий!
+Verzeihung|прошу прощения|Verzeihung, ist hier frei?|Извините, здесь свободно?
+willkommen|добро пожаловать|Herzlich willkommen!|Добро пожаловать!
+herzlich|сердечный|Herzliche Grüße aus Bayreuth.|Сердечный привет из Байройта.
+geehrt|уважаемый|Sehr geehrte Frau Müller, …|Уважаемая госпожа Мюллер, …
+Prost|будем здоровы|Prost, auf deine Gesundheit!|За твоё здоровье!
+tschüs|пока|Tschüs, bis morgen!|Пока, до завтра!
+selbstverständlich|само собой разумеется|Selbstverständlich helfe ich dir.|Конечно, я тебе помогу.
+einverstanden|согласен|Damit bin ich einverstanden.|С этим я согласен.
+überzeugen, hat überzeugt|убеждать|Du hast mich überzeugt.|Ты меня убедил.
+überreden, hat überredet|уговаривать|Er hat mich zum Film überredet.|Он уговорил меня на фильм.
+diskutieren, hat diskutiert|обсуждать|Wir diskutieren über das Thema.|Мы обсуждаем тему.
+behaupten, hat behauptet|утверждать|Er behauptet, dass er krank ist.|Он утверждает, что болен.
+begründen, hat begründet|обосновывать|Begründen Sie Ihre Meinung.|Обоснуйте своё мнение.
+widersprechen, hat widersprochen|возражать|Da muss ich dir widersprechen.|Тут я должен тебе возразить.
+zustimmen, hat zugestimmt|соглашаться|Ich stimme Ihnen zu.|Я с вами согласен.
+zweifeln, hat gezweifelt|сомневаться|Ich zweifle nicht an dir.|Я в тебе не сомневаюсь.
+kritisieren, hat kritisiert|критиковать|Er kritisiert immer alles.|Он всё всегда критикует.
+loben, hat gelobt|хвалить|Die Lehrerin lobt mich oft.|Учительница часто меня хвалит.
+schimpfen, hat geschimpft|ругаться|Der Nachbar schimpft über den Lärm.|Сосед ругается из-за шума.
+beleidigen, hat beleidigt|обижать, оскорблять|Ich wollte dich nicht beleidigen.|Я не хотел тебя обидеть.
+lügen, hat gelogen|врать|Er lügt nie.|Он никогда не врёт.
+sich irren, hat sich geirrt|ошибаться|Ich habe mich geirrt.|Я ошибся.
+sich entschuldigen, hat sich entschuldigt|извиняться|Ich möchte mich entschuldigen.|Я хочу извиниться.
+verzeihen, hat verziehen|прощать|Kannst du mir verzeihen?|Можешь меня простить?
+versprechen, hat versprochen|обещать|Ich verspreche es dir.|Обещаю тебе.
+verraten, hat verraten|выдавать|Verrat bitte nichts!|Не выдавай, пожалуйста!
+warnen, hat gewarnt|предупреждать|Ich habe dich gewarnt!|Я тебя предупреждал!
+mitteilen, hat mitgeteilt|сообщать|Teilen Sie uns Ihre Adresse mit.|Сообщите нам ваш адрес.
+melden, hat gemeldet|сообщать, отзываться|Ich melde mich morgen.|Я дам о себе знать завтра.
+sich erkundigen, hat sich erkundigt|справляться, узнавать|Ich erkundige mich nach dem Preis.|Я узнаю цену.
+sich informieren, hat sich informiert|получать информацию|Informieren Sie sich im Internet.|Узнайте в интернете.
+sich unterhalten, hat sich unterhalten|беседовать|Wir unterhalten uns über Filme.|Мы беседуем о фильмах.
+siezen, hat gesiezt|обращаться на «вы»|Wir siezen uns im Büro.|В офисе мы на «вы».
+ansprechen, hat angesprochen|заговорить с кем-то|Sprich ihn einfach an.|Просто заговори с ним.
+auffordern, hat aufgefordert|призывать, просить|Er forderte mich zum Tanz auf.|Он пригласил меня на танец.
+verlangen, hat verlangt|требовать|Das ist zu viel verlangt.|Это слишком большое требование.
+fordern, hat gefordert|требовать|Die Arbeiter fordern mehr Lohn.|Рабочие требуют больше денег.
+ablehnen, hat abgelehnt|отклонять|Leider muss ich ablehnen.|К сожалению, должен отказаться.
+akzeptieren, hat akzeptiert|принимать, соглашаться|Ich akzeptiere deine Meinung.|Я принимаю твоё мнение.
+protestieren, hat protestiert|протестовать|Viele Leute protestieren.|Многие протестуют.
+abstimmen, hat abgestimmt|голосовать|Wir stimmen jetzt ab.|Сейчас проголосуем.
+schweigen, hat geschwiegen|молчать|Alle schweigen.|Все молчат.
+@Действия|running-shoe
+angeben, hat angegeben|указывать (данные)|Geben Sie bitte Ihre Adresse an.|Укажите, пожалуйста, адрес.
+ankündigen, hat angekündigt|объявлять|Der Chef hat eine Pause angekündigt.|Начальник объявил перерыв.
+abmachen, hat abgemacht|договариваться|Wir haben das so abgemacht.|Мы так договорились.
+abschließen, hat abgeschlossen|запирать, завершать|Hast du die Tür abgeschlossen?|Ты запер дверь?
+anwenden, hat angewandt|применять|Wie wendet man das an?|Как это применять?
+anzeigen, hat angezeigt|показывать; заявлять|Die Uhr zeigt die Zeit an.|Часы показывают время.
+auffallen, ist aufgefallen|бросаться в глаза|Der Fehler ist mir nicht aufgefallen.|Я не заметил ошибки.
+aufgeben, hat aufgegeben|сдаваться|Gib nicht auf!|Не сдавайся!
+aufhalten, hat aufgehalten|задерживать|Ich will dich nicht aufhalten.|Не хочу тебя задерживать.
+aufheben, hat aufgehoben|поднимать, сохранять|Heb bitte das Papier auf.|Подними, пожалуйста, бумагу.
+auftreten, ist aufgetreten|выступать|Die Band tritt morgen auf.|Группа выступает завтра.
+sich beeilen, hat sich beeilt|спешить|Beeil dich, der Bus kommt!|Поторопись, автобус идёт!
+beginnen, hat begonnen|начинать|Wir beginnen pünktlich.|Мы начинаем вовремя.
+sich bemühen, hat sich bemüht|стараться|Ich bemühe mich sehr.|Я очень стараюсь.
+benötigen, hat benötigt|нуждаться|Benötigen Sie Hilfe?|Вам нужна помощь?
+beobachten, hat beobachtet|наблюдать|Er beobachtet die Vögel.|Он наблюдает за птицами.
+berechnen, hat berechnet|рассчитывать|Berechnen Sie den Preis.|Рассчитайте цену.
+beschließen, hat beschlossen|решать, принимать решение|Wir haben beschlossen umzuziehen.|Мы решили переехать.
+sich beschäftigen, hat sich beschäftigt|заниматься|Ich beschäftige mich mit Technik.|Я занимаюсь техникой.
+besitzen, hat besessen|владеть|Er besitzt zwei Häuser.|У него два дома.
+sich beteiligen, hat sich beteiligt|участвовать|Alle beteiligen sich am Geschenk.|Все участвуют в подарке.
+betrügen, hat betrogen|обманывать|Man hat mich betrogen.|Меня обманули.
+beweisen, hat bewiesen|доказывать|Kannst du das beweisen?|Ты можешь это доказать?
+bieten, hat geboten|предлагать|Die Stadt bietet viel.|Город предлагает многое.
+brechen, hat gebrochen|ломать|Er hat sein Wort gebrochen.|Он нарушил слово.
+darstellen, hat dargestellt|изображать|Was stellt das Bild dar?|Что изображено на картинке?
+dienen, hat gedient|служить|Der Raum dient als Büro.|Комната служит офисом.
+drehen, hat gedreht|поворачивать|Drehen Sie den Schlüssel nach rechts.|Поверните ключ направо.
+einführen, hat eingeführt|вводить|Die Schule führt eine Uniform ein.|Школа вводит форму.
+einnehmen, hat eingenommen|принимать (лекарство)|Nehmen Sie die Tablette abends ein.|Принимайте таблетку вечером.
+einsetzen, hat eingesetzt|вставлять, применять|Setzen Sie das Wort ein.|Вставьте слово.
+eintragen, hat eingetragen|вносить, записывать|Tragen Sie hier Ihren Namen ein.|Впишите сюда своё имя.
+eintreten, ist eingetreten|входить|Bitte treten Sie ein!|Входите, пожалуйста!
+sich entschließen, hat sich entschlossen|решиться|Ich habe mich dazu entschlossen.|Я на это решился.
+erfüllen, hat erfüllt|выполнять|Mein Wunsch hat sich erfüllt.|Моё желание исполнилось.
+erhalten, hat erhalten|получать|Sie erhalten bald eine Antwort.|Скоро вы получите ответ.
+erhöhen, hat erhöht|повышать|Der Vermieter erhöht die Miete.|Хозяин повышает плату.
+erleichtern, hat erleichtert|облегчать|Das erleichtert mir die Arbeit.|Это облегчает мне работу.
+eröffnen, hat eröffnet|открывать|Sie eröffnet ein Café.|Она открывает кафе.
+erstellen, hat erstellt|составлять|Ich erstelle eine Liste.|Я составляю список.
+erwarten, hat erwartet|ожидать|Wir erwarten Gäste.|Мы ждём гостей.
+fassen, hat gefasst|хватать, понимать|Ich kann es nicht fassen!|Не могу поверить!
+festhalten, hat festgehalten|держать крепко|Halt dich gut fest!|Держись крепче!
+festlegen, hat festgelegt|назначать, устанавливать|Wir legen den Termin fest.|Мы назначаем дату.
+feststellen, hat festgestellt|устанавливать, замечать|Ich habe einen Fehler festgestellt.|Я обнаружил ошибку.
+folgen, ist gefolgt|следовать|Folgen Sie mir bitte.|Следуйте за мной, пожалуйста.
+fortsetzen, hat fortgesetzt|продолжать|Wir setzen den Kurs im Mai fort.|Мы продолжим курс в мае.
+fördern, hat gefördert|поддерживать, развивать|Die Schule fördert die Kinder.|Школа развивает детей.
+führen, hat geführt|вести|Der Weg führt zum See.|Дорога ведёт к озеру.
+garantieren, hat garantiert|гарантировать|Das kann ich nicht garantieren.|Этого не могу гарантировать.
+gelingen, ist gelungen|удаваться|Der Kuchen ist mir gelungen.|Пирог мне удался.
+geschehen, ist geschehen|случаться, происходить|Was ist geschehen?|Что случилось?
+sich gewöhnen, hat sich gewöhnt|привыкать|Ich gewöhne mich an das Wetter.|Я привыкаю к погоде.
+greifen, hat gegriffen|хватать|Das Kind greift nach dem Ball.|Ребёнок тянется к мячу.
+gucken, hat geguckt|смотреть|Guck mal, ein Vogel!|Смотри, птица!
+handeln, hat gehandelt|действовать; торговать|Wir müssen schnell handeln.|Надо действовать быстро.
+herausfinden, hat herausgefunden|выяснять|Ich finde es heraus.|Я это выясню.
+hinterlassen, hat hinterlassen|оставлять|Möchten Sie eine Nachricht hinterlassen?|Хотите оставить сообщение?
+hinweisen, hat hingewiesen|обращать внимание, указывать|Ich möchte auf etwas hinweisen.|Хочу обратить внимание кое на что.
+klagen, hat geklagt|жаловаться|Er klagt über Schmerzen.|Он жалуется на боли.
+kriegen, hat gekriegt|получать|Kriege ich noch einen Kaffee?|Можно мне ещё кофе?
+leisten, hat geleistet|позволить себе; совершать|Das kann ich mir nicht leisten.|Я не могу себе этого позволить.
+lösen, hat gelöst|решать|Wie lösen wir das Problem?|Как мы решим проблему?
+messen, hat gemessen|измерять|Ich messe das Fenster.|Я измеряю окно.
+sich nähern, hat sich genähert|приближаться|Der Zug nähert sich.|Поезд приближается.
+nutzen, hat genutzt|использовать|Nutze deine Chance!|Используй свой шанс!
+präsentieren, hat präsentiert|представлять|Ich präsentiere mein Thema.|Я представляю свою тему.
+reduzieren, hat reduziert|снижать|Der Preis ist reduziert.|Цена снижена.
+retten, hat gerettet|спасать|Der Arzt hat sie gerettet.|Врач её спас.
+schätzen, hat geschätzt|ценить; оценивать|Ich schätze deine Hilfe.|Я ценю твою помощь.
+schießen, hat geschossen|стрелять, бить по мячу|Er schießt ein Tor.|Он забивает гол.
+schütteln, hat geschüttelt|трясти|Schütteln Sie die Flasche.|Встряхните бутылку.
+sinken, ist gesunken|снижаться|Die Preise sinken.|Цены падают.
+stecken, hat gesteckt|вставлять, находиться|Der Schlüssel steckt noch.|Ключ ещё в замке.
+stoppen, hat gestoppt|останавливать|Bitte stoppen Sie hier.|Остановите здесь, пожалуйста.
+treiben, hat getrieben|заниматься, гнать|Treibst du Sport?|Ты занимаешься спортом?
+treten, hat getreten|ступать|Er ist mir auf den Fuß getreten.|Он наступил мне на ногу.
+übertreiben, hat übertrieben|преувеличивать|Du übertreibst!|Ты преувеличиваешь!
+sich umdrehen, hat sich umgedreht|обернуться|Dreh dich bitte um.|Повернись, пожалуйста.
+umgehen, ist umgegangen|обращаться|Er kann gut mit Kindern umgehen.|Он умеет ладить с детьми.
+unterstützen, hat unterstützt|поддерживать|Meine Familie unterstützt mich.|Семья меня поддерживает.
+verbrauchen, hat verbraucht|расходовать|Das Auto verbraucht viel Benzin.|Машина расходует много бензина.
+vergrößern, hat vergrößert|увеличивать|Können Sie das Foto vergrößern?|Можете увеличить фото?
+sich verhalten, hat sich verhalten|вести себя|Er verhält sich seltsam.|Он странно себя ведёт.
+verhindern, hat verhindert|предотвращать|Das müssen wir verhindern.|Мы должны это предотвратить.
+verlassen, hat verlassen|покидать|Sie hat das Haus verlassen.|Она вышла из дома.
+vermeiden, hat vermieden|избегать|Ich vermeide Stress.|Я избегаю стресса.
+verpacken, hat verpackt|упаковывать|Kannst du das Geschenk verpacken?|Можешь упаковать подарок?
+versäumen, hat versäumt|пропустить|Ich habe den Termin versäumt.|Я пропустил приём.
+versichern, hat versichert|страховать, уверять|Das Auto ist versichert.|Машина застрахована.
+verschwinden, ist verschwunden|исчезать|Mein Schlüssel ist verschwunden.|Мой ключ исчез.
+vertreten, hat vertreten|замещать|Ich vertrete heute meine Kollegin.|Сегодня я замещаю коллегу.
+verursachen, hat verursacht|вызывать|Rauchen verursacht Krankheiten.|Курение вызывает болезни.
+verwechseln, hat verwechselt|путать|Ich verwechsle die beiden immer.|Я всегда путаю этих двоих.
+verwenden, hat verwendet|использовать|Verwenden Sie frische Milch.|Используйте свежее молоко.
+veröffentlichen, hat veröffentlicht|публиковать|Die Zeitung hat den Brief veröffentlicht.|Газета опубликовала письмо.
+wechseln, hat gewechselt|менять|Ich möchte Geld wechseln.|Хочу разменять деньги.
+sich weigern, hat sich geweigert|отказываться|Er weigert sich zu helfen.|Он отказывается помогать.
+wenden, hat gewendet|разворачиваться|Bitte wenden Sie hier.|Развернитесь здесь.
+werfen, hat geworfen|бросать|Wirf mir den Ball!|Брось мне мяч!
+winken, hat gewinkt|махать рукой|Sie winkt aus dem Zug.|Она машет из поезда.
+wirken, hat gewirkt|действовать, производить впечатление|Die Tablette wirkt schnell.|Таблетка действует быстро.
+zerstören, hat zerstört|разрушать|Der Sturm hat das Dach zerstört.|Буря разрушила крышу.
+zugehen, ist zugegangen|закрываться|Die Tür geht nicht zu.|Дверь не закрывается.
+zurechtkommen, ist zurechtgekommen|справляться|Kommst du allein zurecht?|Ты справишься один?
+sich zwingen, hat sich gezwungen|заставлять себя|Ich muss mich zum Lernen zwingen.|Мне приходится заставлять себя учиться.
+@Время и количество|alarm-clock
+der Augenblick, die Augenblicke|мгновение|Einen Augenblick, bitte!|Одну минутку, пожалуйста!
+der Beginn|начало|Zu Beginn stelle ich mich vor.|В начале я представлюсь.
+der Kalender, die Kalender|календарь|Das steht im Kalender.|Это записано в календаре.
+die Saison, die Saisons|сезон|In der Saison ist alles teuer.|В сезон всё дорого.
+der Start, die Starts|старт, начало|Der Start war schwer.|Начало было трудным.
+der Zeitpunkt, die Zeitpunkte|момент|Das ist der richtige Zeitpunkt.|Это подходящий момент.
+der Tagesablauf, die Tagesabläufe|распорядок дня|Wie ist Ihr Tagesablauf?|Какой у вас распорядок дня?
+die Fortsetzung, die Fortsetzungen|продолжение|Die Fortsetzung kommt morgen.|Продолжение завтра.
+die Mitte|середина|In der Mitte steht ein Tisch.|В середине стоит стол.
+die Menge, die Mengen|количество|Das ist eine große Menge.|Это большое количество.
+die Anzahl|количество|Die Anzahl der Plätze ist klein.|Количество мест небольшое.
+der Durchschnitt, die Durchschnitte|среднее|Im Durchschnitt schlafe ich sieben Stunden.|В среднем я сплю семь часов.
+die Fläche, die Flächen|площадь|Die Fläche ist groß.|Площадь большая.
+die Breite|ширина|Wie groß ist die Breite?|Какая ширина?
+die Höhe, die Höhen|высота|Der Baum hat eine Höhe von zehn Metern.|Высота дерева десять метров.
+die Länge, die Längen|длина|Die Länge stimmt nicht.|Длина не подходит.
+die Distanz, die Distanzen|расстояние|Die Distanz ist zu groß.|Расстояние слишком большое.
+die Reihe, die Reihen|ряд|Wir sitzen in der ersten Reihe.|Мы сидим в первом ряду.
+die Reihenfolge|последовательность|Die Reihenfolge ist wichtig.|Порядок важен.
+die Stufe, die Stufen|ступень|Vorsicht, eine Stufe!|Осторожно, ступенька!
+die Tabelle, die Tabellen|таблица|Schauen Sie in die Tabelle.|Посмотрите в таблицу.
+die Statistik, die Statistiken|статистика|Die Statistik zeigt das.|Это показывает статистика.
+die Linie, die Linien|линия|Nehmen Sie die Linie drei.|Садитесь на третий маршрут.
+damals|тогда|Damals gab es kein Internet.|Тогда не было интернета.
+vorgestern|позавчера|Vorgestern war ich krank.|Позавчера я болел.
+übermorgen|послезавтра|Übermorgen habe ich Prüfung.|Послезавтра у меня экзамен.
+vorhin|только что, недавно|Vorhin hat jemand angerufen.|Недавно кто-то звонил.
+neulich|на днях|Neulich habe ich ihn gesehen.|На днях я его видел.
+kürzlich|недавно|Wir sind kürzlich umgezogen.|Мы недавно переехали.
+nachher|потом|Nachher gehen wir essen.|Потом пойдём поедим.
+inzwischen|тем временем, уже|Inzwischen spreche ich besser.|Теперь я говорю уже лучше.
+mittlerweile|тем временем, уже|Mittlerweile kenne ich viele Leute.|Теперь я знаю уже многих.
+bereits|уже|Ich habe bereits bezahlt.|Я уже заплатил.
+längst|давно уже|Das weiß ich längst.|Это я давно знаю.
+nun|теперь|Nun bin ich fertig.|Теперь я готов.
+zunächst|сначала|Zunächst möchte ich Danke sagen.|Сначала хочу сказать спасибо.
+schließlich|в конце концов|Schließlich haben wir es gefunden.|В конце концов мы это нашли.
+gleichzeitig|одновременно|Ich kann nicht alles gleichzeitig machen.|Не могу делать всё одновременно.
+ständig|постоянно|Er ist ständig am Handy.|Он постоянно в телефоне.
+dauernd|постоянно|Das Telefon klingelt dauernd.|Телефон всё время звонит.
+ewig|вечно|Das dauert ja ewig!|Это длится целую вечность!
+jemals|когда-либо|Waren Sie jemals in Wien?|Вы когда-нибудь были в Вене?
+spätestens|самое позднее|Komm spätestens um acht.|Приходи не позже восьми.
+vorläufig|пока, временно|Ich wohne vorläufig bei Freunden.|Пока живу у друзей.
+voraussichtlich|предположительно|Der Zug kommt voraussichtlich um zehn.|Поезд придёт предположительно в десять.
+zukünftig|будущий|Das ist mein zukünftiger Chef.|Это мой будущий начальник.
+nochmals|ещё раз|Nochmals vielen Dank!|Ещё раз большое спасибо!
+heutig|сегодняшний|Die heutige Jugend lernt anders.|Сегодняшняя молодёжь учится иначе.
+doppelt|двойной|Das kostet jetzt doppelt so viel.|Теперь это стоит вдвое дороже.
+circa|примерно|Es dauert circa eine Stunde.|Это длится примерно час.
+insgesamt|всего|Das macht insgesamt zwölf Euro.|Всего двенадцать евро.
+maximal|максимум|Maximal vier Personen, bitte.|Максимум четыре человека.
+minimal|минимально|Der Unterschied ist minimal.|Разница минимальная.
+wenigstens|хотя бы|Ruf wenigstens an!|Хотя бы позвони!
+zumindest|по крайней мере|Zumindest regnet es nicht.|По крайней мере, нет дождя.
+beinahe|почти, чуть не|Ich hätte es beinahe vergessen.|Я чуть не забыл.
+zahlreich|многочисленный|Es kamen zahlreiche Gäste.|Пришло много гостей.
+gering|небольшой|Die Chance ist gering.|Шанс небольшой.
+niedrig|низкий|Der Preis ist niedrig.|Цена низкая.
+ausreichend|достаточный|Trinken Sie ausreichend Wasser.|Пейте достаточно воды.
+knapp|скудный, впритык|Die Zeit ist knapp.|Времени мало.
+extrem|крайне|Heute ist es extrem heiß.|Сегодня крайне жарко.
+absolut|абсолютно|Das ist absolut richtig.|Это абсолютно верно.
+total|совершенно|Ich bin total müde.|Я совершенно устал.
+komplett|полностью|Der Kurs ist komplett voll.|Курс полностью заполнен.
+relativ|относительно|Die Prüfung war relativ leicht.|Экзамен был довольно лёгким.
+sämtliche|все|Sämtliche Plätze sind besetzt.|Все места заняты.
+durchschnittlich|средний, в среднем|Ich arbeite durchschnittlich acht Stunden.|Я работаю в среднем восемь часов.
+@Место и направление|compass
+oben|наверху|Die Kinder sind oben.|Дети наверху.
+unten|внизу|Der Keller ist unten.|Подвал внизу.
+hinten|сзади|Hinten ist noch Platz.|Сзади ещё есть место.
+drüben|на той стороне|Die Post ist da drüben.|Почта вон там.
+gegenüber|напротив|Ich wohne gegenüber der Schule.|Я живу напротив школы.
+innen|внутри|Innen ist das Haus schön.|Внутри дом красивый.
+außen|снаружи|Außen ist es noch nicht fertig.|Снаружи ещё не готово.
+innerhalb|внутри, в течение|Antworten Sie innerhalb einer Woche.|Ответьте в течение недели.
+außerhalb|вне, за пределами|Wir wohnen außerhalb der Stadt.|Мы живём за городом.
+mitten|посреди|Das Hotel liegt mitten in der Stadt.|Гостиница в самом центре.
+nirgends|нигде|Ich finde meine Brille nirgends.|Нигде не найду очки.
+nirgendwo|нигде|Das gibt es nirgendwo.|Такого нигде нет.
+hierher|сюда|Komm bitte hierher.|Иди, пожалуйста, сюда.
+dahin|туда|Wie komme ich dahin?|Как туда добраться?
+heim|домой|Ich möchte heim.|Хочу домой.
+aufwärts|вверх|Es geht steil aufwärts.|Дорога круто идёт вверх.
+abwärts|вниз|Der Weg führt abwärts.|Дорога ведёт вниз.
+vorbei|мимо; прошло|Der Sommer ist vorbei.|Лето прошло.
+auseinander|врозь|Stellt die Tische auseinander.|Расставьте столы.
+parallel|параллельно|Die Straßen laufen parallel.|Улицы идут параллельно.
+quer|поперёк|Er läuft quer über die Straße.|Он бежит через улицу.
+senkrecht|вертикально|Halten Sie es senkrecht.|Держите это вертикально.
+waagerecht|горизонтально|Das Bild hängt nicht waagerecht.|Картина висит неровно.
+weltweit|во всём мире|Die Firma arbeitet weltweit.|Фирма работает по всему миру.
+regional|местный|Ich kaufe regionales Gemüse.|Я покупаю местные овощи.
+abwesend|отсутствующий|Der Chef ist heute abwesend.|Начальника сегодня нет.
+anwesend|присутствующий|Alle Schüler sind anwesend.|Все ученики на месте.
+der Bereich, die Bereiche|область, сфера|In diesem Bereich arbeite ich gern.|В этой сфере я работаю охотно.
+die Zone, die Zonen|зона|Hier beginnt die Zone zwei.|Здесь начинается вторая зона.
+der Kreis, die Kreise|круг|Die Kinder sitzen im Kreis.|Дети сидят в кругу.
+das Loch, die Löcher|дыра|In der Hose ist ein Loch.|В брюках дыра.
+das Lager, die Lager|склад, лагерь|Er arbeitet im Lager.|Он работает на складе.
+@Какой?|paintbrush
+breit|широкий|Die Straße ist breit.|Улица широкая.
+schmal|узкий|Der Weg ist schmal.|Дорога узкая.
+tief|глубокий|Das Wasser ist hier tief.|Здесь глубоко.
+steil|крутой|Der Berg ist steil.|Гора крутая.
+riesig|огромный|Das Haus ist riesig.|Дом огромный.
+mager|худой, нежирный|Das Fleisch ist mager.|Мясо нежирное.
+hart|твёрдый|Das Brot ist hart.|Хлеб чёрствый.
+glatt|гладкий, скользкий|Vorsicht, die Straße ist glatt!|Осторожно, на дороге скользко!
+spitz|острый (кончик)|Der Bleistift ist spitz.|Карандаш острый.
+eckig|угловатый|Der Tisch ist eckig.|Стол прямоугольный.
+schief|кривой|Das Bild hängt schief.|Картина висит криво.
+dicht|густой, плотный|Der Wald ist dicht.|Лес густой.
+arm|бедный|Die Familie war arm.|Семья была бедной.
+aktiv|активный|Meine Oma ist noch sehr aktiv.|Бабушка ещё очень активная.
+passiv|пассивный|Sei nicht so passiv!|Не будь таким пассивным!
+aktuell|актуальный|Das ist ein aktuelles Thema.|Это актуальная тема.
+allgemein|общий|Im Allgemeinen geht es mir gut.|В общем у меня всё хорошо.
+alltäglich|повседневный|Das ist ein alltägliches Problem.|Это повседневная проблема.
+gewöhnlich|обычный|Es war ein gewöhnlicher Tag.|Это был обычный день.
+ungewöhnlich|необычный|Der Name ist ungewöhnlich.|Имя необычное.
+typisch|типичный|Das ist typisch deutsch.|Это типично по-немецки.
+aufmerksam|внимательный|Hören Sie aufmerksam zu.|Слушайте внимательно.
+blöd|глупый|Das ist eine blöde Situation.|Это глупая ситуация.
+deutlich|чёткий|Sprechen Sie bitte deutlich.|Говорите, пожалуйста, чётко.
+eindeutig|однозначный|Die Antwort ist eindeutig.|Ответ однозначный.
+kompliziert|сложный|Das ist mir zu kompliziert.|Для меня это слишком сложно.
+korrekt|правильный|Ihre Antwort ist korrekt.|Ваш ответ правильный.
+wahr|правдивый|Ist das wahr?|Это правда?
+eilig|спешный|Ich habe es eilig.|Я спешу.
+notwendig|необходимый|Das ist nicht notwendig.|Это не обязательно.
+erforderlich|необходимый|Eine Anmeldung ist erforderlich.|Нужна регистрация.
+endgültig|окончательный|Das ist mein endgültiger Plan.|Это мой окончательный план.
+gründlich|тщательный|Er putzt sehr gründlich.|Он убирает очень тщательно.
+gerecht|справедливый|Das ist nicht gerecht.|Это несправедливо.
+geheim|тайный|Das bleibt geheim.|Это останется в тайне.
+heimlich|тайком|Er raucht heimlich.|Он курит тайком.
+intensiv|интенсивный|Wir lernen sehr intensiv.|Мы занимаемся очень интенсивно.
+individuell|индивидуальный|Jeder lernt individuell.|Каждый учится по-своему.
+kräftig|сильный|Er ist groß und kräftig.|Он высокий и сильный.
+kritisch|критический|Sie liest Nachrichten kritisch.|Она читает новости критически.
+menschlich|человеческий|Fehler sind menschlich.|Ошибаться свойственно людям.
+merkwürdig|странный|Das ist wirklich merkwürdig.|Это действительно странно.
+negativ|отрицательный|Er sieht alles negativ.|Он видит всё в чёрном цвете.
+positiv|положительный|Die Antwort war positiv.|Ответ был положительным.
+rechtlich|правовой|Rechtlich ist das möglich.|По закону это возможно.
+sichtbar|видимый|Der Fleck ist kaum sichtbar.|Пятно почти не видно.
+sinnlos|бессмысленный|Streit ist sinnlos.|Спорить бессмысленно.
+speziell|специальный|Ich suche etwas Spezielles.|Я ищу что-то особенное.
+still|тихий|Es ist ganz still.|Совсем тихо.
+ursprünglich|первоначально|Ursprünglich komme ich aus Almaty.|Изначально я из Алматы.
+vergeblich|напрасный|Ich habe vergeblich gewartet.|Я ждал напрасно.
+verpflichtet|обязанный|Dazu bin ich nicht verpflichtet.|Я не обязан это делать.
+verständlich|понятный|Das ist gut verständlich.|Это хорошо понятно.
+verdächtig|подозрительный|Der Mann sieht verdächtig aus.|Мужчина выглядит подозрительно.
+betrunken|пьяный|Er war gestern betrunken.|Вчера он был пьян.
+tödlich|смертельный|Das kann tödlich sein.|Это может быть смертельно.
+wahnsinnig|безумно|Das ist wahnsinnig teuer.|Это безумно дорого.
+zufällig|случайно|Wir haben uns zufällig getroffen.|Мы встретились случайно.
+zusätzlich|дополнительный|Das kostet zusätzlich fünf Euro.|Это стоит ещё пять евро.
+ausländisch|иностранный|Er fährt ein ausländisches Auto.|Он ездит на иномарке.
+befriedigend|удовлетворительный|Die Note ist befriedigend.|Оценка удовлетворительная.
+alternativ|альтернативный|Alternativ nehmen wir den Bus.|Другой вариант – автобус.
+interkulturell|межкультурный|Wir haben ein interkulturelles Team.|У нас межкультурная команда.
+@Связки и короткие слова|link
+bevor|прежде чем|Bevor ich gehe, rufe ich an.|Прежде чем уйти, позвоню.
+nachdem|после того как|Nachdem ich gegessen habe, lerne ich.|После еды я учусь.
+sobald|как только|Ich komme, sobald ich kann.|Приду, как только смогу.
+solange|пока, до тех пор пока|Solange es regnet, bleibe ich hier.|Пока идёт дождь, я останусь.
+sodass|так что|Es war laut, sodass ich nichts hörte.|Было шумно, так что я ничего не слышал.
+indem|тем, что; путём|Man lernt, indem man spricht.|Учатся, разговаривая.
+trotz|несмотря на|Trotz des Regens gehen wir raus.|Несмотря на дождь, мы выйдем.
+daher|поэтому|Ich bin krank, daher komme ich nicht.|Я болен, поэтому не приду.
+deswegen|поэтому|Deswegen rufe ich an.|Поэтому я и звоню.
+jedoch|однако|Das ist schön, jedoch teuer.|Это красиво, однако дорого.
+sowieso|всё равно|Ich gehe sowieso einkaufen.|Я всё равно иду в магазин.
+übrigens|кстати|Übrigens, morgen ist frei.|Кстати, завтра выходной.
+nebenbei|между делом|Ich lerne nebenbei Englisch.|Между делом я учу английский.
+ebenfalls|также|Danke, ebenfalls!|Спасибо, и вам того же!
+ebenso|так же|Mir geht es ebenso.|У меня так же.
+gleichfalls|взаимно|Schönes Wochenende! – Danke, gleichfalls!|Хороших выходных! – Спасибо, взаимно!
+eventuell|возможно|Eventuell komme ich später.|Возможно, приду позже.
+wohl|вероятно|Er ist wohl krank.|Он, вероятно, болен.
+tatsächlich|действительно|Das ist tatsächlich passiert.|Это действительно случилось.
+eben|как раз, только что|Er ist eben gegangen.|Он только что ушёл.
+bloß|только|Was ist bloß los?|Да что же такое?
+möglichst|по возможности|Komm möglichst früh.|Приходи по возможности раньше.
+jeweils|каждый раз, соответственно|Der Kurs ist jeweils am Montag.|Курс каждый понедельник.
+hinterher|потом|Hinterher ist man immer klüger.|Задним умом все крепки.
+umgekehrt|наоборот|Es ist genau umgekehrt.|Всё как раз наоборот.
+umso|тем|Je früher, umso besser.|Чем раньше, тем лучше.
+ausschließlich|исключительно|Der Platz ist ausschließlich für Gäste.|Место только для гостей.
+einschließlich|включая|Der Preis ist einschließlich Frühstück.|Цена с завтраком.
+weshalb|почему|Weshalb fragst du?|Почему ты спрашиваешь?
+wieso|почему|Wieso kommst du nicht?|Почему ты не идёшь?
+meinetwegen|по мне, пусть|Meinetwegen können wir gehen.|По мне, можем идти.
+selber|сам|Das mache ich selber.|Я сделаю это сам.
+derselbe|тот же самый|Wir wohnen in derselben Straße.|Мы живём на одной улице.
+irgendein|какой-нибудь|Gib mir irgendein Buch.|Дай мне какую-нибудь книгу.
+folgend|следующий|Lesen Sie den folgenden Text.|Прочитайте следующий текст.
+euer|ваш|Ist das euer Hund?|Это ваша собака?
+schuld|виноват|Ich bin nicht schuld.|Я не виноват.
+@Общие слова|puzzle-piece
+die Absicht, die Absichten|намерение|Das war keine Absicht.|Это было не нарочно.
+die Änderung, die Änderungen|изменение|Es gibt eine kleine Änderung.|Есть небольшое изменение.
+die Art, die Arten|вид, способ|Diese Art von Musik mag ich.|Мне нравится такая музыка.
+der Bedarf|потребность|Bei Bedarf rufen Sie an.|При необходимости звоните.
+die Bedingung, die Bedingungen|условие|Ich habe eine Bedingung.|У меня есть условие.
+der Beitrag, die Beiträge|вклад, взнос|Der Beitrag kostet zehn Euro.|Взнос десять евро.
+die Betreuung, die Betreuungen|присмотр, уход|Die Betreuung der Kinder ist gut.|За детьми хорошо присматривают.
+der Druck|давление|Ich arbeite nicht gern unter Druck.|Не люблю работать под давлением.
+der Einfluss, die Einflüsse|влияние|Freunde haben großen Einfluss.|Друзья сильно влияют.
+die Einzelheit, die Einzelheiten|деталь|Erzählen Sie mir alle Einzelheiten.|Расскажите мне все детали.
+das Detail, die Details|деталь|Das ist nur ein Detail.|Это всего лишь деталь.
+das Ereignis, die Ereignisse|событие|Die Hochzeit war ein großes Ereignis.|Свадьба была большим событием.
+die Erholung|отдых|Ich brauche Erholung.|Мне нужен отдых.
+die Folge, die Folgen|последствие|Das hat schlimme Folgen.|У этого плохие последствия.
+der Gegensatz, die Gegensätze|противоположность|Im Gegensatz zu dir schlafe ich lange.|В отличие от тебя я долго сплю.
+der Gegenstand, die Gegenstände|предмет, вещь|Was ist das für ein Gegenstand?|Что это за предмет?
+das Geschlecht, die Geschlechter|пол|Kreuzen Sie das Geschlecht an.|Отметьте пол.
+das Gewissen|совесть|Ich habe ein schlechtes Gewissen.|Меня мучает совесть.
+die Herausforderung, die Herausforderungen|вызов, трудная задача|Die Prüfung ist eine Herausforderung.|Экзамен – трудная задача.
+der Kandidat, die Kandidaten|кандидат|Der Kandidat ist nervös.|Кандидат волнуется.
+die Kontrolle, die Kontrollen|контроль, проверка|Im Zug war eine Kontrolle.|В поезде была проверка.
+die Krise, die Krisen|кризис|Die Firma ist in einer Krise.|У фирмы кризис.
+der Mangel, die Mängel|нехватка, недостаток|Es gibt einen Mangel an Ärzten.|Врачей не хватает.
+das Mitglied, die Mitglieder|член|Ich bin Mitglied im Verein.|Я член клуба.
+das Mittel, die Mittel|средство|Das ist ein gutes Mittel gegen Husten.|Это хорошее средство от кашля.
+die Neuigkeit, die Neuigkeiten|новость|Es gibt Neuigkeiten!|Есть новости!
+die Öffentlichkeit|общественность|Der Garten ist für die Öffentlichkeit offen.|Сад открыт для всех.
+die Organisation, die Organisationen|организация|Die Organisation war super.|Организация была отличной.
+das Projekt, die Projekte|проект|Unser Projekt ist fertig.|Наш проект готов.
+die Reaktion, die Reaktionen|реакция|Seine Reaktion war komisch.|Его реакция была странной.
+die Realität|реальность|In der Realität ist es anders.|На деле всё иначе.
+das Risiko, die Risiken|риск|Das Risiko ist zu groß.|Риск слишком велик.
+die Rücksicht|внимание к другим|Nehmen Sie Rücksicht auf die Nachbarn.|Считайтесь с соседями.
+der Schirm, die Schirme|зонт|Nimm einen Schirm mit.|Возьми зонт.
+die Schrift, die Schriften|шрифт, почерк|Deine Schrift ist schön.|У тебя красивый почерк.
+der Schutz|защита|Der Helm ist ein guter Schutz.|Шлем – хорошая защита.
+die Schwierigkeit, die Schwierigkeiten|трудность|Ich hatte Schwierigkeiten beim Hören.|Мне было трудно на аудировании.
+die Sicherheit, die Sicherheiten|безопасность|Die Sicherheit ist wichtig.|Безопасность важна.
+der Sinn, die Sinne|смысл|Das hat keinen Sinn.|Это не имеет смысла.
+der Spezialist, die Spezialisten|специалист|Er ist Spezialist für Autos.|Он специалист по машинам.
+die Spur, die Spuren|след, полоса|Vom Hund fehlt jede Spur.|От собаки ни следа.
+das Symbol, die Symbole|символ|Das Herz ist ein Symbol für Liebe.|Сердце – символ любви.
+die Tat, die Taten|поступок|Das war eine gute Tat.|Это был хороший поступок.
+die Tatsache, die Tatsachen|факт|Das ist eine Tatsache.|Это факт.
+das Unglück, die Unglücke|несчастье|Zum Glück war es kein Unglück.|К счастью, беды не случилось.
+die Ursache, die Ursachen|причина|Keine Ursache!|Не за что!
+das Verhältnis, die Verhältnisse|отношения|Wir haben ein gutes Verhältnis.|У нас хорошие отношения.
+der Verlust, die Verluste|потеря|Das war ein großer Verlust.|Это была большая потеря.
+die Voraussetzung, die Voraussetzungen|предпосылка, условие|Deutsch ist eine Voraussetzung.|Немецкий – обязательное условие.
+das Zeichen, die Zeichen|знак|Gib mir ein Zeichen.|Подай мне знак.
+der Zufall, die Zufälle|случайность|Was für ein Zufall!|Какая случайность!
+der Zuhörer, die Zuhörer|слушатель|Liebe Zuhörer, vielen Dank!|Дорогие слушатели, большое спасибо!
+der Zustand, die Zustände|состояние|Das Auto ist in gutem Zustand.|Машина в хорошем состоянии.
+der Zweck, die Zwecke|цель, назначение|Welchen Zweck hat das?|Для чего это?
+die Anzeige, die Anzeigen|объявление (в газете)|Ich habe eine Anzeige gelesen.|Я прочитал объявление.
+der Blick, die Blicke|взгляд, вид|Auf den ersten Blick ist es schön.|На первый взгляд красиво.
+das Taxi, die Taxis|такси|Rufen Sie mir bitte ein Taxi.|Вызовите мне такси.
+die Messe, die Messen|ярмарка, выставка|Auf der Messe gibt es viel Neues.|На ярмарке много нового.
+das Werk, die Werke|завод, произведение|Das Werk schließt im August.|Завод в августе закрывается.
+die Forderung, die Forderungen|требование|Die Forderung ist zu hoch.|Требование завышено.
+der Alarm, die Alarme|тревога|Der Alarm ging in der Nacht los.|Ночью сработала тревога.
+die Mobilität|мобильность|Mobilität ist im Beruf wichtig.|В работе важна мобильность.
+behindern, hat behindert|мешать|Das Auto behindert den Verkehr.|Машина мешает движению.
+beeinflussen, hat beeinflusst|влиять|Das Wetter beeinflusst meine Laune.|Погода влияет на настроение.
+ausrichten, hat ausgerichtet|передавать|Können Sie ihm etwas ausrichten?|Можете ему кое-что передать?
+anstellen, hat angestellt|включать, нанимать|Stell bitte das Radio an.|Включи, пожалуйста, радио.
+sich befinden, hat sich befunden|находиться|Das Büro befindet sich im ersten Stock.|Офис находится на втором этаже.
+erfordern, hat erfordert|требовать|Diese Arbeit erfordert Geduld.|Эта работа требует терпения.
+realisieren, hat realisiert|осуществлять|Wir wollen den Plan realisieren.|Мы хотим осуществить план.
+beschränken, hat beschränkt|ограничивать|Die Zeit ist auf drei Minuten beschränkt.|Время ограничено тремя минутами.

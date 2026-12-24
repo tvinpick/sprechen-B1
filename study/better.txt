@@ -1,0 +1,67 @@
+*|Ich möchte über Kindergarten sagen.|Ich möchte über das Thema Kindergarten sprechen.|Я хочу поговорить на тему «детский сад».|Русское «сказать о» здесь не подходит. Über ein Thema sprechen — стандартное начало доклада.
+*|Es gibt Plus und Minus.|Das hat Vor- und Nachteile.|У этого есть плюсы и минусы.|Plus и Minus звучат по-школьному. Vor- und Nachteile стоит прямо в задании, повтори его слова.
+*|Ich denke, dass es ist gut.|Ich denke, dass es gut ist.|Я думаю, что это хорошо.|После dass глагол уходит в конец. Если волнуешься, убери dass: Ich denke, es ist gut.
+*|Weil ich habe keine Zeit.|Weil ich keine Zeit habe.|Потому что у меня нет времени.|Самая частая ошибка на B1. Запасной вариант с обычным порядком: Denn ich habe keine Zeit.
+*|Deshalb ich fahre mit dem Bus.|Deshalb fahre ich mit dem Bus.|Поэтому я еду на автобусе.|Deshalb, trotzdem, außerdem, dann занимают первое место, глагол всегда второй.
+*|Ich bin einverstanden mit dir.|Da hast du recht. / Das sehe ich auch so.|Ты прав. / Я тоже так считаю.|Фраза понятна, но немцы в разговоре чаще говорят короче. Einverstanden оставь для «договорились».
+*|Nein, das ist schlecht.|Das ist eine gute Idee, aber ich hätte noch einen anderen Vorschlag.|Идея хорошая, но у меня есть другое предложение.|Резкий отказ обрывает диалог. Похвали, затем предложи: так ты показываешь взаимодействие.
+*|Ich weiß nicht.|Darüber habe ich noch nicht nachgedacht, aber ich glaube, …|Я об этом ещё не думал, но мне кажется, …|Даёт три секунды и превращает незнание в полноценный ответ.
+*|Was?|Entschuldigung, könnten Sie die Frage bitte wiederholen?|Извините, не могли бы вы повторить вопрос?|Переспросить можно, это не минус. Was? звучит грубо.
+*|In meinem Land alle machen das.|In meinem Heimatland machen das viele Leute.|В моей стране многие так делают.|Viele Leute вместо alle: ты не обобщаешь. Глагол снова на втором месте.
+*|Ich habe 35 Jahre.|Ich bin 35 Jahre alt.|Мне 35 лет.|Возраст всегда с sein. Haben тут — перевод «у меня».
+*|Ich interessiere für Sport.|Ich interessiere mich für Sport.|Я интересуюсь спортом.|Возвратные глаголы: sich interessieren, sich freuen, sich treffen, sich kümmern. Не теряй mich.
+*|Ich lerne Deutsch zwei Jahre.|Ich lerne seit zwei Jahren Deutsch.|Я учу немецкий два года.|Действие продолжается: seit + дательный падеж + настоящее время.
+*|Wenn ich Kind war …|Als ich ein Kind war, …|Когда я был ребёнком, …|Один период в прошлом — als. Wenn — для повторений и условий.
+*|Das ist alles.|Damit bin ich am Ende meiner Präsentation. Haben Sie noch Fragen?|На этом моя презентация окончена. У вас есть вопросы?|Чёткий финал даёт пункт за пятый слайд и красиво переводит к третьей части.
+*|Deine Präsentation war gut.|Mir hat besonders gut gefallen, dass Sie von Ihrer Familie erzählt haben.|Мне особенно понравилось, что вы рассказали о своей семье.|В отзыве назови конкретную деталь. Одно слово gut показывает, что ты не слушал.
+*|Am Montag ich arbeite lange.|Am Montag arbeite ich lange.|В понедельник я работаю долго.|Глагол всегда на втором месте. Если начал с времени, ich идёт после глагола.
+*|Ich habe nach Hause gegangen.|Ich bin nach Hause gegangen.|Я пошёл домой.|Глаголы движения берут sein: ich bin gegangen, gefahren, gekommen.
+*|Wir treffen in der Stadt.|Wir treffen uns in der Stadt.|Мы встречаемся в городе.|Встречаться друг с другом — sich treffen. В планировании эта фраза нужна всегда.
+*|Ich warte auf dir.|Ich warte auf dich.|Я жду тебя.|После warten auf винительный падеж: auf dich, auf den Bus.
+*|Ich freue mich für den Urlaub.|Ich freue mich auf den Urlaub.|Я жду отпуска с радостью.|Auf — о том, что впереди. Über — о том, что уже есть: Ich freue mich über das Geschenk.
+*|Ich mag spielen Fußball.|Ich spiele gern Fußball.|Я люблю играть в футбол.|Любимое занятие — это глагол и gern. Mögen нужен для вещей и людей.
+*|Ich bin kalt.|Mir ist kalt.|Мне холодно.|Ощущения говорят через mir: Mir ist kalt, mir ist warm, mir ist langweilig.
+*|Das ist mehr billig.|Das ist billiger.|Это дешевле.|Сравнение делает окончание -er, слово mehr не нужно.
+*|Man muss hier nicht rauchen.|Man darf hier nicht rauchen.|Здесь нельзя курить.|Nicht müssen — «не обязательно», nicht dürfen — «нельзя».
+*|Können Sie sagen, wo ist der Bahnhof?|Können Sie mir sagen, wo der Bahnhof ist?|Не подскажете, где вокзал?|В вопросе внутри предложения глагол уходит в конец.
+*|Ich fahre nach meine Eltern.|Ich fahre zu meinen Eltern.|Я еду к родителям.|К людям — zu и дательный падеж. Nach нужен для городов и стран.
+*|Ich habe keine Zeit kochen.|Ich habe keine Zeit zu kochen.|У меня нет времени готовить.|После Zeit, Lust и Möglichkeit перед глаголом ставь zu.
+*|Ich studiere für die Prüfung.|Ich lerne für die Prüfung.|Я готовлюсь к экзамену.|Studieren — учиться в университете. Готовиться и учить — lernen.
+*|Das kostet viel teuer.|Das ist sehr teuer.|Это очень дорого.|Kosten требует суммы: Das kostet viel. Teuer идёт с ist.
+kita|Kindergarten ist gut für sozial.|Im Kindergarten lernen Kinder, miteinander zu spielen.|В детском саду дети учатся играть вместе.|Не ищи умное слово, опиши действие.
+dinner|Wir essen immer zusammen am Abend.|Abends essen wir fast immer zusammen.|По вечерам мы почти всегда едим вместе.|Время в начале фразы сразу улучшает звучание. Fast immer правдивее.
+smoke|Rauchen ist verboten sein muss.|Rauchen sollte im Restaurant verboten sein.|Курение в ресторане должно быть запрещено.|Модальный глагол на втором месте, verboten sein в конце.
+veggie|Ich kann nicht ohne Fleisch.|Ohne Fleisch würde mir etwas fehlen.|Без мяса мне бы чего-то не хватало.|По-русски глагол пропускают, по-немецки фраза без глагола обрывается.
+mama|Kinder müssen leben mit Eltern.|Kinder können eine Zeit lang bei den Eltern wohnen.|Дети могут какое-то время жить у родителей.|Жить у кого-то — wohnen bei. Können мягче, чем müssen.
+nap|Schlafen auf der Arbeit ist gut.|Ein kurzer Mittagsschlaf bei der Arbeit tut gut.|Короткий дневной сон на работе полезен.|Bei der Arbeit, не auf. Gut tun — «идти на пользу».
+chores|Ich mache sauber die Wohnung.|Ich mache die Wohnung sauber.|Я убираю квартиру.|Sauber machen разделяется, sauber уходит в конец. Ещё лучше: Ich putze die Wohnung.
+infonet|Im Internet ist viel Lüge.|Im Internet steht auch viel Falsches.|В интернете написано и много неверного.|О тексте говорят steht. Viel Falsches — мягче, чем «ложь».
+fastfood|Fast Food ist schädlich.|Zu viel Fast Food ist ungesund.|Слишком много фастфуда вредно.|Ungesund привычнее для еды. Zu viel делает мысль точной.
+dream|Ich will Klettern probieren.|Ich würde gern einmal klettern gehen.|Я бы хотел как-нибудь сходить полазать.|Ich will звучит требовательно. Würde gern — лучший выбор для мечты.
+feste|Ich feiere mit meine Familie.|Ich feiere mit meiner Familie.|Я праздную со своей семьёй.|После mit всегда дательный: mit meiner Familie, mit meinem Bruder, mit Freunden.
+studium|Ich lerne in der Universität.|Ich studiere an der Universität.|Я учусь в университете.|Lernen — учить что-то, studieren — учиться в вузе. Предлог an.
+pcschool|Kinder spielen in Computer.|Kinder spielen am Computer.|Дети играют на компьютере.|Am Computer, am Handy, am Telefon — везде an.
+fremd|Ich kenne drei Sprachen.|Ich spreche drei Sprachen.|Я говорю на трёх языках.|Kennen — «быть знакомым». О языке говорят sprechen или können.
+clothes|Kinder sollen Entscheidungen nehmen.|Kinder sollen Entscheidungen treffen.|Дети должны принимать решения.|Eine Entscheidung treffen — устойчивая пара, как «принимать решение».
+coed|Mädchen lernen mehr gut.|Manche Mädchen lernen besser als Jungen.|Некоторые девочки учатся лучше мальчиков.|Gut, besser, am besten. Manche убирает обобщение.
+music|Ich spiele auf der Gitarre.|Ich spiele Gitarre.|Я играю на гитаре.|Без предлога и артикля: Gitarre spielen, Fußball spielen, Schach spielen.
+dating|Ich habe mich mit ihm bekannt gemacht.|Ich habe ihn im Internet kennengelernt.|Я познакомился с ним в интернете.|Kennenlernen + винительный падеж, без sich и без mit.
+lernen|Ich lerne viel neue Wörter.|Ich lerne viele neue Wörter.|Я учу много новых слов.|Во множественном числе viele. Viel — для неисчисляемого: viel Zeit, viel Geld.
+shopping|Ich kaufe in Internet.|Ich kaufe im Internet ein.|Я покупаю в интернете.|Im Internet — с артиклем. Einkaufen — «делать покупки», ein в конце.
+car|Ich fahre auf dem Bus.|Ich fahre mit dem Bus.|Я еду на автобусе.|Любой транспорт — mit + дательный: mit dem Zug, mit der Straßenbahn.
+office|Ich arbeite zu Hause, das ist bequem.|Ich arbeite gern zu Hause, weil ich keinen langen Weg habe.|Мне нравится работать дома, потому что не надо долго ехать.|Bequem — оценка без причины. Добавь weil и один факт.
+sports|Ich mache Sport zwei Mal in Woche.|Ich mache zweimal pro Woche Sport.|Я занимаюсь спортом дважды в неделю.|Частота стоит раньше Sport. Pro Woche — без артикля.
+kids|Kinder sitzen immer in Handy.|Viele Kinder sitzen zu lange am Handy.|Многие дети слишком долго сидят в телефоне.|Am Handy sitzen. Viele и zu lange вместо immer.
+living|In der Stadt ist viel Leute.|In der Stadt gibt es viele Leute.|В городе много людей.|«Есть, имеется» — es gibt + винительный.
+food|Das Essen ist geschmackvoll.|Das Essen schmeckt gut.|Еда вкусная.|Geschmackvoll — «со вкусом» об интерьере или одежде. О еде — schmeckt gut или ist lecker.
+reisen|Ich fahre nach die Türkei.|Ich fahre in die Türkei.|Я еду в Турцию.|Страны с артиклем: in die Türkei, in die Schweiz. Без артикля: nach Deutschland, nach Kasachstan.
+animals|Ich liebe die Tiere sehr.|Ich mag Tiere sehr.|Я очень люблю животных.|Lieben — сильное слово, для людей. О животных, еде и хобби — mögen.
+fourday|Ich arbeite in Montag.|Ich arbeite am Montag.|Я работаю в понедельник.|Дни недели — am: am Montag, am Wochenende. Месяцы — im: im Mai.
+carfree|Ich gehe mit den Füßen.|Ich gehe zu Fuß.|Я иду пешком.|«Пешком» — zu Fuß, без артикля. Транспорт — mit dem Bus.
+bio|Ich esse viele Obst.|Ich esse viel Obst.|Я ем много фруктов.|Obst бывает только в единственном числе: viel Obst. Яблоки можно посчитать: viele Äpfel.
+solotrip|Ich war allein nach Prag gefahren.|Ich bin allein nach Prag gefahren.|Я ездил один в Прагу.|О поездке в прошлом рассказывают с ich bin … gefahren.
+cinema|Ich sehe den Film in Deutsch.|Ich sehe den Film auf Deutsch.|Я смотрю фильм на немецком.|На языке — auf Deutsch, auf Russisch: фильм, книга, разговор.
+allday|Ich nehme mein Kind von der Schule.|Ich hole mein Kind von der Schule ab.|Я забираю ребёнка из школы.|Забирать — abholen. Приставка ab уходит в конец.
+latelearn|Mein Bruder ist alter als ich.|Mein Bruder ist älter als ich.|Мой брат старше меня.|В сравнении у alt и jung появляется умлаут: älter, jünger.
+oldage|Ich helfe meine Oma.|Ich helfe meiner Oma.|Я помогаю бабушке.|Helfen требует дательного: meiner Oma, meinem Vater, den Kindern.
+extreme|Ich habe Angst von Hunden.|Ich habe Angst vor Hunden.|Я боюсь собак.|Angst haben vor: vor Hunden, vor der Prüfung.

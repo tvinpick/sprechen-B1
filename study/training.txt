@@ -1,0 +1,192 @@
+@me|from|Откуда ты|globe-showing-europe-africa
+Ich komme aus Kasachstan.|Я из Казахстана.
+Ich komme aus Russland.|Я из России.
+Ich komme aus der Ukraine.|Я из Украины.
+Ich komme aus Belarus.|Я из Беларуси.
+Ich komme aus Kirgisistan.|Я из Киргизии.
+Ich komme aus Usbekistan.|Я из Узбекистана.
+Ich komme aus Moldau.|Я из Молдовы.
+Ich komme aus Georgien.|Я из Грузии.
+Ich komme aus Armenien.|Я из Армении.
+Ich komme aus Aserbaidschan.|Я из Азербайджана.
+@me|since|Где живёшь сейчас|round-pushpin
+Ich lebe noch in Kasachstan, möchte aber nach Deutschland ziehen.|Я пока живу в Казахстане, но хочу переехать в Германию.|k
+Ich wohne in Astana.|Я живу в Астане.|k
+Ich wohne in Almaty.|Я живу в Алматы.|k
+Ich wohne in Karaganda.|Я живу в Караганде.|k
+Ich wohne in Pawlodar.|Я живу в Павлодаре.|k
+Ich lebe seit ein paar Monaten in Deutschland.|Я живу в Германии несколько месяцев.|d
+Ich lebe seit einem Jahr in Deutschland.|Я живу в Германии год.|d
+Ich lebe seit zwei Jahren in Deutschland.|Я живу в Германии два года.|d
+Ich lebe seit drei Jahren in Deutschland.|Я живу в Германии три года.|d
+Ich lebe schon seit vielen Jahren in Deutschland.|Я уже много лет живу в Германии.|d
+@me|home|Город и жильё|house
+Ich wohne in einer kleinen Stadt, und mir gefällt die Ruhe.|Я живу в небольшом городе, и мне нравится тишина.
+Ich wohne in einer großen Stadt und fahre viel mit dem Bus.|Я живу в большом городе и много езжу на автобусе.
+Ich wohne auf dem Dorf, dort kennt jeder jeden.|Я живу в деревне, там все друг друга знают.
+Unsere Wohnung hat drei Zimmer und einen Balkon.|В нашей квартире три комнаты и балкон.
+Wir wohnen in einem Haus mit einem kleinen Garten.|Мы живём в доме с маленьким садом.
+@me|family|Семья|family
+Ich bin verheiratet, und wir haben ein Kind.|Я в браке, у нас один ребёнок.
+Ich bin verheiratet, und wir haben zwei Kinder.|Я в браке, у нас двое детей.
+Ich bin verheiratet, aber Kinder haben wir noch nicht.|Я в браке, но детей пока нет.
+Ich habe eine Tochter, sie geht schon in die Schule.|У меня дочь, она уже ходит в школу.
+Ich habe einen Sohn, er geht noch in den Kindergarten.|У меня сын, он ещё ходит в детский сад.
+Meine Kinder sind schon erwachsen.|Мои дети уже взрослые.
+Ich lebe allein, aber meine Eltern wohnen in der Nähe.|Я живу отдельно, но родители рядом.
+@me|work|Работа|office-worker
+Ich arbeite in einer Fabrik, manchmal auch in der Nacht.|Я работаю на заводе, иногда и ночью.
+Ich arbeite im Lager und packe Pakete.|Я работаю на складе и собираю посылки.
+Ich arbeite auf dem Bau.|Я работаю на стройке.
+Ich arbeite im Büro.|Я работаю в офисе.
+Ich arbeite in der Pflege und helfe alten Menschen.|Я работаю в службе ухода и помогаю пожилым.
+Ich arbeite in einem Geschäft und berate Kunden.|Я работаю в магазине и консультирую покупателей.
+Ich arbeite in einer Küche.|Я работаю на кухне.
+Ich fahre einen Lieferwagen und bringe Waren zu den Kunden.|Я вожу фургон и доставляю товары клиентам.
+Im Moment suche ich Arbeit.|Сейчас я ищу работу.
+Ich mache gerade eine Ausbildung.|Я сейчас получаю профессию.
+Ich bin zu Hause und kümmere mich um die Kinder.|Я дома и занимаюсь детьми.
+@me|german|Где учишь немецкий|open-book
+Deutsch lerne ich seit einem Jahr in einem Kurs.|Немецкий я год учу на курсах.
+Deutsch lerne ich allein, mit dem Handy und mit Büchern.|Немецкий я учу сам, с телефоном и книгами.
+Ein bisschen Deutsch habe ich schon in der Schule gelernt.|Немного немецкого я выучил ещё в школе.
+Meine Großeltern haben manchmal Deutsch mit mir gesprochen.|Бабушка и дедушка иногда говорили со мной по-немецки.
+Deutsch habe ich in einem Integrationskurs gelernt.|Немецкий я учил на интеграционном курсе.|d
+Deutsch lerne ich vor allem bei der Arbeit.|Немецкому я учусь в основном на работе.|d
+@me|langs|Языки|speech-balloon
+Ich spreche Russisch und Deutsch.|Я говорю по-русски и по-немецки.
+Meine Muttersprache ist Russisch, und Deutsch lerne ich noch.|Мой родной язык русский, а немецкий я ещё учу.
+Ich spreche Russisch, Kasachisch und Deutsch.|Я говорю по-русски, по-казахски и по-немецки.
+Ich spreche Russisch, Ukrainisch und Deutsch.|Я говорю по-русски, по-украински и по-немецки.
+Zu Hause sprechen wir Russisch, bei der Arbeit spreche ich Deutsch.|Дома мы говорим по-русски, на работе я говорю по-немецки.|d
+Ich spreche Russisch, Deutsch und ein bisschen Englisch.|Я говорю по-русски, по-немецки и немного по-английски.
+@me|free|Свободное время|guitar
+In meiner Freizeit koche ich gern für die Familie.|В свободное время я люблю готовить для семьи.
+Am Wochenende fahre ich gern Rad.|По выходным я люблю кататься на велосипеде.
+Am Wochenende gehe ich gern angeln, weil es am See so ruhig ist.|По выходным я люблю рыбалку, потому что на озере так тихо.
+Am Abend spiele ich gern am Computer.|Вечером я люблю играть на компьютере.
+In meiner Freizeit treffe ich Freunde, und im Sommer grillen wir.|В свободное время я встречаюсь с друзьями, а летом мы жарим мясо.
+In meiner Freizeit lese ich gern und höre Musik.|В свободное время я люблю читать и слушать музыку.
+Ich spiele Gitarre, aber nur für mich.|Я играю на гитаре, но только для себя.
+Zweimal pro Woche mache ich Sport.|Два раза в неделю я занимаюсь спортом.
+@me|goal|Зачем нужен B1|bullseye
+Ich möchte mit meiner Familie nach Deutschland ziehen.|Я хочу переехать с семьёй в Германию.|k
+Meine Verwandten leben schon in Deutschland, und ich möchte auch dorthin.|Мои родственники уже живут в Германии, и я тоже хочу туда.|k
+Das Zertifikat brauche ich für meine Arbeit.|Сертификат нужен мне для работы.
+Mit dem Zertifikat möchte ich eine Ausbildung anfangen.|С сертификатом я хочу начать учиться профессии.
+Das Zertifikat brauche ich für die Einbürgerung.|Сертификат нужен мне для гражданства.|d
+Ich möchte besser mit den Lehrern von meinem Kind sprechen.|Я хочу лучше говорить с учителями моего ребёнка.|d
+@follow
+Was gefällt Ihnen in Deutschland besonders gut?|Что вам особенно нравится в Германии?|Die Natur und die vielen Radwege. Man kann überall spazieren gehen.|Природа и множество велодорожек. Гулять можно везде.|d
+Was war am Anfang schwer für Sie?|Что было трудно вначале?|Die Sprache und die vielen Briefe vom Amt. Zum Glück hat mir ein Nachbar geholfen.|Язык и множество писем из ведомств. К счастью, мне помог сосед.|d
+Was genau machen Sie bei Ihrer Arbeit?|Что именно вы делаете на работе?|Ich kontrolliere Maschinen und schreibe alles auf. Wir sind fünf Kollegen in einem Team.|Я проверяю станки и всё записываю. В команде нас пятеро.
+Wie sieht ein normaler Tag bei Ihnen aus?|Как проходит ваш обычный день?|Ich stehe um sechs auf und arbeite bis vier. Danach koche ich und lerne ein bisschen Deutsch.|Встаю в шесть и работаю до четырёх. Потом готовлю и немного учу немецкий.
+Was machen Ihre Kinder gern?|Что любят делать ваши дети?|Mein Sohn spielt Fußball, und meine Tochter malt gern. Beide sehen auch gern Filme.|Сын играет в футбол, а дочь любит рисовать. Оба ещё любят смотреть фильмы.
+Seit wann sprechen Sie Russisch?|С каких пор вы говорите по-русски?|Seit meiner Kindheit. Meine Eltern haben immer Russisch mit mir gesprochen.|С детства. Родители всегда говорили со мной по-русски.
+Wie lernen Sie neue Wörter?|Как вы учите новые слова?|Ich schreibe sie auf kleine Karten und wiederhole sie im Bus.|Записываю их на карточки и повторяю в автобусе.
+Was machen Sie heute nach der Prüfung?|Что вы будете делать сегодня после экзамена?|Zuerst rufe ich meine Familie an. Dann gehen wir zusammen essen.|Сначала позвоню родным. Потом мы вместе пойдём поесть.
+Haben Sie Kontakt zu Ihren Nachbarn?|Вы общаетесь с соседями?|Ja, wir grüßen uns immer. Im Sommer grillen wir manchmal zusammen.|Да, мы всегда здороваемся. Летом иногда вместе жарим мясо.
+Was fehlt Ihnen hier aus Ihrer Heimat?|Чего вам здесь не хватает с родины?|Meine Freunde und das Essen. Mit meinen Freunden telefoniere ich jede Woche.|Друзей и еды. С друзьями я созваниваюсь каждую неделю.|d
+Was möchten Sie in den nächsten Jahren machen?|Что вы хотите сделать в ближайшие годы?|Ich möchte besser Deutsch sprechen und einen neuen Beruf lernen.|Хочу лучше говорить по-немецки и освоить новую профессию.
+Würden Sie gern in einer anderen Stadt wohnen?|Вы хотели бы жить в другом городе?|Eigentlich nicht. Hier kenne ich viele Leute, und die Arbeit ist in der Nähe.|Вообще-то нет. Здесь я знаю многих, и работа рядом.
+Wie lange lernen Sie schon Deutsch?|Как давно вы учите немецкий?|Seit einem Jahr. Zweimal pro Woche gehe ich in den Kurs, und abends lerne ich zu Hause.|Год. Два раза в неделю я хожу на курсы, а вечером учусь дома.
+Warum möchten Sie nach Deutschland ziehen?|Почему вы хотите переехать в Германию?|Ein Teil von meiner Familie lebt schon dort. Außerdem wünsche ich mir für meine Kinder gute Chancen.|Часть моей семьи уже живёт там. Кроме того, я хочу для детей хороших возможностей.|k
+Waren Sie schon einmal in Deutschland?|Вы уже бывали в Германии?|Nein, noch nie. Ich kenne das Land aus Filmen und von meinen Verwandten.|Нет, никогда. Я знаю страну по фильмам и по рассказам родственников.|k
+Was wird in Deutschland schwer für Sie?|Что вам будет трудно в Германии?|Am Anfang bestimmt die Sprache. Auch viele Regeln kenne ich noch nicht.|Вначале точно язык. И многих правил я ещё не знаю.|k
+Was möchten Sie dort arbeiten?|Кем вы хотите там работать?|Ich möchte in meinem Beruf bleiben. Zuerst mache ich aber noch einen Sprachkurs.|Хочу остаться в своей профессии. Но сначала пройду ещё языковой курс.|k
+Wer spricht in Ihrer Familie Deutsch?|Кто в вашей семье говорит по-немецки?|Meine Großmutter spricht gut Deutsch. Meine Kinder lernen es jetzt auch.|Моя бабушка хорошо говорит по-немецки. Теперь и мои дети его учат.|k
+@sound|Staat или Stadt|Перед одной согласной гласный обычно долгий, перед двумя короткий. Тяни первый и обрывай второй.|Ich bleibe zu Hause, denn den Film kenne ich schon.|Я останусь дома, потому что этот фильм я уже знаю.
+Staat|государство|Stadt|город
+den|этого (кого?)|denn|потому что
+wen|кого|wenn|если
+Beet|грядка|Bett|кровать
+@sound|Miete или Mitte|Долгое ie тянется, короткое i звучит быстро и чуть ближе к «э». То же с o, ö и ü.|In der Mitte vom Monat bezahle ich die Miete.|В середине месяца я плачу за квартиру.
+Miete|аренда|Mitte|середина
+ihn|его|in|в, внутри
+Höhle|пещера|Hölle|ад, преисподняя
+Ofen|печь|offen|открыто
+fühlen|чувствовать|füllen|наполнять
+@sound|Mutter или Mütter|Скажи «и» и округли губы, как для «у». Две точки меняют число или время.|Meine Brüder backen Kuchen in der Küche.|Мои братья пекут пироги на кухне.
+Mutter|мать|Mütter|матери
+Bruder|брат|Brüder|братья
+Kuchen|пирог|Küchen|кухни
+fuhr|ехал|für|для
+wurde|стал|würde|стал бы
+musste|был должен|müsste|должен бы
+@sound|schon или schön|Скажи «э» и округли губы, как для «о».|Das ist schön, aber ich muss schon gehen.|Это прекрасно, но мне уже пора.
+schon|уже|schön|красиво
+konnte|мог|könnte|мог бы
+Tochter|дочь|Töchter|дочери
+große|большая|Größe|размер
+Ofen|печь|Öfen|печи
+@sound|vier или für|Губы решают всё: растянуты — это i, вытянуты вперёд — это ü.|Ich brauche vier Karten für die Kinder.|Мне нужно четыре билета для детей.
+vier|четыре|für|для
+spielen|играть|spülen|мыть посуду
+liegen|лежать|lügen|лгать
+Kissen|подушка|küssen|целовать
+@sound|kennen или können|При e губы спокойны, при ö вытянуты вперёд.|Kennen Sie den Weg, und können Sie mir helfen?|Вы знаете дорогу и можете мне помочь?
+kennen|знать|können|мочь
+lesen|читать|lösen|решать
+Besen|веник|bösen|злых
+Meere|моря|Möhre|морковь
+Hefe|дрожжи|Höfe|дворы
+@sound|Haus или aus|Немецкое h — лёгкий выдох, как на холодное стекло. Русское «х» слишком грубое.|Mein Hund ist hier im Haus.|Моя собака здесь, в доме.
+Haus|дом|aus|из, от
+hier|здесь|ihr|вы, ребята
+Hände|руки|Ende|конец
+heiß|горячий|Eis|лёд
+halt|стой|alt|старый
+@sound|Kirche или Kirsche|Мягкое ch похоже на «хь», sch — на твёрдое «ш».|Neben der Kirche kaufe ich Kirschen.|Рядом с церковью я покупаю вишню.
+Kirche|церковь|Kirsche|вишня
+Fichte|ель|fischte|ловил рыбу
+Löcher|дыры|Löscher|огнетушитель
+Männchen|человечек|Menschen|люди
+@sound|singen или sinken|Ng — один звук в нос, без «г» в конце. Nk звучит с чётким «к».|Wir stehen in einer langen Schlange und singen.|Мы стоим в длинной очереди и поём.
+singen|петь|sinken|опускаться
+Schlange|очередь|schlanke|стройная
+lange|долго|Lande|приземлись
+enge|узкая|Ende|конец
+Finger|палец|Finder|нашедший
+@sound|Garten или Karten|P, t, k произноси с выдохом, b, d, g мягко и без него.|Im Garten spielen wir Karten.|В саду мы играем в карты.
+Garten|сад|Karten|карты
+backen|печь|packen|упаковывать
+danken|благодарить|tanken|заправляться
+leiden|страдать|leiten|руководить
+Gasse|переулок|Kasse|касса
+@sound|Wein или Wien|Ei читается «ай», ie — долгое «и». Ошибка меняет время и смысл.|Auf der Reise nach Wien haben wir viele Lieder gehört.|По дороге в Вену мы слушали много песен.
+Wein|вино|Wien|Вена
+bleiben|остаются|blieben|остались
+schreiben|пишут|schrieben|писали
+Leid|горе|Lied|песня
+Reise|поездка|Riese|великан
+Zeile|строка|Ziele|цели
+@hard|silent|Молчит|Отвечает одним словом|shushing-face|Есть вопрос партнёру
+Ich weiß nicht.|Не знаю.|Дай два варианта на выбор.|Möchtest du lieber am Samstag oder am Sonntag fahren?|Ты хочешь поехать в субботу или в воскресенье?|На вопрос с oder нельзя ответить просто «да».
+Das ist mir egal.|Мне всё равно.|Предложи сам и спроси, подходит ли.|Dann schlage ich den Zug vor, weil er schneller ist. Ist das für dich in Ordnung?|Тогда предлагаю поезд, потому что он быстрее. Тебе так подходит?|Не жди: решение тоже даёт баллы, если ты его объяснил.
+Ja, gut.|Да, хорошо.|Не дай разговору закончиться: спроси о детали.|Schön. Und was möchtest du mitbringen, Salat oder Getränke?|Отлично. А что ты хочешь принести, салат или напитки?|Одно согласие — один новый вопрос.
+Keine Ahnung.|Понятия не имею.|Спроси об опыте, на это ответить легче.|Warst du schon einmal dort? Wie hat es dir gefallen?|Ты там уже бывал? Как тебе понравилось?|Мнения может не быть, а опыт есть почти у каждого.
+Mehr weiß ich nicht.|Больше ничего не знаю.|Подведи итог за двоих и проверь.|Gut, dann fahren wir am Samstag um zehn mit dem Zug. Stimmt das so?|Хорошо, тогда едем в субботу в десять на поезде. Всё верно?|Итог всегда можно сказать самому. Последний вопрос снова включает партнёра.
+@hard|no|Отвергает всё|На каждую идею говорит «нет»|man-gesturing-no|Есть новое предложение
+Nein, das ist mir zu teuer.|Нет, для меня это слишком дорого.|Предложи вариант дешевле.|Das verstehe ich. Wir könnten auch selbst kochen, dann kostet es nur fünf Euro.|Понимаю. Мы могли бы приготовить сами, тогда выйдет всего пять евро.|Сначала пойми, потом предложи: das verstehe ich, wir könnten …
+Am Wochenende habe ich nie Zeit.|По выходным у меня никогда нет времени.|Назови другой день.|Kein Problem. Wie wäre es am Mittwoch nach der Arbeit?|Не беда. Как насчёт среды после работы?|Wie wäre es … — самое короткое предложение.
+Das finde ich langweilig.|По-моему, это скучно.|Пусть предложит сам.|Schade. Was würdest du denn gern machen?|Жаль. А что бы ты хотел сделать?|Кто отказывается, тот пусть и предлагает. Спроси дружелюбно.
+So weit möchte ich nicht fahren.|Так далеко я ехать не хочу.|Найди середину.|Dann treffen wir uns in der Mitte. Am Bahnhof gibt es ein nettes Café.|Тогда встретимся посередине. У вокзала есть уютное кафе.|Середина между двумя мнениями — это и есть договорённость.
+Das klappt doch sowieso nicht.|Да всё равно не получится.|Возрази мягко и назови запасной план.|Ich glaube schon. Und wenn es nicht klappt, gehen wir einfach ins Kino.|Думаю, получится. А если нет, просто пойдём в кино.|Klappen — «получаться». Запасной план отвечает на любое сомнение.
+@hard|talker|Говорит без остановки|Не даёт вставить слово|megaphone|Вход в разговор
+Also, ich war letztes Jahr in Hamburg, und das war toll. Wir haben den Hafen gesehen und Fisch gegessen. Dann hat es geregnet, und wir sind ins Museum gegangen. Am nächsten Tag war das Wetter wieder schön.|Так вот, в прошлом году я была в Гамбурге, и это было здорово. Мы видели порт и ели рыбу. Потом пошёл дождь, и мы отправились в музей. На следующий день погода снова была хорошая.|Извинись и зацепись за одну деталь.|Entschuldigung, darf ich kurz etwas fragen? Der Hafen klingt interessant. Wollen wir auch dorthin fahren?|Извини, можно спросить? Порт — звучит интересно. Может, и мы туда поедем?|Darf ich kurz …? вежливо останавливает любого.
+Ich finde, wir nehmen das Auto. Mein Bruder hat auch ein Auto, ein rotes. Das hat er letztes Jahr gekauft, und es war nicht teuer. Er fährt damit jeden Tag zur Arbeit.|Думаю, возьмём машину. У моего брата тоже есть машина, красная. Он купил её в прошлом году, и недорого. Он каждый день ездит на ней на работу.|Верни разговор к заданию.|Das ist interessant, aber wir müssen noch über das Essen sprechen. Wer kauft ein?|Это интересно, но нам ещё надо поговорить о еде. Кто купит продукты?|Похвали и сразу назови следующий пункт карточки.
+Kinder brauchen kein Handy. Ich hatte auch keins. Wir waren immer draußen. Heute sitzen alle nur zu Hause, und niemand spricht mehr miteinander.|Детям телефон не нужен. У меня его тоже не было. Мы всегда были на улице. А сегодня все сидят дома, и никто больше не разговаривает.|Согласись частично и скажи своё.|Da hast du zum Teil recht. Ich finde aber, dass ein Handy im Notfall wichtig ist.|Отчасти ты прав. Но я считаю, что в экстренном случае телефон важен.|Zum Teil — «отчасти». Так ты споришь и не ссоришься.
+Zuerst kaufe ich ein, dann koche ich. Danach mache ich die Musik und räume am Ende auf. Das kann ich alles allein machen.|Сначала я куплю продукты, потом приготовлю. Затем займусь музыкой, а в конце уберу. Всё это я могу сделать сама.|Попроси задачу для себя.|Das ist nett von dir, aber ich möchte auch helfen. Ich übernehme die Musik, einverstanden?|Очень мило, но я тоже хочу помочь. Музыку беру на себя, согласна?|Если всё делает один, у второго нет баллов. Забери себе одно дело.
+Sport ist gesund. Ich laufe jeden Tag, im Sommer und im Winter. Danach dusche ich und trinke einen Kaffee. Am Wochenende laufe ich sogar zweimal.|Спорт полезен. Я бегаю каждый день, летом и зимой. Потом принимаю душ и пью кофе. А в выходные бегаю даже два раза.|Дождись паузы и расскажи о себе.|Moment, darf ich auch etwas sagen? Ich laufe nicht gern, aber ich fahre jeden Tag Rad.|Минутку, можно и мне сказать? Я не люблю бегать, но каждый день езжу на велосипеде.|Moment звучит дружелюбно, если улыбнуться и поднять руку.
+@hard|boss|Командует|За минуту выдаёт весь план|memo|Есть уточнение
+Also, wir fahren am Samstag um acht mit dem Zug. Ich kaufe die Karten, und du bringst das Essen mit. Fertig.|Итак, едем в субботу в восемь на поезде. Я покупаю билеты, а ты приносишь еду. Всё.|Не соглашайся сразу: измени одну деталь.|Das klingt gut. Acht Uhr ist mir aber zu früh. Können wir auch um neun fahren?|Звучит хорошо. Но восемь для меня рано. Можем поехать в девять?|Быстрое «да» заканчивает разговор. Одна поправка его продолжает.
+Wir schenken ihr ein Buch. Das ist einfach.|Подарим ей книгу. Это просто.|Спроси, подходит ли идея человеку.|Ein Buch ist eine gute Idee. Weißt du denn, was sie gern liest?|Книга — хорошая идея. А ты знаешь, что она любит читать?|Weißt du, was … — вопрос с придаточным, хороший уровень.
+Die Feier machen wir bei mir. Um neun Uhr abends geht es los.|Праздник устроим у меня. Начнём в девять вечера.|Вспомни о тех, кого забыли.|Und was machen die Kollegen, die Kinder haben? Für sie wäre der Nachmittag besser.|А как быть коллегам, у которых дети? Им удобнее днём.|Мысль о других людях — всегда готовый довод.
+Das Essen bestellen wir im Restaurant.|Еду закажем в ресторане.|Обсуди деньги.|Wie viel kostet das ungefähr? Vielleicht bringt lieber jeder etwas mit.|Сколько это примерно стоит? Может, лучше каждый что-нибудь принесёт?|О цене спрашивай всегда: этот пункт часто есть в карточке.
+Gut, dann sind wir fertig.|Хорошо, тогда мы закончили.|Найди ещё один вопрос.|Fast. Wir wissen noch nicht, was wir bei schlechtem Wetter machen.|Почти. Мы ещё не решили, что делать в плохую погоду.|Погода, деньги и запасной план найдутся в любом задании.
+@hard|unclear|Говорит непонятно|Тихо, быстро или странно|thinking-face|Ты переспросил
+Da können wir ja mit dem Dings hinfahren, du weißt schon.|Туда можно поехать на этой штуке, ну ты знаешь.|Переспроси одно слово.|Entschuldigung, was meinst du mit Dings? Meinst du den Bus?|Извини, что значит «штука»? Ты имеешь в виду автобус?|Предложи свой вариант ответа, тогда партнёру легче исправить.
+Am Dritten um halb acht, oder nein, sagen wir Viertel vor.|Третьего в половине восьмого, хотя нет, скажем, без четверти.|Проверь дату и время.|Habe ich das richtig verstanden? Wir treffen uns am Dritten um Viertel vor acht?|Я правильно понял? Встречаемся третьего без четверти восемь?|Числа всегда повторяй вслух. Это не ошибка, а аккуратность.
+Nein danke, das ist nicht so mein Ding.|Нет, спасибо, это не совсем моё.|Перескажи своими словами и спроси.|Heißt das, dass du nicht mitkommen möchtest?|Это значит, что ты не хочешь идти с нами?|Heißt das, dass … — лучший способ проверить, что ты понял.
+Das muss man halt vorher klären, sonst stehen wir dumm da.|Это ведь надо решить заранее, иначе окажемся в дурацком положении.|Попроси сказать проще.|Kannst du das bitte einfacher sagen? Ich habe nicht alles verstanden.|Можешь сказать проще? Я понял не всё.|Прямая просьба лучше молчаливого кивка.
+Von mir aus nehmen wir das andere.|По мне, так берём другое.|Уточни, о чём речь.|Was meinst du genau, das Hotel oder die Ferienwohnung?|Что именно ты имеешь в виду, гостиницу или квартиру?|Два варианта в вопросе экономят время обоим.

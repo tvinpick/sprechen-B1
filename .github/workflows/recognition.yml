@@ -1,0 +1,21 @@
+name: Распознавание
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore: [builds, voice]
+    paths: ['tools/recognition.py']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q vosk sherpa-onnx numpy
+          mkdir -p local/asr && cd local/asr
+          for m in streaming-zipformer-de-kroko-2025-08-06 nemo-fast-conformer-ctc-en-de-es-fr-14288-int8 nemo-fast-conformer-ctc-be-de-en-es-fr-hr-it-pl-ru-uk-20k-int8 nemo-fast-conformer-transducer-en-de-es-fr-14288-int8; do
+            curl -fsSL --retry 3 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-$m.tar.bz2" | tar -xj
+          done
+      - run: python3 tools/recognition.py
