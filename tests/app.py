@@ -33,7 +33,7 @@ check="""()=>{const h=document.querySelector('#root').textContent,bad=[];
  for(const x of document.querySelectorAll('.say'))if(!x.querySelector('.art'))bad.push('sentence without picture');
  for(const t of document.querySelectorAll('.tab span,.node b,.flow small'))if(t.scrollWidth>t.clientWidth+1&&getComputedStyle(t).display!=='inline')bad.push('cut '+t.textContent);
  for(const t of document.querySelectorAll('.tab')){const r=t.getBoundingClientRect(),q=t.firstElementChild.nextElementSibling.getBoundingClientRect();if(q.width&&(q.left<r.left||q.right>r.right))bad.push('tab text '+t.textContent)}
- const cut=document.createRange();for(const t of document.querySelectorAll('.tile b,h1,h2')){const n=t.lastChild;if(n?.nodeType===3)for(const m of n.data.matchAll(/[A-Za-zА-яЁёÄÖÜäöüß]{9,}/g)){cut.setStart(n,m.index);cut.setEnd(n,m.index+m[0].length);if(new Set([...cut.getClientRects()].map(r=>Math.round(r.top))).size>1)bad.push('broken word '+m[0])}}
+ const cut=document.createRange();for(const t of document.querySelectorAll('.tile b,h1,h2')){const n=t.lastChild;if(n?.nodeType===3)for(const m of n.data.matchAll(/[A-Za-zА-яЁёÄÖÜäöüß]{9,}/g)){cut.setStart(n,m.index);cut.setEnd(n,m.index+m[0].length);if(new Set([...cut.getClientRects()].map(r=>Math.round(r.top))).size>1)bad.push('broken word '+m[0]+' '+[...cut.getClientRects()].map(r=>r.width.toFixed(1)+'@'+r.top.toFixed(1)).join(', ')+' in '+t.clientWidth+' '+getComputedStyle(t).fontSize)}}
  for(const s of document.querySelectorAll('.s'))seen.add(clip(s.textContent,s.closest('[data-voice]')?.dataset.voice)+'|'+voiced(s.textContent));
  return bad}"""
 with sync_playwright() as pw:
